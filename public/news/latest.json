@@ -1,34 +1,32 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T01:30:42.298908+08:00",
+  "generated_at": "2026-11-30T07:49:59.196860+08:00",
   "total_sources": 38,
-  "total_items": 142,
+  "total_items": 143,
   "items": [
     {
-      "title": "What voters in Madrid say they want from Spain’s election",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-      "summary": "Voters in Madrid are queuing to cast their ballots in Spain’s general election.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T16:51:23+00:00",
-      "final_score": 0.4495,
-      "confidence": 45.0,
+      "title": "Switzerland votes to ease strict restrictions on arms exports",
+      "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+      "summary": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflictsSwiss voters have decided to ease strict restrictions on arms exports, in a vote that shows tensions over the Alpine nation’s traditional neutrality.In a referendum on Sunday 54.3% of voters accepted changes to export rules that will mean arms can be exported more easily to western allies, including EU member states, but not Ukraine. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T18:02:14+00:00",
+      "final_score": 0.4067,
+      "confidence": 40.7,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-      "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weatherThe chaotic Thanksgiving travel weekend headed toward a close on Sunday as US travelers faced possible foul weather and lingering worries about recent technology failures while they headed home after the national holiday.Threatening weather awaited some. A low pressure system was expected to bring rainfall and thunderstorms across the eastern US into Monday, with heavy rainfall possible by Monday along the west coast and parts of the south, the National Weather Service warned. Rain, gusty winds, possible snow and scattered thunderstorms were forecast across the midwest. East coast travelers who got a late start on Sunday risked heading home in steady rain and snarled traffic. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-29T16:39:45+00:00",
-      "final_score": 0.4479,
-      "confidence": 44.8,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
+      "title": "神舟二十三号载人飞船返回舱舱门打开",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739790.shtml",
+      "summary": "新华社快讯：神舟二十三号载人飞船返回舱舱门打开，张志远、黎家盈、齐尚·阿里3名航天员即将出舱。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T21:35:41+00:00",
+      "final_score": 0.3913,
+      "confidence": 39.1,
+      "category": "科技",
+      "hit_keywords": []
     },
     {
       "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
@@ -36,8 +34,69 @@
       "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rivalGadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals.Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of prime minister. Talks took place on Sunday morning, nearly three weeks after the president, Isaac Herzog, tasked Eisenkot with forming a government following inconclusive elections in October. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T14:58:55+00:00",
-      "final_score": 0.4339,
-      "confidence": 43.4,
+      "final_score": 0.3812,
+      "confidence": 38.1,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+      "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T19:32:45+00:00",
+      "final_score": 0.3743,
+      "confidence": 37.4,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+      "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+      "summary": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T18:08:22+00:00",
+      "final_score": 0.3626,
+      "confidence": 36.3,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – Europe live",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime ministerFollow official results on our interactive toolin MadridMeanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T23:27:03+00:00",
+      "final_score": 0.3468,
+      "confidence": 34.7,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI正悄悄“接管”作业，家长“管不管”？",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739807.shtml",
+      "summary": "AI正悄悄“接管”作业，家长“管不管”？",
+      "source": "中新社",
+      "pubdate": "2026-11-29T23:21:37+00:00",
+      "final_score": 0.3461,
+      "confidence": 34.6,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Spain’s conservative People’s Party celebrates election victory",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+      "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T23:19:13+00:00",
+      "final_score": 0.3457,
+      "confidence": 34.6,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -49,32 +108,262 @@
       "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right VoxSpaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975.Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the country’s housing crisis. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T10:34:59+00:00",
-      "final_score": 0.3973,
-      "confidence": 39.7,
+      "final_score": 0.3446,
+      "confidence": 34.5,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "Argentina loses bid to stop Falkland oil drilling",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
-      "summary": "An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.",
+      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+      "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
       "source": "Al Jazeera",
-      "pubdate": "2026-11-29T15:30:13+00:00",
-      "final_score": 0.3933,
-      "confidence": 39.3,
+      "pubdate": "2026-11-29T22:59:53+00:00",
+      "final_score": 0.343,
+      "confidence": 34.3,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Spanish general election 2026: live results",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez.Latest reaction and analysisElections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more powerful of the two. After an election, a prime minister and government are chosen by means of an investiture debate in the 350-seat congress. If a prime ministerial candidate fails to secure an absolute majority in the first round – 176 votes or more – a second round is held 48 hours later in which only a simple majority (more yes votes than no votes) is needed. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T22:19:43+00:00",
+      "final_score": 0.3375,
+      "confidence": 33.7,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Bukele threatens Haitian gang members if they do not surrender",
+      "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+      "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or &#039;what comes next won&#039;t be pretty&#039;.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T22:18:21+00:00",
+      "final_score": 0.3373,
+      "confidence": 33.7,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Spain’s rightwing parties win majority as Sánchez faces end of eight years in power",
+      "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+      "summary": "Conservative PP and far-right Vox secure enough seats to form government, paving way for most rightwing administration since FrancoThe far right looks set to enter a Spanish government for the first time since the end of Franco’s dictatorship after Pedro Sánchez’s gamble on calling a snap election backfired, delivering a majority to the conservative People’s party and its allies in the far-right Vox party.The socialist prime minister, who had sought to portray Sunday’s election as a momentous choice between progressive forces and reactionary ones, called the vote in October after the PP, Vox and the rightwing Catalan pro-independence Junts party torpedoed the legislation his government had proposed to tackle the country’s housing crisis. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T21:49:11+00:00",
+      "final_score": 0.3332,
+      "confidence": 33.3,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "也门胡塞武装宣布打击沙特多个目标",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739804.shtml",
+      "summary": "中新网11月30日电 据土耳其阿纳多卢通讯社阿拉伯语频道报道，当地时间29日，也门胡塞武装发表声明称，该组织针对沙特目标实施了五次军事行动。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T23:09:16+00:00",
+      "final_score": 0.3293,
+      "confidence": 32.9,
+      "category": "其他",
+      "hit_keywords": [
+        "军事"
+      ]
+    },
+    {
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T21:14:23+00:00",
+      "final_score": 0.3284,
+      "confidence": 32.8,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Egypt football fans pay tribute to victims of road tragedy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+      "summary": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T21:13:20+00:00",
+      "final_score": 0.3282,
+      "confidence": 32.8,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739813.shtml",
+      "summary": "中新网11月30日电 综合外媒报道，当地时间11月29日，西班牙举行议会选举，初步计票结果显示，中右翼政党人民党获得众议院最多席位，西班牙首相桑切斯已致电人民党领导人费霍，向他表示祝贺并承认败选。美国总统特朗普、法国总统马克龙和意大利总理梅洛尼纷纷就西班牙大选结果发声。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T23:37:48+00:00",
+      "final_score": 0.3258,
+      "confidence": 32.6,
+      "category": "政治",
+      "hit_keywords": [
+        "总理"
+      ]
+    },
+    {
+      "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+      "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four states and the US Virgin Islands, making it the seventh US bank failure of 2026.The office of the comptroller of the currency, the US treasury division that regulates banks, said in a statement on Friday that it concluded the failed bank was in “unsafe or unsound condition to transact business”. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T20:53:16+00:00",
+      "final_score": 0.3255,
+      "confidence": 32.5,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+      "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T20:17:47+00:00",
+      "final_score": 0.3205,
+      "confidence": 32.1,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Is AIPAC losing power in the US?",
+      "url": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
+      "summary": "Marc Lamont Hill speaks to Eli Clifton about AIPAC&#039;s diminishing power in US elections.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T20:00:00+00:00",
+      "final_score": 0.3181,
+      "confidence": 31.8,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
+      "url": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
+      "summary": "Downing Street says it is committed to bill that enables removal of disgraced peers’ titles but declines to say when it will be introducedDowning Street has said it will bring forward legislation to strip Peter Mandelson of his peerage, after reports the government had shelved plans to remove his title.No 10 said it remained committed to introducing legislation that was announced in the king’s speech in May that would allow Mandelson and other disgraced peers to be stripped of their titles. However, Downing Street declined to say whether the legislation would be brought forward in this parliament. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T19:25:47+00:00",
+      "final_score": 0.3133,
+      "confidence": 31.3,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Right, far-right parties set to win Spain’s elections",
+      "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+      "summary": "Alliance between People&#039;s Party and Vox may bring far right into national government for the first time since Franco.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T19:20:37+00:00",
+      "final_score": 0.3126,
+      "confidence": 31.3,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+      "url": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+      "summary": "Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the ObserverJilly Cooper has been accused of further plagiarism, this time in her novel Riders, the book that made her a publishing sensation.The 1985 novel allegedly borrows from books by the champion showjumpers Caroline Bradley and David Broome. Cooper, who died last year, is also said to have plagiarised the 1949 novel Brat Farrar by Josephine Tey, whom Cooper had already been accused of copying for her 1978 title Prudence. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T18:47:11+00:00",
+      "final_score": 0.3079,
+      "confidence": 30.8,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+      "summary": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on TuesdaySenator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat Chuck Schumer in a vote on Tuesday, but greater than the seven senators who have publicly declared for the Maryland Democrat.In an interview with CBS’s Face the Nation, Van Hollen, seen as a more progressive candidate, predicted the result of the leadership contest would be known on Tuesday and unity must follow. “Regardless of what happens on December 1, it’s going to be very important that we all come together,” Van Hollen said. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T18:33:17+00:00",
+      "final_score": 0.306,
+      "confidence": 30.6,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Spain election updates: People’s Party wins as Pedro Sanchez concedes",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+      "summary": "Millions cast ballots in a snap general election called by Prime Minister Pedro Sanchez.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T18:27:24+00:00",
+      "final_score": 0.3052,
+      "confidence": 30.5,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "私改电动自行车，为何屡禁不止",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739812.shtml",
+      "summary": "照明灯强光刺眼、改装后严重超速——",
+      "source": "中新社",
+      "pubdate": "2026-11-29T23:38:30+00:00",
+      "final_score": 0.3034,
+      "confidence": 30.3,
       "category": "其他",
       "hit_keywords": []
     },
     {
-      "title": "Arsenal vs Manchester City LIVE: Premier League",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league?traffic_source=rss",
-      "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T13:30:00+00:00",
-      "final_score": 0.3766,
-      "confidence": 37.7,
+      "title": "休息日5小时不回工作消息被开除，“在线待命”的边界在哪？",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739811.shtml",
+      "summary": "“休息日定时查看工作消息”写进员工手册、下班微信秒回不算加班……",
+      "source": "中新社",
+      "pubdate": "2026-11-29T23:32:32+00:00",
+      "final_score": 0.3026,
+      "confidence": 30.3,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739808.shtml",
+      "summary": "中新社北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T23:26:59+00:00",
+      "final_score": 0.3018,
+      "confidence": 30.2,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "“10元快剪”走红，“小生意”何以越做越大？",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739810.shtml",
+      "summary": "“每天能剪130多单，农历二月二当天还超过200单。”11月26日，在北京市丰台区某大型超市旁，一家10元快剪店的生意颇为红火，有很多人在排队等待剪发。店员告诉记者，剪发直接扫码即可，10元一位，差不多10分钟就可以剪好。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T23:26:45+00:00",
+      "final_score": 0.3018,
+      "confidence": 30.2,
       "category": "其他",
       "hit_keywords": []
     },
@@ -84,102 +373,332 @@
       "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
       "source": "BBC World",
       "pubdate": "2026-11-29T10:50:34+00:00",
-      "final_score": 0.3544,
-      "confidence": 35.4,
+      "final_score": 0.3017,
+      "confidence": 30.2,
       "category": "其他",
       "hit_keywords": []
     },
     {
-      "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
-      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-      "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracyin MadridMeanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-29T17:19:03+00:00",
-      "final_score": 0.3484,
-      "confidence": 34.8,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "“人工智能+” 战略：一道加法题，云南怎么做？",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
-      "summary": "中新网昆明11月29日电 (记者 缪超 陈静)正在昆明召开的中国共产党云南省第十二次代表大会，把深入实施“人工智能+”战略写进未来五年“必须”做的规划中。观察这道题，云南拟从两端同时落笔：一端把绿电和矿产变成算力底座；另一端，让算力和智能体走进车间、飞向天空。",
+      "title": "专访香港管弦乐团行政总裁：想让港乐成为全球最伟大表演者们的家",
+      "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-30/news1076344.shtml",
+      "summary": "方恩哲来自奥地利，他从2025年开始担任香港管弦乐团行政总裁，任职以来，在国际巡演拓展、唱片全球发行及乐季艺术升级等方面取得了显著成绩。近日，他接受中新社记者专访，讲述了他与香港管弦乐团之间的故事。(记者 周圣昀 温孟馨 香港报道）",
       "source": "中新社",
-      "pubdate": "2026-11-29T13:36:51+00:00",
-      "final_score": 0.34,
-      "confidence": 34.0,
+      "pubdate": "2026-11-29T23:19:00+00:00",
+      "final_score": 0.3007,
+      "confidence": 30.1,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
+      "url": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
+      "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T17:49:25+00:00",
+      "final_score": 0.2999,
+      "confidence": 30.0,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chipsUS lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a sense for how much of a risk he really was.” Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T17:48:30+00:00",
+      "final_score": 0.2998,
+      "confidence": 30.0,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+      "summary": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T23:08:20+00:00",
+      "final_score": 0.2992,
+      "confidence": 29.9,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+      "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+      "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T17:35:01+00:00",
+      "final_score": 0.2979,
+      "confidence": 29.8,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Myanmar air raids kill at least 70 civilians, including children",
+      "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+      "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T17:32:53+00:00",
+      "final_score": 0.2976,
+      "confidence": 29.8,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "11月30日新闻早报",
+      "url": "https://www.chinanews.com.cn/iframe/2026/11-30/10739803.shtml",
+      "summary": "",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:52:51+00:00",
+      "final_score": 0.2971,
+      "confidence": 29.7,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
+      "summary": "中新网11月30日电 据英国广播公司(BBC)报道，当地时间11月29日晚，西班牙人民党在社交媒体上宣布将赢得本次议会选举，该党领导人费霍有望成为下一任首相。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:43:53+00:00",
+      "final_score": 0.2958,
+      "confidence": 29.6,
+      "category": "政治",
+      "hit_keywords": []
+    },
+    {
+      "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+      "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T17:10:25+00:00",
+      "final_score": 0.2945,
+      "confidence": 29.5,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
+      "url": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
+      "summary": "Farmers call for review of reintroduction programme after bovine TB detected in two wild beaversThe release of wild beavers in England may be under threat after two were found dead with bovine tuberculosis.This disease can be devastating to cattle herds, and is the justification for the mass culling of badgers, which also carry bovine tuberculosis (bTB). Farmers have said the release of beavers into the countryside should be stopped. Continue reading...",
+      "source": "Guardian World",
+      "pubdate": "2026-11-29T17:04:41+00:00",
+      "final_score": 0.2937,
+      "confidence": 29.4,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml",
+      "summary": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日6时13分，搭乘神舟二十三号载人飞船返回东风着陆场的航天员张志远、黎家盈、穆罕默德·齐尚·阿里安全顺利出舱，健康状态良好。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:22:22+00:00",
+      "final_score": 0.2928,
+      "confidence": 29.3,
       "category": "科技",
-      "hit_keywords": [
-        "人工智能",
-        "规划"
-      ]
+      "hit_keywords": []
     },
     {
-      "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
-      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
-      "summary": "Liverpool head coach says draw ‘not a good point for us’David Moyes pleased with ‘a committed performance’Andoni Iraola lamented a lack of “cleanness and sharpness” from Liverpool as their impressive recent run came to a halt in the 249th Merseyside derby at Everton.Dominik Szoboszlai appeared to have set Liverpool on course for a fourth successive win in all competitions, and fourth consecutive derby triumph for the first time since 1991, with a fifth-minute opener at Hill Dickinson Stadium. But an unfortunate own goal from the Liverpool defender Jeremie Frimpong, plus a determined response from David Moyes’s team, gave Everton a deserved share of the spoils. Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-29T15:54:34+00:00",
-      "final_score": 0.3366,
-      "confidence": 33.7,
+      "title": "航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739800.shtml",
+      "summary": "新华社快讯：搭乘神舟二十三号载人飞船返回的3名航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:18:32+00:00",
+      "final_score": 0.2923,
+      "confidence": 29.2,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "巴基斯坦航天员齐尚·阿里已经出舱",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739799.shtml",
+      "summary": "新华社快讯：巴基斯坦航天员齐尚·阿里已经出舱。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:18:00+00:00",
+      "final_score": 0.2922,
+      "confidence": 29.2,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "“天宫”的神秘礼物揭晓！",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
+      "summary": "神舟二十三号载人飞船返回舱成功着陆。航天员张志远安全顺利出舱。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:11:41+00:00",
+      "final_score": 0.2913,
+      "confidence": 29.1,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "来自香港的航天员黎家盈已经出舱",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739797.shtml",
+      "summary": "新华社快讯：来自香港的航天员黎家盈已经出舱。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:09:47+00:00",
+      "final_score": 0.2911,
+      "confidence": 29.1,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "来自香港的航天员黎家盈正在出舱",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739796.shtml",
+      "summary": "新华社快讯：来自香港的航天员黎家盈正在出舱。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:08:01+00:00",
+      "final_score": 0.2908,
+      "confidence": 29.1,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "多地中小学探索推迟到校时间 取消早读让孩子多睡一会儿",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739795.shtml",
+      "summary": "多地中小学探索推迟到校时间",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:07:57+00:00",
+      "final_score": 0.2908,
+      "confidence": 29.1,
       "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
+      "hit_keywords": []
     },
     {
-      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access servicesDepartment for Work and Pensions confirms cyber-attack on its systemsUK politics live – latest updatesCyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits services.Lucy Powell, the education secretary, refused to speculate on whether Russia could be behind the attack and was unable to say when the Department for Work and Pensions online system would be restored, but said benefit payments were continuing as normal. Continue reading...",
+      "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
+      "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weatherThe chaotic Thanksgiving travel weekend headed toward a close on Sunday as US travelers faced possible foul weather and lingering worries about recent technology failures while they headed home after the national holiday.Threatening weather awaited some. A low pressure system was expected to bring rainfall and thunderstorms across the eastern US into Monday, with heavy rainfall possible by Monday along the west coast and parts of the south, the National Weather Service warned. Rain, gusty winds, possible snow and scattered thunderstorms were forecast across the midwest. East coast travelers who got a late start on Sunday risked heading home in steady rain and snarled traffic. Continue reading...",
       "source": "Guardian World",
-      "pubdate": "2026-11-29T15:47:03+00:00",
-      "final_score": 0.3356,
-      "confidence": 33.6,
+      "pubdate": "2026-11-29T16:39:45+00:00",
+      "final_score": 0.2902,
+      "confidence": 29.0,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "Why is India’s main opposition party protesting against Meta?",
-      "url": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
-      "summary": "Congress party accuses social media giant of censoring content, Meta says it is following India&#039;s IT laws.",
+      "title": "神舟二十三号返回任务指令长张志远已经出舱",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739794.shtml",
+      "summary": "新华社快讯：神舟二十三号返回任务指令长张志远已经出舱。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T22:02:31+00:00",
+      "final_score": 0.2901,
+      "confidence": 29.0,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739793.shtml",
+      "summary": "明日(12月1日)起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T21:58:50+00:00",
+      "final_score": 0.2896,
+      "confidence": 29.0,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "神舟二十三号载人飞船返回舱成功着陆",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739792.shtml",
+      "summary": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T21:52:16+00:00",
+      "final_score": 0.2887,
+      "confidence": 28.9,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739791.shtml",
+      "summary": "新华社快讯：航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T21:45:48+00:00",
+      "final_score": 0.2878,
+      "confidence": 28.8,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "source": "BBC World",
+      "pubdate": "2026-11-29T21:25:49+00:00",
+      "final_score": 0.285,
+      "confidence": 28.5,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "神舟二十三号载人飞船返回舱在东风着陆场着陆",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739789.shtml",
+      "summary": "新华社快讯：神舟二十三号载人飞船返回舱在东风着陆场着陆。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T21:23:13+00:00",
+      "final_score": 0.2846,
+      "confidence": 28.5,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "source": "BBC World",
+      "pubdate": "2026-11-29T21:00:57+00:00",
+      "final_score": 0.2815,
+      "confidence": 28.2,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739787.shtml",
+      "summary": "新华社快讯：神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T20:58:49+00:00",
+      "final_score": 0.2812,
+      "confidence": 28.1,
+      "category": "科技",
+      "hit_keywords": []
+    },
+    {
+      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+      "summary": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
       "source": "Al Jazeera",
-      "pubdate": "2026-11-29T15:45:59+00:00",
-      "final_score": 0.3355,
-      "confidence": 33.5,
+      "pubdate": "2026-11-29T20:55:32+00:00",
+      "final_score": 0.2808,
+      "confidence": 28.1,
       "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
+      "hit_keywords": []
     },
     {
-      "title": "Police called to Manchester United’s training ground after fan protest",
-      "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
-      "summary": "GMP called to Carrington training complex on SundayNo arrests after protest ‘passed peacefully and dispersed’Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests were made.It is understood there were very few people at the Carrington complex, with the players being on a day off following United’s 4-0 home defeat to Brentford. That match had seen fans ramp up their protests against the club’s ownership and plans to demolish Old Trafford. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-29T15:20:07+00:00",
-      "final_score": 0.3319,
-      "confidence": 33.2,
+      "title": "神舟二十三号载人飞船轨道舱与返回舱分离",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml",
+      "summary": "新华社快讯：神舟二十三号载人飞船轨道舱与返回舱分离。",
+      "source": "中新社",
+      "pubdate": "2026-11-29T20:33:40+00:00",
+      "final_score": 0.2777,
+      "confidence": 27.8,
       "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
-      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
-      "summary": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T15:13:09+00:00",
-      "final_score": 0.3309,
-      "confidence": 33.1,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
+      "hit_keywords": []
     },
     {
       "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
@@ -187,51 +706,91 @@
       "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second fasterThe acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds.The tower, proposed by the Chicago-based financial trading firm DRW, would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits for high-frequency traders. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T15:00:12+00:00",
-      "final_score": 0.3291,
-      "confidence": 32.9,
+      "final_score": 0.2764,
+      "confidence": 27.6,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "Spanish far-right leader tells people to ‘vote without fear’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without?traffic_source=rss",
-      "summary": "The leader of Spain’s rising far-right Vox Party Santiago Abascal says he hopes voters head to the polls with ‘courage&#039;.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T14:57:25+00:00",
-      "final_score": 0.3287,
-      "confidence": 32.9,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "France slips into recession: What next for ailing economy as elections loom",
-      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
-      "summary": "France&#039;s national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T14:40:04+00:00",
-      "final_score": 0.3263,
-      "confidence": 32.6,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
-      "summary": "为了躲避监管，骗子不再只诱导线上转账，而是哄骗受害人购买黄金，并把黄金藏在奶粉罐里寄出。近日，湖北武汉一名女子就遭遇了这样的骗局。",
+      "title": "直播外链：神舟二十三号载人飞船返回舱着陆",
+      "url": "https://www.chinanews.com.cn/iframe/2026/11-30/10739785.shtml",
+      "summary": "",
       "source": "中新社",
-      "pubdate": "2026-11-29T15:02:03+00:00",
-      "final_score": 0.3219,
-      "confidence": 32.2,
-      "category": "财经",
+      "pubdate": "2026-11-29T20:01:56+00:00",
+      "final_score": 0.2733,
+      "confidence": 27.3,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "直播海报：神舟二十三号载人飞船返回东风着陆场",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739784.shtml",
+      "summary": "",
+      "source": "中新社",
+      "pubdate": "2026-11-29T20:01:52+00:00",
+      "final_score": 0.2733,
+      "confidence": 27.3,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "summary": "Human rights groups call Noack&#039;s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T19:34:45+00:00",
+      "final_score": 0.2696,
+      "confidence": 27.0,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+      "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T19:34:45+00:00",
+      "final_score": 0.2696,
+      "confidence": 27.0,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
+      "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+      "summary": "Midfielder fumes after ‘blatant’ handballManchester City demand ‘full explanation’Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw against Arsenal, with Elliot Anderson claiming that the Premier League champions are being “protected” by the officials.Kai Havertz cancelled out Erling Haaland’s opener in a bad-tempered first half before Enzo Fernández restored City’s advantage three minutes after the break. There was controversy over Arsenal’s ­second equaliser from Jurriën Timber when Gabriel Magalhães appeared to impede Gianluigi Donnarumma with his elbow, only for the video assistant referee (VAR) to rule there had been no foul. City’s anger turned to rage in the last minute of added time when Josko Gvardiol’s goalbound header was blocked by a Viktor ­Gyökeres arm. The referee, John Brooks, waved play on before the VAR decided it wasn’t deliberate because his arm was “tucked in”. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T21:20:44+00:00",
+      "final_score": 0.2693,
+      "confidence": 26.9,
+      "category": "其他",
       "hit_keywords": [
-        "黄金"
+        "AI"
       ]
+    },
+    {
+      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+      "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T19:30:23+00:00",
+      "final_score": 0.2689,
+      "confidence": 26.9,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "Over 1,000 migrants rescued off Greek coast",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+      "summary": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T19:25:44+00:00",
+      "final_score": 0.2683,
+      "confidence": 26.8,
+      "category": "其他",
+      "hit_keywords": []
     },
     {
       "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
@@ -239,21 +798,21 @@
       "summary": "Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower houseLive votes tracker, map and seat countsGet our daily political email, free app or daily news podcastFor a moment, it seemed the political landscape of Victoria had flipped on its head. As an outgoing Labor MP suggested chaining themselves to public infrastructure as an activist, the Greens started thinking seriously about the opposition leader’s office.After suffering one of the worst election defeats in more than a century, Victorian Labor is now facing the “humiliating” prospect of watching the Greens become the state’s official opposition, robbing them of parliamentary resources and prestige.Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T14:00:14+00:00",
-      "final_score": 0.3208,
-      "confidence": 32.1,
+      "final_score": 0.2681,
+      "confidence": 26.8,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+      "title": "Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor",
       "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
-      "summary": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese governmentBeleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus Taylor at the next election, insisting a relentless focus on voters’ economic concerns and party competence is required to challenge a Labor party severely wounded.Just as the Albanese government sought to come to terms with a historic drubbing by voters in Victoria at the weekend, Coalition frontbenchers said they could harness voters’ anger at high inflation, rising unemployment to shake off poor polling and win the 2028 federal election. Continue reading...",
+      "summary": "Liberal figures point to focus on unity and economic fears amid Labor concern that inflation is a sore point for Albanese governmentGet our daily political email, free app or daily news podcastBeleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus Taylor at the next election, insisting a relentless focus on voters’ economic concerns and party competence is required to challenge a wounded Labor party.As the Albanese government seek to come to terms with Labor’s historic drubbing in Victoria, Coalition frontbenchers say they could harness voter anger at high inflation and rising unemployment to shake off poor polling and win the 2028 federal election. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T14:00:14+00:00",
-      "final_score": 0.3208,
-      "confidence": 32.1,
+      "final_score": 0.2681,
+      "confidence": 26.8,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -262,67 +821,48 @@
     {
       "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
       "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
-      "summary": "Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of KatherineGet our daily political email, free app or daily news podcastNew alliances are being formed between cattle farmers, traditional owners and other residents in the Northern Territory, an environment group has said, amid fears the territory will become a dumping ground for datacentres.In July the NT’s business minister, Robyn Cahill, went viral in a clip where she claimed the territory’s groundwater needed to be used by datacentres to prevent the Earth’s magnetic poles from flipping. Continue reading...",
+      "summary": "Regional communities fear they will pay the price of urban backlash to datacentres, with proposals including a hyperscale campus south of KatherineGet our daily political email, free app or daily news podcastNew alliances are being formed between cattle farmers, traditional owners and other residents in the Northern Territory, an environment group has said, amid fears the territory will become a dumping ground for datacentres.In July the NT’s business minister, Robyn Cahill, went viral in a clip where she claimed the territory’s groundwater needed to be used by datacentres to prevent the Earth’s magnetic poles from flipping.Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T14:00:13+00:00",
-      "final_score": 0.3208,
-      "confidence": 32.1,
+      "final_score": 0.2681,
+      "confidence": 26.8,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "广西河池推出AI“数字三姐”开展精准普法",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739753.shtml",
-      "summary": "中新网河池11月29日电 (覃宏克)广西壮族自治区司法厅29日介绍，河池市充分挖掘民族文化资源，将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道，同时推动普法融入校园教育和基层矛盾纠纷化解，回应不同群体的法律需求。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:18:44+00:00",
-      "final_score": 0.315,
-      "confidence": 31.5,
-      "category": "社会",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-      "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
-      "summary": "Aden, the government&#039;s interim capital and Yemen&#039;s aid hub, could be the next front line.",
+      "title": "Saudi-led coalition urges Houthis to return to negotiations",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+      "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
       "source": "Al Jazeera",
-      "pubdate": "2026-11-29T13:12:25+00:00",
-      "final_score": 0.3141,
-      "confidence": 31.4,
+      "pubdate": "2026-11-29T19:14:13+00:00",
+      "final_score": 0.2667,
+      "confidence": 26.7,
       "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
+      "hit_keywords": []
     },
     {
-      "title": "港科大举办无人机汇演和晚宴庆祝35周年校庆",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739752.shtml",
-      "summary": "中新网香港11月29日电 香港科技大学(简称“港科大”)28日晚在维多利亚港举行无人机汇演，并在香港会议展览中心举办晚宴，庆祝该校35周年校庆。全国政协副主席梁振英、香港特区政府教育局局长蔡若莲等逾1300位各界嘉宾聚首，共同庆祝。",
+      "title": "神舟二十三号飞船返回在即 一起回顾“太空出差”成绩单",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739783.shtml",
+      "summary": "神舟二十三号飞船返回在即，航天员乘组朱杨柱、张志远、黎家盈，自今年5月25日进驻中国空间站以来，在轨驻留已有6个月，6个月来，乘组圆满完成出舱活动，多项空间科学实验、试验有序推进。一起回顾神舟二十三号乘组这半年的“太空出差”成绩单。",
       "source": "中新社",
-      "pubdate": "2026-11-29T13:11:27+00:00",
-      "final_score": 0.314,
-      "confidence": 31.4,
-      "category": "政治",
-      "hit_keywords": [
-        "主席"
-      ]
+      "pubdate": "2026-11-29T18:57:27+00:00",
+      "final_score": 0.2644,
+      "confidence": 26.4,
+      "category": "科技",
+      "hit_keywords": []
     },
     {
-      "title": "中国计算机学会计算机博物馆在浙江东阳开馆",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739749.shtml",
-      "summary": "中新网金华11月29日电 (刘子琳)“孩子被这个体验展项‘硬控’住了。”11月29日，在浙江金华东阳中国计算机学会计算机博物馆(下称：“计算机博物馆”)，福州大学计算机专业教师印佳丽带着两岁半的孩子体验数据分析之旅展项时说。一个小球从入口落下，沿着管道缓缓滑动，小朋友目不转睛地盯着整个过程，一玩就是一个多小时。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:02:05+00:00",
-      "final_score": 0.3127,
-      "confidence": 31.3,
+      "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
+      "url": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
+      "summary": "Timber levels with just seven minutes left as Arsenal defender&#039;s goal survives VAR check for handball and possible foul.",
+      "source": "Al Jazeera",
+      "pubdate": "2026-11-29T18:57:53+00:00",
+      "final_score": 0.2644,
+      "confidence": 26.4,
       "category": "其他",
-      "hit_keywords": [
-        "数据"
-      ]
+      "hit_keywords": []
     },
     {
       "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
@@ -330,8 +870,8 @@
       "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patchesPrescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the country as social media influencers tout the medications and federal regulators remove black-box warnings.“There definitely seems to be a surge in dispensing as well as demand,” said Dana Sarnak, a sexual and reproductive health researcher at Johns Hopkins University and lead author of the study published in Jama last week. “It’s creating challenges for patients and adding to clinicians’ workload as they help patients locate supplies and consider alternatives.” Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T13:00:11+00:00",
-      "final_score": 0.3124,
-      "confidence": 31.2,
+      "final_score": 0.2597,
+      "confidence": 26.0,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -343,110 +883,45 @@
       "summary": "New York City mayor ticks off campaign promises with new plans to close Rikers and disband notorious NYPD unitWhen New York City’s mayor, Zohran Mamdani, unveiled a plan to close the city’s infamous Rikers Island jail last week, he spent much time thanking scores of officials, administrators and advocates, including with the Close Rikers campaign, a coalition that elevated long-running criticism of the abusive jail into a forceful demand that is now more than a decade old.“Today is not possible without them,” Mamdani said. “New York City will close Rikers Island once and for all.” Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T13:00:10+00:00",
-      "final_score": 0.3124,
-      "confidence": 31.2,
+      "final_score": 0.2597,
+      "confidence": 26.0,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
       "source": "BBC World",
-      "pubdate": "2026-11-29T05:44:25+00:00",
-      "final_score": 0.3119,
-      "confidence": 31.2,
+      "pubdate": "2026-11-29T17:36:28+00:00",
+      "final_score": 0.2531,
+      "confidence": 25.3,
       "category": "其他",
       "hit_keywords": []
     },
     {
-      "title": "Flames rise from burning ship near Strait of Hormuz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
-      "summary": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
+      "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+      "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
       "source": "Al Jazeera",
-      "pubdate": "2026-11-29T12:55:00+00:00",
-      "final_score": 0.3117,
-      "confidence": 31.2,
+      "pubdate": "2026-11-29T17:20:51+00:00",
+      "final_score": 0.251,
+      "confidence": 25.1,
       "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
+      "hit_keywords": []
     },
     {
-      "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-      "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
-      "summary": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T12:05:31+00:00",
-      "final_score": 0.3048,
-      "confidence": 30.5,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
-      "summary": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plotA new political nonprofit that aims to recruit “future statesmen” during what it calls America’s “cold civil war” is led by a former Heritage Foundation chief of staff who resigned amid antisemitism allegations.The group, called American Ascent, is chaired and funded by Thomas Klingenstein, a rightwing megadonor who also bankrolls the Claremont Institute, which played a prominent role in contesting the 2020 election. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-29T12:00:09+00:00",
-      "final_score": 0.3041,
-      "confidence": 30.4,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Thames Water creditors to offer UK government ‘golden share‘ in rescue proposal",
+      "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
       "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
       "summary": "Exclusive: Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firmCreditors to troubled Thames Water are expected to offer the UK government a “golden share” in the utility, giving ministers influence over its future as part of a proposed “best and final” rescue package.A consortium of creditors, called London &amp; Valley Water (L&amp;VW), are likely to file an enhanced financial deal for the UK’s largest water company as early as Monday. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T17:18:09+00:00",
-      "final_score": 0.3033,
-      "confidence": 30.3,
+      "final_score": 0.2506,
+      "confidence": 25.1,
       "category": "其他",
       "hit_keywords": []
-    },
-    {
-      "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
-      "summary": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T11:44:09+00:00",
-      "final_score": 0.3019,
-      "confidence": 30.2,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
-      "url": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
-      "summary": "Farmers are calling for review of any more returns of the rodent to the wild due to cases of bovine tuberculosisThe release of wild beavers in England is under threat, wildlife charities fear, after two were found dead with bovine tuberculosis (bTB).This disease is devastating to cattle herds, and is the justification for the mass culling of badgers, which also carry bTB. Farmers have suggested the release of beavers into the countryside should be stopped. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-29T17:04:41+00:00",
-      "final_score": 0.3014,
-      "confidence": 30.1,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-      "url": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
-      "summary": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T11:37:11+00:00",
-      "final_score": 0.3009,
-      "confidence": 30.1,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
     },
     {
       "title": "Man charged with murder of 16-year-old girl in Newham, east London",
@@ -454,71 +929,49 @@
       "summary": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania IslamA 48-year-old man has been charged with the murder of a 16-year-old girl at an east London family home.Milon Matubber of Newham will appear at Ealing magistrates ourt on Monday accused of killing Wania Islam. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T16:50:17+00:00",
-      "final_score": 0.2994,
-      "confidence": 29.9,
+      "final_score": 0.2467,
+      "confidence": 24.7,
       "category": "其他",
       "hit_keywords": []
     },
     {
-      "title": "成都混团世界杯开赛 国际乒联主席谈赛制发展与赛事前景",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739766.shtml",
-      "summary": "中新社成都11月29日电 (王利文)2026年成都国际乒联混合团体世界杯(简称“成都混团世界杯”)29日在成都开赛。国际乒乓球联合会主席、国际奥委会委员佩特拉·索林表示，混合团体赛制2028年将首次亮相洛杉矶奥运会，“将男女运动员凝聚在同一队伍并肩作战，充分彰显了乒乓球运动的平等精神和未来方向”。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:59:04+00:00",
-      "final_score": 0.2981,
-      "confidence": 29.8,
-      "category": "政治",
-      "hit_keywords": [
-        "主席"
-      ]
-    },
-    {
-      "title": "Who will reap the riches of the AI Gilded Age?",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-      "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gainsArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each.By Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang made his fortune in chips. Zara’s Amancio Ortega makes clothes. Rupert Murdoch owns rightwing TV. The heirs of Sam Walton’s Walmart empire made their billions from groceries. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-29T11:00:07+00:00",
-      "final_score": 0.2958,
-      "confidence": 29.6,
+      "title": "NFL week 12: Seahawks v 49ers latest, Texans edge Ravens in overtime – live",
+      "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
+      "summary": "Week 12 roundup: Giants comeback denies ColtsHow Rodgers exposed NFL’s underbelly | Mail GrahamIt’s GOOD! Ravens 0-3 Texans 11:30, 1st quarterK Fairbairn 41 yard field goal Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T23:39:39+00:00",
+      "final_score": 0.2436,
+      "confidence": 24.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "东西问·知味东方丨泰国总理阿努廷深圳夜吃潮汕砂锅粥，烟火气里见乡土情怀",
-      "url": "https://www.chinanews.com.cn/dxw/2026/11-29/10739739.shtml",
-      "summary": "中新社记者 程景伟",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:25:54+00:00",
-      "final_score": 0.2935,
-      "confidence": 29.3,
-      "category": "政治",
+      "title": "Who will reap the riches of the AI Gilded Age?",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gainsArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each.By Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang made his fortune in chips. Zara’s Amancio Ortega makes clothes. Rupert Murdoch owns rightwing TV. The heirs of Sam Walton’s Walmart empire made their billions from groceries. Continue reading...",
+      "source": "Guardian Business",
+      "pubdate": "2026-11-29T11:00:07+00:00",
+      "final_score": 0.2431,
+      "confidence": 24.3,
+      "category": "其他",
       "hit_keywords": [
-        "总理"
+        "AI"
       ]
     },
     {
-      "title": "Canadian FM: We’re entering this new world in a position of strength",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-      "summary": "Canada&#039;s finance minister says his country is building bridges abroad, as US trade war drags on",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T16:04:53+00:00",
-      "final_score": 0.2931,
-      "confidence": 29.3,
+      "title": "‘In tune’ Oscar Piastri takes positive steps after second straight F1 podium finish",
+      "url": "https://www.theguardian.com/sport/2026/nov/30/oscar-piastri-podium-mclaren-qatar-f1-grand-prix-2026",
+      "summary": "Australian finishes third for second in a row at Qatar Grand PrixDriver ‘definitely’ back after trying season, says McLaren bossOscar Piastri was pronounced to be “definitely back” by his McLaren team boss after the Australian’s late-season revival was underlined by another podium finish at a fascinating Qatar Grand Prix.New world champion Kimi Antonelli ended in a league of his own once more on Sunday (Monday AEDT) as he swept to a victory by over half-a-minute at Lusail in the penultimate F1 race of the year, ahead of his once-again luckless Mercedes teammate George Russell. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T23:29:43+00:00",
+      "final_score": 0.2422,
+      "confidence": 24.2,
       "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "Israeli settlers assault Spanish journalist as troops stand by",
-      "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-      "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T15:58:52+00:00",
-      "final_score": 0.2922,
-      "confidence": 29.2,
-      "category": "其他",
-      "hit_keywords": []
+      "hit_keywords": [
+        "AI"
+      ]
     },
     {
       "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
@@ -526,67 +979,23 @@
       "summary": "中新网北京11月29日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。",
       "source": "中新社",
       "pubdate": "2026-11-29T15:52:04+00:00",
-      "final_score": 0.2913,
-      "confidence": 29.1,
+      "final_score": 0.2386,
+      "confidence": 23.9,
       "category": "科技",
       "hit_keywords": []
     },
     {
-      "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
-      "url": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
-      "summary": "Trackhouse&#039;s Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati&#039;s champ Marquez.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T15:33:50+00:00",
-      "final_score": 0.2888,
-      "confidence": 28.9,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-      "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-      "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to “legitimise” its aggression.Speaking to the Guardian, Estonia’s prime minister, Kristen Michal, said he was optimistic the EU would stop Russians from taking part in sports competitions under their national flag and symbols. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-29T10:00:06+00:00",
-      "final_score": 0.2874,
-      "confidence": 28.7,
+      "title": "SPAIN ELECTIONS",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+      "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+      "source": "NPR News",
+      "pubdate": "2026-11-29T22:23:49+00:00",
+      "final_score": 0.233,
+      "confidence": 23.3,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
-    },
-    {
-      "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
-      "summary": "伊拉克最高司法委员会当地时间11月29日发表声明称，伊拉克卡尔赫刑事法院以加入极端组织“伊斯兰国”的罪名，判处该组织7名法国籍成员终身监禁，另外两名法国籍成员被判处15年监禁。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T14:59:05+00:00",
-      "final_score": 0.2839,
-      "confidence": 28.4,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
-      "url": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
-      "summary": "The Parliament of India will hold a special session on November 30 to discuss the government&#039;s new proposal.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T14:48:38+00:00",
-      "final_score": 0.2825,
-      "confidence": 28.2,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "张明敏香港首办个人演唱会 唱响《我的中国心》",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739777.shtml",
-      "summary": "中新网香港11月29日电 (记者 戴小橦)现年70岁的香港歌手张明敏《我的中国心》巡回演唱会香港站，28日晚在香港启德体育园启德体艺馆(竞技场)上演。这是张明敏出道40余年首次在香港举办个人专场演唱会。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T14:47:52+00:00",
-      "final_score": 0.2824,
-      "confidence": 28.2,
-      "category": "其他",
-      "hit_keywords": []
     },
     {
       "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
@@ -594,357 +1003,75 @@
       "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "source": "BBC World",
       "pubdate": "2026-11-29T14:47:03+00:00",
-      "final_score": 0.2823,
-      "confidence": 28.2,
+      "final_score": 0.2296,
+      "confidence": 23.0,
       "category": "其他",
       "hit_keywords": []
     },
     {
-      "title": "奥运冠军侯志慧：精神的力量能够推动人突破自我",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
-      "summary": "中新网北京11月29日电(记者 岳川)“中华体育精神是‘顽强拼搏’背后无数次‘再顶一下’的坚持，是‘科学求实’前提下拼尽全力却不盲目硬扛的清醒，更是一代代体育人薪火相传的‘为国争光’的信念与担当。”举重奥运冠军侯志慧这样阐述她对中华体育精神的理解。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T14:33:50+00:00",
-      "final_score": 0.2804,
-      "confidence": 28.0,
+      "title": "NFL roundup: Giants stage late comeback over Colts; Cousins beats former team Atlanta",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/nfl-roundup-sunday-football-scores",
+      "summary": "Jaguars maintain control of AFC South with winJoe Burrow’s Bengals win in Cincinnati downpourMinnesota’s defense returned to form by flustering Michael Penix Jr into three fourth-quarter turnovers, and the Vikings outlasted the Atlanta Falcons to give Kirk Cousins a victory over his former team. Myles Price scored on a 99-yard return of the opening kickoff. Then Cousins gave the Vikings their first opening-drive touchdown this season with a 19-yard scoring pass to TJ Hockenson for a 14-0 lead. The Vikings improved to 8-3. The Falcons dropped to 3-8. Penix had three interceptions and a lost fumble, giving him 10 turnovers with only one touchdown pass over the last four games. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T21:42:20+00:00",
+      "final_score": 0.2273,
+      "confidence": 22.7,
       "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "国际乒联混团世界杯成都开赛 中国队一日双赛轻松晋级",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
-      "summary": "中新社成都11月29日电 (王利文)2026年成都国际乒联混合团体世界杯(“成都混团世界杯”)29日开赛。中国队一日双赛，在小组赛中先后以8:1战胜巴西队、印度队，取得两连胜。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T14:31:34+00:00",
-      "final_score": 0.2801,
-      "confidence": 28.0,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "source": "BBC World",
-      "pubdate": "2026-11-29T14:09:46+00:00",
-      "final_score": 0.2771,
-      "confidence": 27.7,
-      "category": "其他",
-      "hit_keywords": []
+      "hit_keywords": [
+        "AI"
+      ]
     },
     {
       "title": "Why Spain's election is so important",
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
       "source": "BBC World",
       "pubdate": "2026-11-29T08:41:47+00:00",
-      "final_score": 0.2765,
-      "confidence": 27.7,
+      "final_score": 0.2239,
+      "confidence": 22.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "广西第十一届残运会暨第六届特奥会首金诞生",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739771.shtml",
-      "summary": "中新网北海11月29日电 (张广权 翟李强)11月29日，广西壮族自治区第十一届残疾人运动会暨第六届特殊奥林匹克运动会(以下简称：残特奥会)在北海开赛。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T14:03:58+00:00",
-      "final_score": 0.2763,
-      "confidence": 27.6,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "【百万庄小课堂】冰雪季当心：寒冷环境警惕代谢“收支错位”",
-      "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076339.shtml",
-      "summary": "冬季冰雪运动、户外赏雪时不少人在户外不觉得饿，回到暖和屋里就想吃高热量食物，这种现象本质是人体体温调节优先级高于摄食调节，在激素、血液重新分布的共同作用下，能量消耗与食欲信号出现了时间差，从而形成代谢“收支错位”。在青海等高海拔地区，这一现象会更为明显。如何在低温环境下避免这种代谢“收支错位”？记者前往国家区域医疗中心(青海)西安交通大学第一附属医院青海医院请医生解答。(刘洋 青海西宁报道)",
-      "source": "中新社",
-      "pubdate": "2026-11-29T14:02:15+00:00",
-      "final_score": 0.276,
-      "confidence": 27.6,
-      "category": "社会",
-      "hit_keywords": []
-    },
-    {
-      "title": "圭亚那：在“世界针灸周”遇见“中国”",
-      "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739768.shtml",
-      "summary": "中新网圭亚那乔治敦11月29日电 (林春茵 洪顾麒 周树林)一枚银针、一碟药膳、一只中药香囊、一套太极拳……近日，第22批中国援圭亚那医疗队在圭亚那首都乔治敦驻地举办“世界针灸周”主题文化交流活动。中国驻圭亚那大使杨扬、圭亚那大学孔子学院师生及当地外交、医疗等领域人士共襄盛举。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T14:00:40+00:00",
-      "final_score": 0.2758,
-      "confidence": 27.6,
-      "category": "政治",
-      "hit_keywords": []
-    },
-    {
-      "title": "短道速滑世巡赛上海站收官 荷兰队获5金成最大赢家",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739765.shtml",
-      "summary": "中新社上海11月29日电 (记者 缪璐)2026—2027赛季国际滑联短道速滑世界巡回赛上海站29日收官。本站赛事共产生9枚金牌，荷兰队获得男子和女子500米、男子1000米个人单项、男子5000米接力、2000米混合团体接力5枚金牌，成为最大赢家。中国队本站在男子500米个人单项和女子3000米接力项目中均收获铜牌。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:56:22+00:00",
-      "final_score": 0.2752,
-      "confidence": 27.5,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "第四届“中医药前沿交叉技术”博士后学术交流活动在漳州开幕",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml",
-      "summary": "中新网漳州11月29日电 (张金川 林昕蓉 杨婉真)11月29日，以“数智技术驱动中医药研究范式变革”为主题的第四届“中医药前沿交叉技术”博士后学术交流活动在福建漳州开幕。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:55:30+00:00",
-      "final_score": 0.2751,
-      "confidence": 27.5,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "中俄经贸往来升温 专家建议延伸产业链合作",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
-      "summary": "中新网广州11月29日电 (记者 程景伟)俄罗斯会展企业ITE集团首席执行官德米特里近日在广州表示，在他看来，真正值得中国企业关注的已不是俄罗斯“有没有市场”，而是在汽车、智能手机、工程机械、工业设备等主力品类中，中国供给已从俄罗斯的进口“备选”变为“默认选项”。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:52:13+00:00",
-      "final_score": 0.2747,
-      "confidence": 27.5,
-      "category": "国际",
-      "hit_keywords": []
-    },
-    {
-      "title": "四川阿坝县文旅推介走进广州 对接大湾区客源市场",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739762.shtml",
-      "summary": "中新网广州11月29日电 (记者 程景伟)以“四川有个阿坝县·跨粤山海来相见”为主题的推介活动29日在广州举行。此次阿坝县以独立城市文旅品牌形象系统对接粤港澳大湾区客源市场，加快推进“川甘青结合部生态文化旅游目的地”建设。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:50:17+00:00",
-      "final_score": 0.2744,
-      "confidence": 27.4,
-      "category": "社会",
-      "hit_keywords": []
-    },
-    {
-      "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
-      "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
-      "summary": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T13:45:06+00:00",
-      "final_score": 0.2737,
-      "confidence": 27.4,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "韩红获颁香港“行政长官社区服务奖状”",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739761.shtml",
-      "summary": "中新网香港11月29日电 (记者 戴小橦)香港特区2026年度勋衔颁授典礼11月28日至29日在香港礼宾府宴会厅举行。中国内地歌手、北京韩红爱心慈善基金会发起人韩红获颁“行政长官社区服务奖状”。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:40:07+00:00",
-      "final_score": 0.273,
-      "confidence": 27.3,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-      "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-      "summary": "Saudi-led coalition spokesman Turki al-Maliki says the &#039;best solution is the political solution&#039;.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T13:40:35+00:00",
-      "final_score": 0.273,
-      "confidence": 27.3,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "海外华文媒体探访云南和顺古镇 冀把侨乡故事讲给世界听",
-      "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739759.shtml",
-      "summary": "中新网云南保山11月29日电 (时文枝)“和顺古镇空间规模不大，但文化根脉深厚、内涵覆盖维度广，是一座文化密度极高的特色古镇，也是中华传统文化的一个生动缩影。”29日，参加“侨见云南·四海同声”2026年海外华文媒体云南行的美国《美中报导》总编辑禤志文，在结束和顺古镇的参访行程后感慨不已。“这里的故事值得写，更值得带回去讲给更多海外读者听。”",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:34:18+00:00",
-      "final_score": 0.2722,
-      "confidence": 27.2,
-      "category": "国际",
-      "hit_keywords": []
-    },
-    {
-      "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-      "summary": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T13:26:13+00:00",
-      "final_score": 0.271,
-      "confidence": 27.1,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "“星润童心”慈善项目落地广州市天河区启慧学校",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739756.shtml",
-      "summary": "中新网广州11月29日电 (记者 孙秋霞)2026年广州市天河区启慧学校亲子融合趣味运动会暨普特融合嘉年华28日在广州举行。活动现场，由广东省星河湾慈善基金会、广州市教育基金会共同支持的“星润童心”慈善项目正式启动，落地天河区启慧学校。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:23:04+00:00",
-      "final_score": 0.2706,
-      "confidence": 27.1,
-      "category": "社会",
-      "hit_keywords": []
-    },
-    {
-      "title": "“我们衢州见”2026中美民间友好交流活动在北京举行",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739755.shtml",
-      "summary": "中新网北京11月29日电 (刘梦青 蓝晨)血火铸友谊，携手向未来——“我们衢州见(See You in Quzhou)”2026中美民间友好交流活动29日在北京外交学院举行。约180位中美民间友好人士、学者、文艺工作者和青年学生代表齐聚北京，共赴一场跨越时空的友谊之约。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:22:16+00:00",
-      "final_score": 0.2705,
-      "confidence": 27.0,
-      "category": "政治",
-      "hit_keywords": []
-    },
-    {
-      "title": "美国杜立特突袭者协会董事：冀以“杜立特情谊”为纽带促美中友谊",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739757.shtml",
-      "summary": "中新社北京11月29日电 (刘梦青)“美国和中国是朋友，希望我们能建立更深厚的友谊。”美国杜立特突袭者协会荣誉队员、董事马修·科尔曼29日在北京接受中新社记者采访时表示，希望以“杜立特情谊”为纽带，推动两国人民相知相亲。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:21:18+00:00",
-      "final_score": 0.2704,
-      "confidence": 27.0,
-      "category": "国际",
-      "hit_keywords": []
-    },
-    {
-      "title": "全国24支醒狮队伍齐聚广州争夺狮王桂冠",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739754.shtml",
-      "summary": "中新网广州11月29日电 (记者 王坚)“2026年中国狮王超级挑战赛”29日在广州落下赛幕。作为国家级龙狮顶级赛事，赛事集结全国24支顶尖醒狮队伍同台竞技，以狮为媒、以赛会友，共逐狮王荣誉。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:20:20+00:00",
-      "final_score": 0.2702,
-      "confidence": 27.0,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "良法善治·回响｜把法律交给人民",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739750.shtml",
-      "summary": "定格两个瞬间，读懂一堂大课。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:19:58+00:00",
-      "final_score": 0.2702,
-      "confidence": 27.0,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-      "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
-      "summary": "Thousands of Sudanese have gone missing in a war that has divided the country.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T13:14:03+00:00",
-      "final_score": 0.2694,
-      "confidence": 26.9,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "新一届云南省委领导班子选举产生 莫高义当选省委书记",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml",
-      "summary": "中新网昆明11月29日电 (记者 陈静 缪超)中共云南省委十二届一次全会29日在昆明举行。会议选举莫高义为省委书记，刘奇凡、刘洪建为省委副书记。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T13:10:47+00:00",
-      "final_score": 0.2689,
-      "confidence": 26.9,
-      "category": "政治",
-      "hit_keywords": []
-    },
-    {
-      "title": "美食文旅节目《寻味山海》在北京昌平觅燕山栗林好风味",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739748.shtml",
-      "summary": "中新网北京11月29日电 大型风物美食文旅节目《寻味山海》28日晚在总台综合频道播出，观众跟随主持人走进北京市昌平区，共赴燕山栗林下的风物之约。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T12:57:22+00:00",
-      "final_score": 0.267,
-      "confidence": 26.7,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "2026年粤港澳大湾区匹克球公开赛广州站开赛",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739746.shtml",
-      "summary": "中新网广州11月29日电 (记者 张璐)2026年粤港澳大湾区匹克球公开赛广州站暨南粤杯匹克球精英赛CPC-600(简称“赛事”)11月27日至28日举行，汇聚来自全国各地的顶尖参赛选手、奥运冠军和世界冠军等参加。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T12:56:52+00:00",
-      "final_score": 0.267,
-      "confidence": 26.7,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "（乡村行·看振兴）贵州水城：农民画讲述幸福故事",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739745.shtml",
-      "summary": "中新网贵阳11月29日电 (记者 张伟)在贵州省六盘水市水城农民画院内，一幅幅色彩浓烈、构图自由奔放的水城农民画依次陈列，苗族、彝族、布依族等各族农民绘制的画卷，向海内外讲述乌蒙山区民众的幸福故事，彰显乡村振兴的美好生活图景。",
-      "source": "中新社",
-      "pubdate": "2026-11-29T12:56:02+00:00",
-      "final_score": 0.2669,
-      "confidence": 26.7,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
-      "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
-      "summary": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T12:50:44+00:00",
-      "final_score": 0.2661,
-      "confidence": 26.6,
-      "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-      "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-28T18:44:41+00:00",
-      "final_score": 0.2653,
-      "confidence": 26.5,
+      "title": "‘You can go and look’: South Africa coach claims officials missed pivotal France penalty",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/rugby-union-nations-championship-south-africa-france-coach-claims-officials-missed-illegal-tackle",
+      "summary": "Felix Jones questions call after Springboks’ late defeatAssistant handling media due to Rassie Erasmus’s banSouth Africa were left questioning a “frustrating” late refereeing decision that they believed cost them dearly in a thrilling Nations Championship final which was ultimately settled by France’s Théo Attissogbe’s last-gasp try at Twickenham.The Springboks were leading 34-33 with a few seconds to go after Manie Libbok’s 79th-minute penalty and were in possession of the ball near the halfway line with both sides down to 14 men. The referee, Karl Dickson, awarded a scrum to France, however, and though it was uncontested – meaning Les Bleus had to be further reduced to 13 men – Fabien Galthié’s men worked the ball upfield for Attissogbe’s dramatic score. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T21:16:19+00:00",
+      "final_score": 0.2237,
+      "confidence": 22.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-      "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
-      "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into spaceEuropean leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme.Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence on the US for getting astronauts into space. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-29T07:00:03+00:00",
-      "final_score": 0.2624,
-      "confidence": 26.2,
+      "title": "Sawe’s sub two-hour London Marathon named World Athletics moment of the year",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/sabastian-sawe-london-marathon-josh-kerr-masai-russell-world-athletics-awards",
+      "summary": "Sawe’s historic run beats Josh Kerr into second placeHurdler Masai Russell named female athlete of the yearSabastian Sawe’s historic sub-two-hour London Marathon victory in April has been named World Athletics’ moment of the year, narrowly beating Britain’s Josh Kerr’s mile world record into second place.The Kenyan, whose time of 1hr 59min 30sec made him the first athlete to break the two-hour barrier in an official race, received the award from Sir Mo Farah during an awards ceremony in Monaco. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T20:30:59+00:00",
+      "final_score": 0.2174,
+      "confidence": 21.7,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-      "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-      "summary": "Supporters of ousted Prime Minister Sheikh Hasina clash with members of the governing BNP party.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T12:16:59+00:00",
-      "final_score": 0.2614,
-      "confidence": 26.1,
+      "title": "Arsenal 2-2 Manchester City: Premier League – as it happened",
+      "url": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
+      "summary": "Manchester City led the champions twice in a dramatic game that included multiple VAR controversiesDeclan Rice is the shock absentee from the Arsenal team. He picked up a dead leg in the Champions League game against Borussia Dortmund on Tuesday night and while it is not serious and he was almost able to shake it off, the decision has been taken not to risk him.Andoni Iraola lamented a lack of “cleanness and sharpness” from Liverpool as their impressive recent run came to a halt in the 249th Merseyside derby at Everton. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T19:35:02+00:00",
+      "final_score": 0.2096,
+      "confidence": 21.0,
       "category": "其他",
-      "hit_keywords": []
-    },
-    {
-      "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
-      "summary": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T12:15:03+00:00",
-      "final_score": 0.2612,
-      "confidence": 26.1,
-      "category": "其他",
-      "hit_keywords": []
+      "hit_keywords": [
+        "AI"
+      ]
     },
     {
       "title": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
@@ -952,8 +1079,47 @@
       "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in governmentJess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the makingElection winners and losers – in picturesSee all of our Victorian state election coverageGet our daily political email, free app or daily news podcastEllen Sandell, the leader of the Victorian Greens, said the result was “quite extraordinary”, suggesting the party could be in contention to be the opposition.“We have at least doubled our numbers and there are a whole host of seats that could still end up in the Greens column after more counting,” she told the ABC. “And, you know, potentially we could end up even being the opposition here in Victoria. And that’s because people really I think they really connected with our message of that politics should work for people, not just big profit and care and compassion over cruelty.”Whether the Greens are the official opposition or not, we will be the real progressive alternative and opposition that Victorians deserve … The Greens are the ones who will be the real progressive opposition here in Victoria. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T06:39:26+00:00",
-      "final_score": 0.2595,
-      "confidence": 26.0,
+      "final_score": 0.2069,
+      "confidence": 20.7,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "source": "WSJ Markets",
+      "pubdate": "2026-11-29T19:00:00+00:00",
+      "final_score": 0.2047,
+      "confidence": 20.5,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/chiefs-justin-tucker-harrison-butker-nfl",
+      "summary": "Tucker was banned under NFL’s conduct policyButker has missed eight of 23 FG attempts this seasonThe Kansas City Chiefs have benched struggling kicker Harrison Butker and elevated Justin Tucker from their practice squad for Thursday’s game against the Los Angeles Rams.“Sometimes you have to take a step back and move ⁠forward,” Chiefs head coach Andy Reid said on Sunday. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T18:57:31+00:00",
+      "final_score": 0.2044,
+      "confidence": 20.4,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
+      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+      "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League’s financial rules have seen to that. They continue to await the result of their appeal against the verdict – and the sanctions that will surely follow. But at the end of a pulsating game here, City could not help it. To put it bluntly, they felt robbed.Enzo Maresca and his players were unhappy at how Arsenal were able to equalise from a corner towards the end of regulation time, arguing that Gabriel Magalhães had stuck an elbow into the back of Gianluigi Donnarumma’s neck. It looked like a foul, albeit the City goalkeeper had to be stronger. It has been a difficult season for him. This was another bad moment. The video assistant referee (VAR), Darren England, focused on whether Jurriën Timber had used a hand to smuggle the ball over the line. He had not. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T18:54:34+00:00",
+      "final_score": 0.204,
+      "confidence": 20.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -965,71 +1131,71 @@
       "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary voteLive votes tracker, map and seat countsGet our daily political email, free app or daily news podcastVictorian One Nation candidates and campaigners have questioned whether the party did everything it could to secure the number of lower house seats they expected given a statewide primary vote of about 20%.One Nation was projected to have secured two lower house seats but has been hurt by Labor’s poor performance in traditionally safe seats, where Labor fell to third place with preferences flowing to the Liberals.Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T06:15:54+00:00",
-      "final_score": 0.2563,
-      "confidence": 25.6,
+      "final_score": 0.2036,
+      "confidence": 20.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "Reconstruction: How America rewrote the end of slavery",
-      "url": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-      "summary": "Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?",
-      "source": "Al Jazeera",
-      "pubdate": "2026-11-29T11:26:00+00:00",
-      "final_score": 0.2543,
-      "confidence": 25.4,
+      "title": "Sindarov punishes late Gukesh blunder to draw first blood in world chess title match",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/world-chess-championship-game-5-gukesh-sindarov-draw",
+      "summary": "Challenger takes 3–2 lead with first decisive game Gukesh’s queen trade leads to losing rook endgameReigning champion has white in Monday’s Game 6All your Gukesh v Sindarov questions, answeredFor four games and four draws, Uzbekistan’s Javokhir Sindarov and India’s Gukesh Dommaraju had given each other almost nothing. Then, in the deep waters of Sunday’s fifth meeting at the Fondation Martin Bodmer in Geneva, the defending champion offered a trade of queens under mounting time pressure that left Sindarov abruptly staring at a winning rook endgame. The challenger coolly seized on the blunder, going on to win in 47 moves and just over four hours to take a 3–2 lead in the world chess championship.The first decisive result of the best-of-14-games match came out of nowhere. Gukesh had defended a difficult position resourcefully and the tightly wound game appeared headed for a fifth straight bloodless result. But finding the right moves had cost the champion dearly on the clock. He had 7min 57sec left to make nine more of them before the time control when he played the critical 31 … Qd2, a cruel mistake that could go a long way towards determining who leaves Switzerland with the sport’s biggest prize. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T18:46:01+00:00",
+      "final_score": 0.2028,
+      "confidence": 20.3,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+      "source": "NPR News",
+      "pubdate": "2026-11-29T18:18:29+00:00",
+      "final_score": 0.199,
+      "confidence": 19.9,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
+      "url": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
+      "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continuedThe warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today.Ted Kravitz confirms that Ferrari have fixed the “small issue” with Leclerc’s car. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T17:55:49+00:00",
+      "final_score": 0.1958,
+      "confidence": 19.6,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+      "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 LeverkusenComo outclass Juventus, Napoli held at SassuoloRaphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠Deportivo A ⁠Coruña ​5-1 at Riazor on Sunday ⁠to move five points clear at ⁠the top of ​La Liga ‌before next ‌week’s showdown with ‌their nearest challengers Atlético Madrid.Lamine Yamal and Dani Olmo also scored as Hansi Flick’s ‌side climbed to 39 points, with ​Diego Simeone’s Atleti – who won 3-2 on Saturday at struggling Elche – on 34 before Wednesday’s meeting ⁠at Camp Nou. Real ​Madrid are ​third on ​33 points after their ​surprise ‌2-1 ​home ​defeat by Alavés on Saturday. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T23:09:40+00:00",
+      "final_score": 0.1944,
+      "confidence": 19.4,
       "category": "其他",
       "hit_keywords": []
     },
     {
-      "title": "South Africa v France: Nations Championship rugby union final – live",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
-      "summary": "Nations Championship updates; 4.40pm GMT kick-off Sign up to get The Breakdown newsletter | Email DanielBig cheers for Dupont, Jalibert and Ramos when their names were called out by the announcer.Is there a better 9-10-15 axis in the game? Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-29T17:22:41+00:00",
-      "final_score": 0.2439,
-      "confidence": 24.4,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Qatar Grand Prix: Formula One race updates – live",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
-      "summary": "Updates from Lusail International Circuit, 4pm GMT start Get in touch: email Alex and follow us over on BlueSkyThe warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today.Ted Kravitz confirms that Ferrari have fixed the “small issue” with Leclerc’s car. Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-29T17:22:08+00:00",
-      "final_score": 0.2438,
-      "confidence": 24.4,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "NFL week 12: Falcons v Vikings, Ravens v Texans, Saints v Bengals, and more – live",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
-      "summary": "Howard Bryant: Rodgers exposes the NFL’s underbellyTagovailoa released by Falcons | And message GrahamHi and hello football fans, what a week it has been in the NFL. A Thanksgiving bonanza tripleheader … turkey legs to the Bears, Eagles and Bills, explosive ructions in Pittsburgh with Aaron Rodgers being cut and him going apocalyptic in his takedown of head coach Mike McCarthy and … AND the Steelers then crushing the Broncos without him on Black Friday. And quickly from one feast to another as we gear up for six early window games kicking off at 12pm CST/1pm EST/6pm GMT (home teams listed second):(3-7) New Orleans Saints v Cincinnati Bengals (7-3)(4-7) Baltimore Ravens v Houston Texans (4-6)(6-3-1) New York Giants v Indianapolis Colts (3-8)(1-9) Tennessee Titans v Jacksonville Jaguars (7-3)(3-8) New York Jets v Miami Dolphins (1-9)(3-7) Atlanta Falcons v Minnesota Vikings (7-3) Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-29T17:15:14+00:00",
-      "final_score": 0.2429,
-      "confidence": 24.3,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "McPake’s stunner helps Hearts grab slice of revenge on damaging weekend for Celtic",
+      "title": "McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic",
       "url": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
-      "summary": "It will take a title or even trophy win for Hearts at the expense of Celtic to mean true redemption for events of May. Nonetheless, Gorgie went giddy at this success for men who swaggered in maroon. Celtic, who thumped Hearts 7-1 to rub salt into open wounds from the Scottish Premiership’s 2025-26 finale, were comfortably swatted aside. Hearts took extra satisfaction in claiming victory from a goal behind.There was, however, a grim element: the Celtic winger Yang Hyun-jun appeared to claim racist abuse from a Hearts supporter in Tynecastle’s main stand, shortly after the hour mark. The referee Nick Walsh duly held talks with a Hearts official. Hearts confirmed a supporter had been arrested and club officials had apologied to their Celtic counterparts. Continue reading...",
+      "summary": "Hearts and their supporters had waited six long months for this. Only a trophy win for the Edinburgh club at the expense of Celtic may exorcise ghosts from May, when the 2025-26 season concluded in agonising ­fashion for them in Glasgow. This was, however, an afternoon of maroon redemption; even more so given the 7-1 thumping dished out to them by Celtic in October. From the position of a goal behind, Hearts roared back to remind Scottish football they remain a credible force.This proved a troubling weekend for Celtic. Rangers’ late, late show over Falkirk had planted the Ibrox side atop the league before Martin O’Neill and his players reached Edinburgh. Rather than respond in kind, Celtic wilted when Hearts gained a foothold in proceedings. Celtic’s annual general meeting on Tuesday was likely to be a platform for disillusioned ­supporters even before this defeat. The tone of that get together has now been cranked up several notches. The ragged, unsophisticated nature of Celtic’s performance must worry&nbsp;O’Neill. Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T16:59:37+00:00",
-      "final_score": 0.2407,
-      "confidence": 24.1,
+      "final_score": 0.188,
+      "confidence": 18.8,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1041,8 +1207,8 @@
       "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousandsRodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.The 81-year-old, who once said he would be “happy to slaughter” millions of drug addicts, has been awaiting trial in a detention cell in the Netherlands after being dramatically arrested in Manila last year and flown to The Hague on a chartered jet. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T04:00:04+00:00",
-      "final_score": 0.2374,
-      "confidence": 23.7,
+      "final_score": 0.1847,
+      "confidence": 18.5,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1054,8 +1220,8 @@
       "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
       "source": "NPR News",
       "pubdate": "2026-11-29T16:32:50+00:00",
-      "final_score": 0.237,
-      "confidence": 23.7,
+      "final_score": 0.1843,
+      "confidence": 18.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1067,8 +1233,8 @@
       "summary": "The Seagulls slipped up for a second successive week while Bournemouth made it 11 straight victoriesDominic Booth is here and the football is not far away – kick-off is in 15 minutes’ time.Manchester United will be bottom of the Premier League if Crystal Palace beat Hull at Selhurst Park this afternoon. In case you’ve been living under a rock, here’s how Mauricio Pochettino’s first home game in charge went down yesterday … Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T16:29:47+00:00",
-      "final_score": 0.2365,
-      "confidence": 23.7,
+      "final_score": 0.1839,
+      "confidence": 18.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1077,37 +1243,37 @@
     {
       "title": "Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth",
       "url": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
-      "summary": "Another defeat for Brighton, their dream sequence is coming to a jolting halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much on, though losing the last game before December, a calendar month where Fabian Hürzeler is yet to enjoy victory, was untimely.Has Sergej Jakirovic, Hull’s victorious head coach last week, hit on a blueprint to calm the Brighton storm? Would Matthias Jaissle, with shared history from Hoffenheim days with both Hürzeler and Pascal Gross, follow a similar pathway? Is it acceptable for a Newcastle team to dig a trench? If a 2-2 draw with Arsenal suggested an uneven Newcastle season had grounds for improvement, here was the proof things can get better. Continue reading...",
+      "summary": "Another defeat for Brighton. Their dream sequence is grinding to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much on, though losing their last game before December, a calendar month where Fabian Hürzeler is yet to enjoy victory, was untimely.Had Sergej Jakirovic, Hull’s victorious head coach last week, hit on a blueprint to calm the Brighton storm? Would Matthias Jaissle, with shared history from Hoffenheim days with both Hürzeler and Pascal Gross, follow a similar pathway? A 2-2 draw with Arsenal suggested an uneven Newcastle season had grounds for improvement. “If you show like that against – at the moment – the best team in Europe you can challenge any team,” said Jaissle. Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T16:25:20+00:00",
-      "final_score": 0.2359,
-      "confidence": 23.6,
+      "final_score": 0.1832,
+      "confidence": 18.3,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "James Maddison scores direct from corner as Tottenham win at 10-man Sunderland",
+      "title": "Maddison scores direct from a corner as Tottenham win at 10-man Sunderland",
       "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
-      "summary": "Once again, this fixture proved synonymous with suffering and sadness. The only difference was that, this time, Tottenham were the team inflicting the wounds.Almost eight months on from Roberto De Zerbi’s first game in charge of a then relegation-threatened Spurs ended in a debilitating 1-0 defeat that left players close to tears in the away dressing room, it was Sunderland’s turn to feel doubt-inducing pain. Continue reading...",
+      "summary": "Once again, this fixture proved synonymous with suffering and sadness. The only difference was that, this time, Tottenham were the team inflicting the wounds.Almost eight months on from Roberto De Zerbi’s first game in charge of a then relegation-threatened Spurs, which ended in a debilitating 1-0 defeat here that left players in the away dressing room close to tears, it was Sunderland’s turn to feel doubt-inducing pain. Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T16:23:49+00:00",
-      "final_score": 0.2357,
-      "confidence": 23.6,
+      "final_score": 0.183,
+      "confidence": 18.3,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
     },
     {
-      "title": "McBurnie on target again for Hull to give Crystal Palace and Frank that sinking feeling",
+      "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
       "url": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
-      "summary": "A match that began in bright sunshine ended under dark clouds and you don’t need the mind of a poet to see a message for Crystal Palace there. After conceding three goals to a promoted side for the third time this season, Thomas Frank’s honeymoon as Palace manager is over. Sergej Jakirovic’s Hull were stronger and smarter than their hosts and only a late flurry once the game was already gone made the scoreline look respectable.Hull took control of the first half to enter the break with a deserved lead thanks to the talismanic Oli McBurnie. Sorba Thomas scored his first Premier League goal just after the break to effectively end the contest, while a delicious third by Regan Slater sealed the deal. Jørgen Strand Larsen and Adam Wharton got on the scoresheet for Palace after the 90 minutes were up, but the boos rang out lustily when the final whistle blew. Continue reading...",
+      "summary": "A match that began in autumn sunshine ended in wintry darkness and you don’t need the mind of a poet to see a message for Crystal Palace there. After conceding three goals to a promoted side for the third time this season, Palace remain rooted to the bottom of the table and Thomas Frank’s honeymoon as manager is definitively over.The Dane was already casting forward to the transfer window as he looked to pick the bones out of this capitulation, with two late consolation goals only giving the scoreline a veneer of respectability. Sergej Jakirovic’s side were stronger and smarter than their hosts and continued the form that has taken the Premier League by surprise. While the Serb insists “our target is clear, we’re not looking up”, Hull now have an eight-point gap to the relegation zone. Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T16:17:49+00:00",
-      "final_score": 0.2349,
-      "confidence": 23.5,
+      "final_score": 0.1822,
+      "confidence": 18.2,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1119,19 +1285,45 @@
       "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
       "source": "BBC Business",
       "pubdate": "2026-11-29T08:54:20+00:00",
-      "final_score": 0.2333,
-      "confidence": 23.3,
+      "final_score": 0.1806,
+      "confidence": 18.1,
       "category": "其他",
       "hit_keywords": []
     },
     {
-      "title": "Scotland 26-34 Argentina: Nations Championship rugby union – as it happened",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
-      "summary": "Argentina end year on a high by running in five tries to four as they outmuscle and outplay a Scottish side that failed to produce the goods. Ooh, how’s this for a cracking stat from ITV:There has been a different winner in each of the kast seven meetings between Scotland and Argentina. Continue reading...",
+      "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+      "summary": "Liverpool head coach says draw ‘not a good point for us’David Moyes pleased with ‘a committed performance’Andoni Iraola lamented a lack of “cleanness and sharpness” from Liverpool as their impressive recent run came to a halt in the 249th Merseyside derby at Everton.Dominik Szoboszlai appeared to have set Liverpool on course for a fourth successive win in all competitions, and fourth consecutive derby triumph for the first time since 1991, with a fifth-minute opener at Hill Dickinson Stadium. But an unfortunate own goal from the Liverpool defender Jeremie Frimpong, plus a determined response from David Moyes’s team, gave Everton a deserved share of the spoils. Continue reading...",
       "source": "Guardian Sport",
-      "pubdate": "2026-11-29T15:31:03+00:00",
-      "final_score": 0.2284,
-      "confidence": 22.8,
+      "pubdate": "2026-11-29T15:54:34+00:00",
+      "final_score": 0.179,
+      "confidence": 17.9,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access servicesDepartment for Work and Pensions confirms cyber-attack on its systemsCyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits services.Lucy Powell, the education secretary, refused to speculate on whether Russia could be behind the attack and was unable to say when the Department for Work and Pensions online system would be restored, but said benefit payments were continuing as normal. Continue reading...",
+      "source": "Guardian Technology",
+      "pubdate": "2026-11-29T15:47:03+00:00",
+      "final_score": 0.1779,
+      "confidence": 17.8,
+      "category": "其他",
+      "hit_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Police called to Manchester United’s training ground after fan protest",
+      "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
+      "summary": "GMP called to Carrington training complex on SundayNo arrests after protest ‘passed peacefully and dispersed’Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests were made.It is understood there were very few people at the Carrington complex, with the players being on a day off following United’s 4-0 home defeat to Brentford. That match had seen fans ramp up their protests against the club’s ownership and plans to demolish Old Trafford. Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T15:20:07+00:00",
+      "final_score": 0.1742,
+      "confidence": 17.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1143,8 +1335,8 @@
       "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
       "source": "WSJ Markets",
       "pubdate": "2026-11-29T15:15:00+00:00",
-      "final_score": 0.2262,
-      "confidence": 22.6,
+      "final_score": 0.1735,
+      "confidence": 17.3,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1156,21 +1348,8 @@
       "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
       "source": "BBC World",
       "pubdate": "2026-11-29T02:28:05+00:00",
-      "final_score": 0.2246,
-      "confidence": 22.5,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "source": "WSJ Markets",
-      "pubdate": "2026-11-29T15:00:00+00:00",
-      "final_score": 0.2241,
-      "confidence": 22.4,
+      "final_score": 0.172,
+      "confidence": 17.2,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1182,8 +1361,8 @@
       "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
       "source": "BBC World",
       "pubdate": "2026-11-29T02:17:31+00:00",
-      "final_score": 0.2232,
-      "confidence": 22.3,
+      "final_score": 0.1705,
+      "confidence": 17.0,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1195,8 +1374,8 @@
       "summary": "The rift between the quarterback and the Pittsburgh Steelers was greeted with sadness by the pundit class. But the league has much larger issuesDuring half-time of the NFL’s Thanksgiving Day finale between the Chiefs and Bills, NBC analyst and former Pittsburgh Steelers head coach Mike Tomlin referred to this week’s Aaron Rodgers-Mike McCarthy disaster as a “dumpster fire.”Tomlin may have intended for his analysis to pertain only to the Steelers, but his description indicted the totality of the NFL universe today, from the behavior of one of its iconic players, to the chaos surrounding arguably the most stable franchise in league history, to the embarrassing demystification of coach culture. Simultaneously, the rift exposed the NFL’s league-sanctioned punditry as woefully ill-equipped to handle even the most basic of repertorial tasks. Maybe journalism actually matters after all. Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T14:49:26+00:00",
-      "final_score": 0.2226,
-      "confidence": 22.3,
+      "final_score": 0.1699,
+      "confidence": 17.0,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1208,34 +1387,8 @@
       "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
       "source": "BBC World",
       "pubdate": "2026-11-29T02:00:28+00:00",
-      "final_score": 0.2208,
-      "confidence": 22.1,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Marc Márquez ‘eternally grateful’ as he ends glittering MotoGP career at Valencia GP",
-      "url": "https://www.theguardian.com/sport/2026/nov/28/marc-marquezs-bike-fire-delay-final-sprint-motogp-ducati",
-      "summary": "Eight-time champion finishes second in his final race‘I’ve felt the love of the fans, I’ve received a lot of thanks’Marc Márquez brought the curtain down on his glittering career with a second-place finish at the season finale ­Valencia Grand Prix on Sunday, won by Raúl&nbsp;Fernández.Spanish Ducati rider Márquez, 33, announced his retirement on Friday after sealing a record-equalling eighth world title in the premier class of motorcycling the previous weekend in Portugal. Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-29T14:30:09+00:00",
-      "final_score": 0.2199,
-      "confidence": 22.0,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Everton 1-1 Liverpool: Premier League – as it happened",
-      "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
-      "summary": "Dominik Szoboszlai put Liverpool ahead early on, but Everton equalised with a Jeremie Frimpong own goal to secure a pointAs for Liverpool, the’ll surely want Barcola and Isak to run off Keane, who lacks pace, while feeding Ngumoha as often as possible – his soft feet, bouncing gait and willingness to attack his man will make this a busy afternoon for Jake O’Brien. I also wonder if Wirtz will fancy his chances against Branthwaite, a physical monster but occasionally lumbering and impetuous/So where is the game? Everton will, I’m sure, target Frimpong – one on one and the space in behind. I wonder if, at times, they swap wingers or ask Barry to attack the gaps, because Grealish wants to come towards the ball. Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-29T14:22:00+00:00",
-      "final_score": 0.2188,
-      "confidence": 21.9,
+      "final_score": 0.1681,
+      "confidence": 16.8,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1247,8 +1400,8 @@
       "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger BeijingTaiwan’s ruling party secured its best result in a decade in Saturday’s local elections, doubling the number of constituencies it controls, in an outcome expected to anger Beijing.The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago. Continue reading...",
       "source": "Guardian World",
       "pubdate": "2026-11-29T01:41:18+00:00",
-      "final_score": 0.2181,
-      "confidence": 21.8,
+      "final_score": 0.1655,
+      "confidence": 16.5,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1260,12 +1413,34 @@
       "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
       "source": "WSJ Markets",
       "pubdate": "2026-11-29T14:00:00+00:00",
-      "final_score": 0.2157,
-      "confidence": 21.6,
+      "final_score": 0.1631,
+      "confidence": 16.3,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
+    },
+    {
+      "title": "South Africa 34-40 France: Nations Championship rugby union final – as it happened",
+      "url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+      "summary": "France score with final play of the game to edge South Africa in a spectacular game of rugby and secure the inaugural Nations Champions titleBig cheers for Dupont, Jalibert and Ramos when their names were called out by the announcer.Is there a better 9-10-15 axis in the game? Continue reading...",
+      "source": "Guardian Sport",
+      "pubdate": "2026-11-29T19:20:40+00:00",
+      "final_score": 0.1626,
+      "confidence": 16.3,
+      "category": "其他",
+      "hit_keywords": []
+    },
+    {
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "summary": "“My wife stopped working outside the home in 1970.”",
+      "source": "WSJ Markets",
+      "pubdate": "2026-11-29T19:15:00+00:00",
+      "final_score": 0.1618,
+      "confidence": 16.2,
+      "category": "其他",
+      "hit_keywords": []
     },
     {
       "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
@@ -1273,8 +1448,8 @@
       "summary": "‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’",
       "source": "WSJ Markets",
       "pubdate": "2026-11-29T13:34:00+00:00",
-      "final_score": 0.2121,
-      "confidence": 21.2,
+      "final_score": 0.1594,
+      "confidence": 15.9,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1286,8 +1461,8 @@
       "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
       "source": "BBC World",
       "pubdate": "2026-11-29T00:58:01+00:00",
-      "final_score": 0.2121,
-      "confidence": 21.2,
+      "final_score": 0.1594,
+      "confidence": 15.9,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1299,12 +1474,23 @@
       "summary": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself createdI am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse, sent me an alert that the Guardian opinion desk had been in touch to ask me to write about Muse, Meta’s Hail Mary pass into the agentic AI endzone.Without the staggeringly wasteful surveillance work of an AI agent constantly sorting through my unnavigable emails, I would have missed the commissioning note completely. Continue reading...",
       "source": "Guardian Technology",
       "pubdate": "2026-11-29T13:00:11+00:00",
-      "final_score": 0.2074,
-      "confidence": 20.7,
+      "final_score": 0.1547,
+      "confidence": 15.5,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
+    },
+    {
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "source": "BBC World",
+      "pubdate": "2026-11-29T05:44:25+00:00",
+      "final_score": 0.1542,
+      "confidence": 15.4,
+      "category": "其他",
+      "hit_keywords": []
     },
     {
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
@@ -1312,8 +1498,8 @@
       "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
       "source": "BBC World",
       "pubdate": "2026-11-29T00:15:37+00:00",
-      "final_score": 0.2062,
-      "confidence": 20.6,
+      "final_score": 0.1536,
+      "confidence": 15.4,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1325,8 +1511,8 @@
       "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
       "source": "BBC World",
       "pubdate": "2026-11-29T00:01:11+00:00",
-      "final_score": 0.2042,
-      "confidence": 20.4,
+      "final_score": 0.1516,
+      "confidence": 15.2,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1338,8 +1524,8 @@
       "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
       "source": "WSJ Markets",
       "pubdate": "2026-11-29T12:36:00+00:00",
-      "final_score": 0.2041,
-      "confidence": 20.4,
+      "final_score": 0.1514,
+      "confidence": 15.1,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1351,8 +1537,8 @@
       "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
       "source": "WSJ Markets",
       "pubdate": "2026-11-29T12:26:00+00:00",
-      "final_score": 0.2027,
-      "confidence": 20.3,
+      "final_score": 0.15,
+      "confidence": 15.0,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1364,21 +1550,8 @@
       "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
       "source": "NPR News",
       "pubdate": "2026-11-29T12:00:00+00:00",
-      "final_score": 0.1991,
-      "confidence": 19.9,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "source": "BBC World",
-      "pubdate": "2026-11-28T23:14:55+00:00",
-      "final_score": 0.1978,
-      "confidence": 19.8,
+      "final_score": 0.1464,
+      "confidence": 14.6,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1390,8 +1563,8 @@
       "summary": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15mIf the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s brazen actions over Nvidia suggest he was oblivious.Trump’s dramatic intervention to pressure the company’s board into reinstalling Jensen Huang as chief executive sent Nvidia’s stock market value soaring by 33% – and increased his personal wealth by $15m, according to Democracy Defenders Fund, an ethics watchdog. Continue reading...",
       "source": "Guardian Technology",
       "pubdate": "2026-11-29T11:00:06+00:00",
-      "final_score": 0.1907,
-      "confidence": 19.1,
+      "final_score": 0.1381,
+      "confidence": 13.8,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1400,11 +1573,11 @@
     {
       "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
       "url": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
-      "summary": "Bournemouth extended their club-record winning streak to 11 matches as Justin Kluivert’s second-half goal secured a 2-1 triumph over Fulham at Craven Cottage.This astonishing run from Marco Rose’s side is beginning to feel like it might never end, so confident and accomplished have they looked since they were last denied victory on 10 October. This result moved them to within a point of the Champions League places. Continue reading...",
+      "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at Fulham.That, combined with Real Madrid’s defeat by Alavés on Saturday, ending their own 10-match winning streak, means that no team in Europe’s top five leagues now has a longer unbroken winning streak than Bournemouth. Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T16:17:21+00:00",
-      "final_score": 0.1898,
-      "confidence": 19.0,
+      "final_score": 0.1371,
+      "confidence": 13.7,
       "category": "其他",
       "hit_keywords": []
     },
@@ -1414,23 +1587,10 @@
       "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
       "source": "WSJ Markets",
       "pubdate": "2026-11-29T16:01:00+00:00",
-      "final_score": 0.1875,
-      "confidence": 18.8,
+      "final_score": 0.1349,
+      "confidence": 13.5,
       "category": "其他",
       "hit_keywords": []
-    },
-    {
-      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-      "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rainRivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colombia into northern Peru, came after weeks of heavy rain fuelled by a particularly powerful El Niño. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-28T21:47:53+00:00",
-      "final_score": 0.1857,
-      "confidence": 18.6,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
     },
     {
       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
@@ -1438,23 +1598,10 @@
       "summary": "“Retirement is a financial status, not an age.”",
       "source": "WSJ Markets",
       "pubdate": "2026-11-29T15:45:00+00:00",
-      "final_score": 0.1853,
-      "confidence": 18.5,
+      "final_score": 0.1326,
+      "confidence": 13.3,
       "category": "其他",
       "hit_keywords": []
-    },
-    {
-      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-      "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-      "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil warAt least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death toll from bombings mounted in the week after an international court found the state had committed genocide.A strike on a wedding venue in Moe Bye district in the north-east killed about 20 people. Witness video, which AFP was not able to verify independently, showed bloodied victims being taken away for treatment. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-28T21:40:35+00:00",
-      "final_score": 0.1847,
-      "confidence": 18.5,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
     },
     {
       "title": "5 ways states could expand voting access after Democrats' election gains",
@@ -1462,36 +1609,12 @@
       "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
       "source": "NPR News",
       "pubdate": "2026-11-29T10:00:00+00:00",
-      "final_score": 0.1824,
-      "confidence": 18.2,
+      "final_score": 0.1297,
+      "confidence": 13.0,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
-    },
-    {
-      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-      "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-      "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depotAn explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives.Kunar’s culture and information director, Sami ul Haq Bayan, said initial information indicated the blast at the school on the outskirts of the provincial capital, Asadabad, happened due to negligence at the depot storing explosives belonging to mining companies. An investigation into the incident was under way, he said. Continue reading...",
-      "source": "Guardian World",
-      "pubdate": "2026-11-28T20:40:49+00:00",
-      "final_score": 0.1764,
-      "confidence": 17.6,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Why solo dining is a rising self-care trend",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "source": "BBC Business",
-      "pubdate": "2026-11-29T14:37:52+00:00",
-      "final_score": 0.176,
-      "confidence": 17.6,
-      "category": "其他",
-      "hit_keywords": []
     },
     {
       "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
@@ -1499,8 +1622,8 @@
       "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
       "source": "WSJ Markets",
       "pubdate": "2026-11-29T14:37:00+00:00",
-      "final_score": 0.1759,
-      "confidence": 17.6,
+      "final_score": 0.1232,
+      "confidence": 12.3,
       "category": "其他",
       "hit_keywords": []
     },
@@ -1510,8 +1633,8 @@
       "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
       "source": "NPR News",
       "pubdate": "2026-11-29T13:31:15+00:00",
-      "final_score": 0.1667,
-      "confidence": 16.7,
+      "final_score": 0.1141,
+      "confidence": 11.4,
       "category": "其他",
       "hit_keywords": []
     },
@@ -1521,23 +1644,12 @@
       "summary": "Many are returning to Leonida’s violent underworld with less spare time and more worries about its family-unfriendly themesAfter putting his kids to bed last Thursday, Chris Ailey went on a crime spree. He nicked a van and slammed it into a street corner before hopping on a speedboat to collect a shipment of drugs. Though it was a wild night, it was soon time for bed. The school run was in a few hours’ time. The 48-year-old was joined by many other middle-aged gamers coming out of retirement to wreak havoc on Leonida, Grand Theft Auto VI’s fictional take on Florida.As the world has gone wild for Rockstar Games’ latest entry in its flagship franchise, fortysomethings such as Ailey have seemed like ghosts at the online feast: desperate to play but hamstrung by their life commitments. Instead, they are forced to microdose the game after dark, barely plugging through the vast 4K re-enactment of Vice City, a place in which they spent countless hours decades ago when life was simpler (and the city more pixelated), or finding surrogate satisfaction in watching other people’s YouTube adventures. Continue reading...",
       "source": "Guardian Technology",
       "pubdate": "2026-11-29T08:00:03+00:00",
-      "final_score": 0.1657,
-      "confidence": 16.6,
+      "final_score": 0.1131,
+      "confidence": 11.3,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
-    },
-    {
-      "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-      "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
-      "summary": "Steve Evans sacked after 3-1 home defeatSwansea poised to appoint Freyr AlexanderssonAshley Cole is in talks with Bristol Rovers about taking his first management job in England after Steve Evans was sacked.Cole, whose sole senior coaching job was in Serie B with Cesena, is prominent among the candidates to succeed Evans at the League Two club. Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-29T12:57:56+00:00",
-      "final_score": 0.1621,
-      "confidence": 16.2,
-      "category": "其他",
-      "hit_keywords": []
     },
     {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
@@ -1545,8 +1657,8 @@
       "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
       "source": "NPR News",
       "pubdate": "2026-11-29T11:29:44+00:00",
-      "final_score": 0.1499,
-      "confidence": 15.0,
+      "final_score": 0.0972,
+      "confidence": 9.7,
       "category": "其他",
       "hit_keywords": []
     },
@@ -1556,8 +1668,8 @@
       "summary": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problemsThe mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathematics. It came after a flurry of announcements of AI-assisted solutions to problems that had stood for decades or more.It didn’t help people’s nerves that in the run-up to the meeting, having already stunned mathematicians by solving the Navier-Stokes problem, a description of fluid flow, the US tech firm OpenAI dumped more than 700 papers on the internet that claimed solutions to a further 300 open problems in mathematics. Continue reading...",
       "source": "Guardian Technology",
       "pubdate": "2026-11-29T06:00:03+00:00",
-      "final_score": 0.1491,
-      "confidence": 14.9,
+      "final_score": 0.0964,
+      "confidence": 9.6,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1569,8 +1681,8 @@
       "summary": "The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the appsOne Monday morning, eight days before I got married, I&nbsp;sat on my bathroom floor staring at my phone, convinced that the success of the wedding depended on whether I bought the Prada patent peep-toes or the Miu Miu wedges with small, triangular crystals. It was 4.30am.Both pairs were secondhand, cost less than £100 and had been stalking me on Vinted, the online marketplace, for more than a fortnight. But as any secondhand shopping pro will tell you, Sunday is the best day for fresh drops, because people are often online. My thumb flicked between the two listings. In the end, I bought the Pradas for £80 simply so I could go back to sleep. Continue reading...",
       "source": "Guardian Technology",
       "pubdate": "2026-11-29T06:00:03+00:00",
-      "final_score": 0.1491,
-      "confidence": 14.9,
+      "final_score": 0.0964,
+      "confidence": 9.6,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1582,23 +1694,12 @@
       "summary": "Adam Caporn becomes first Australian to hold head coach role in NBAWizards sack Brian Keefe after tough loss to Orlando MagicThe coach of the Boomers, Adam Caporn, has been named the interim head coach of the Washington Wizards after the NBA club dismissed Brian Keefe.Caporn will serve as interim coach for the rest of the season, the Wizards said, making him the first Australian to hold a head coaching role for an NBA team. Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T05:55:53+00:00",
-      "final_score": 0.1485,
-      "confidence": 14.8,
+      "final_score": 0.0958,
+      "confidence": 9.6,
       "category": "其他",
       "hit_keywords": [
         "AI"
       ]
-    },
-    {
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "source": "BBC World",
-      "pubdate": "2026-11-28T19:54:16+00:00",
-      "final_score": 0.1249,
-      "confidence": 12.5,
-      "category": "其他",
-      "hit_keywords": []
     },
     {
       "title": "Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State",
@@ -1606,8 +1707,8 @@
       "summary": "Wolverines suffer worst loss in 122 rivalry meetingsPostgame sandwich warmer catches fire at stadiumKyle Whittingham’s future remains uncertainLeave it to a warming container outside the locker room to encapsulate a nightmare week for Michigan.After the Wolverines suffered their worst loss to Ohio State in 122 meetings of ‘The Game’, the container holding their postgame Chick-fil-A sandwiches caught fire as coach Kyle Whittingham and his players were trying to process a 45-0 drubbing at Ohio Stadium. Continue reading...",
       "source": "Guardian Sport",
       "pubdate": "2026-11-29T02:22:49+00:00",
-      "final_score": 0.1189,
-      "confidence": 11.9,
+      "final_score": 0.0662,
+      "confidence": 6.6,
       "category": "其他",
       "hit_keywords": [
         "AI"
@@ -1619,23 +1720,10 @@
       "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
       "source": "BBC Business",
       "pubdate": "2026-11-29T07:36:49+00:00",
-      "final_score": 0.1175,
-      "confidence": 11.8,
+      "final_score": 0.0648,
+      "confidence": 6.5,
       "category": "其他",
       "hit_keywords": []
-    },
-    {
-      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-      "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
-      "source": "NPR News",
-      "pubdate": "2026-11-29T02:03:19+00:00",
-      "final_score": 0.1162,
-      "confidence": 11.6,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
     },
     {
       "title": "How to cut the cost of Christmas, from dinners to days out",
@@ -1643,8 +1731,8 @@
       "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
       "source": "BBC Business",
       "pubdate": "2026-11-29T07:08:06+00:00",
-      "final_score": 0.1135,
-      "confidence": 11.4,
+      "final_score": 0.0608,
+      "confidence": 6.1,
       "category": "其他",
       "hit_keywords": []
     },
@@ -1654,88 +1742,10 @@
       "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
       "source": "BBC Business",
       "pubdate": "2026-11-29T06:50:21+00:00",
-      "final_score": 0.1111,
-      "confidence": 11.1,
+      "final_score": 0.0584,
+      "confidence": 5.8,
       "category": "其他",
       "hit_keywords": []
-    },
-    {
-      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-      "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
-      "source": "WSJ Markets",
-      "pubdate": "2026-11-28T22:30:00+00:00",
-      "final_score": 0.0866,
-      "confidence": 8.7,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-      "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
-      "source": "NPR News",
-      "pubdate": "2026-11-28T22:30:32+00:00",
-      "final_score": 0.0866,
-      "confidence": 8.7,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Mikaela Shiffrin finishes second on return to Killington after 2024 crash",
-      "url": "https://www.theguardian.com/sport/2026/nov/28/mikaela-shiffrin-killington-return-giant-slalom-alice-robinson",
-      "summary": "Alice Robinson wins giant slalom by 0.11secShiffrin led by 0.39sec after the first runPaula Moltzan rounds out the podium in thirdMikaela Shiffrin finished second in the giant slalom at Killington on Saturday on her return to the Vermont slope where she suffered a puncture wound in a crash two years ago.New Zealand’s Alice Robinson beat Shiffrin by 0.11 seconds to claim her eighth career World Cup victory and her seventh in the discipline. Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-28T19:30:03+00:00",
-      "final_score": 0.0616,
-      "confidence": 6.2,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
-      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
-      "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation growsPresented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a roar of welcome, a roar of yearning, a roar of defiance, but not, surely, a roar of expectation. Before long, the television cameras were cutting to Omar Berrada and Jason Wilcox in the stand, glum and glummer, sinking into their coats and trying to ignore the increasingly abusive criticism being hurled at them. By the end, Pochettino was walking off, hope dwindling after a second successive 4-0 defeat in England’s top tier, the worst league start by any manager in Manchester United history.Yet in some aspects, they weren’t that bad. They had 25 shots to Brentford’s 12. United shaded the xG. There were spells that, divorced of context, would have seemed quite encouraging. But this is no longer a football club that can be judged by normal standards; the dislocation between stature and performance has become so great that abnormal things keep happening. If Pochettino was not aware of that when he negotiated his contract amid a Concacaf Nations League game against Haiti, he certainly is now. Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-28T18:44:38+00:00",
-      "final_score": 0.0553,
-      "confidence": 5.5,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information. Continue reading...",
-      "source": "Guardian Technology",
-      "pubdate": "2026-11-28T18:37:22+00:00",
-      "final_score": 0.0543,
-      "confidence": 5.4,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Gukesh and Sindarov still level after fourth draw in world chess title match",
-      "url": "https://www.theguardian.com/sport/2026/nov/28/world-chess-championship-game-4-gukesh-sindarov-draw",
-      "summary": "Fourth straight draw leaves title match level at 2–allGukesh draws by threefold repetition on 34th moveSindarov will play with white in Sunday’s fifth gameIndia’s Gukesh Dommaraju and Uzbekistan’s Javokhir Sindarov drew for the fourth game in a row on Saturday afternoon, leaving their world chess championship match all square at 2–2. The defending champion secured the draw by repetition after 34 moves and 3hr 35min of play at the Fondation Martin Bodmer in the Geneva suburbs.Two days after coming within eight seconds of running out of time in Game 3, Sindarov again fell behind on the clock in the early stages. The Uzbek challenger opted for the Petrov Defense (1 e4 e5 2 Nf3 Nf6), spending nearly 18 minutes on 5 … Nc6 before surprising Gukesh with 6 … a6, an early queenside pawn move that appeared aimed at taking the Indian out of his preparation. Continue reading...",
-      "source": "Guardian Sport",
-      "pubdate": "2026-11-28T17:54:47+00:00",
-      "final_score": 0.0483,
-      "confidence": 4.8,
-      "category": "其他",
-      "hit_keywords": [
-        "AI"
-      ]
     }
   ]
 }
