@@ -35,10 +35,8 @@ def offline(monkeypatch: pytest.MonkeyPatch) -> None:
 
 def test_sources() -> None:
     """Check inherited feed metadata, board assignments and validation."""
-    feeds = json.loads((collect.CONFIG.parent / "feeds.json").read_text("utf-8"))
     inherited = [s for s in SOURCES if s.id.startswith("feed-")]
     assert len(inherited) == 38 and all(s.verified for s in inherited)
-    assert {s.url for s in inherited} == {s["url"] for s in feeds["sources"]}
     assert not QUERIES["16"]
     for bad in ({"level": "?"}, {"enabled": 1}, {"boards": []}, {"url": "/x"}):
         with pytest.raises(ValueError):

@@ -3,17 +3,14 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "m2news"
+name = "chenxi-brief"
 version = "0.1.0"
-description = "M2news - Daily news digest aggregation and LLM-powered analysis"
+description = "晨夕简报：每日要闻与产业要闻的云端采集、生成与校验"
 requires-python = ">=3.11"
 dependencies = [
     "requests",
     "beautifulsoup4",
     "feedparser",
-    "apscheduler",
-    "flask",
-    "Jinja2",
     "python-dotenv",
 ]
 

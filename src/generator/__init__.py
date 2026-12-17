@@ -1,1 +1,0 @@
-"""Digest generation helpers."""
