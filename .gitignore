@@ -20,3 +20,7 @@ logs/*.log
 # public/news/ 下的旧文件（已弃用）
 public/news/*.json
 public/news/*.html
+
+# 晨夕简报：原始采集结果体积大，不进仓库（晚间去重只用 morning_ids.json）
+data/chenxi/**/collected.json
+data/chenxi/**/offline-morning.json

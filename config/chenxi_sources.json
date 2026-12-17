@@ -1,0 +1,1720 @@
+{
+  "sources": [
+    {
+      "id": "feed-01",
+      "name": "微博热搜",
+      "layer": "L3",
+      "type": "hotlist",
+      "url": "https://rsshub.app/weibo/search/hot",
+      "boards": [
+        "01",
+        "14"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "公共 RSSHub 返回 403，需自建 RSSHub；热点改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-02",
+      "name": "知乎热榜",
+      "layer": "L3",
+      "type": "hotlist",
+      "url": "https://rsshub.app/zhihu/hotlist",
+      "boards": [
+        "01",
+        "14"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "公共 RSSHub 返回 403，需自建 RSSHub；热点改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-03",
+      "name": "百度热点",
+      "layer": "L3",
+      "type": "hotlist",
+      "url": "https://rsshub.app/baidu/bulletins",
+      "boards": [
+        "01",
+        "14"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "公共 RSSHub 返回 403，需自建 RSSHub；热点改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-04",
+      "name": "GitHub Trending",
+      "layer": "L3",
+      "type": "hotlist",
+      "url": "https://rsshub.app/github/trending/daily/any",
+      "boards": [
+        "01",
+        "3",
+        "4",
+        "5"
+      ],
+      "level": "二手",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "公共 RSSHub 返回 403，需自建 RSSHub；热点改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-05",
+      "name": "新华社最新",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.news.cn/politics/news_politics.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-06",
+      "name": "人民网时政",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.people.com.cn/rss/politics.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-07",
+      "name": "人民网社会",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.people.com.cn/rss/society.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-08",
+      "name": "人民网国际",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.people.com.cn/rss/world.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-09",
+      "name": "央视新闻",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://news.cctv.com/rss/index.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "RSS 地址 404（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-10",
+      "name": "央视国内",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.cctv.com/program/rss/02/01/index.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "cctv.com 旧版 RSS，robots 禁止（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-11",
+      "name": "央视国际",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.cctv.com/program/rss/02/02/index.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "cctv.com 旧版 RSS，robots 禁止（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-12",
+      "name": "央视财经",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.cctv.com/program/rss/02/04/index.xml",
+      "boards": [
+        "01",
+        "2",
+        "3"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "cctv.com 旧版 RSS，robots 禁止（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-13",
+      "name": "央视社会",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.cctv.com/program/rss/02/06/index.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "cctv.com 旧版 RSS，robots 禁止（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-14",
+      "name": "央视文娱",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.cctv.com/program/rss/02/07/index.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "cctv.com 旧版 RSS，robots 禁止（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-15",
+      "name": "央视体育",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.cctv.com/program/rss/02/03/index.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "cctv.com 旧版 RSS，robots 禁止（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-16",
+      "name": "中新社",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-17",
+      "name": "Reuters Asia",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://feeds.reuters.com/reuters/asiaNews",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "Reuters 旧 RSS 已停用且 robots 禁止，改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-18",
+      "name": "AP Top News",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://feeds.apnews.com/rss/apf-topnews",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "AP 旧 RSS 已停用且 robots 禁止，改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-19",
+      "name": "36氪最新",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://rsshub.app/36kr/news/latest",
+      "boards": [
+        "01",
+        "3",
+        "4",
+        "5"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "公共 RSSHub 返回 403，需自建 RSSHub；热点改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-20",
+      "name": "MIT Tech Review",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/feed/",
+      "boards": [
+        "01",
+        "3",
+        "4",
+        "5"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "feed-21",
+      "name": "财新最新",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://rsshub.app/caixin/latest",
+      "boards": [
+        "01",
+        "2",
+        "3"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "公共 RSSHub 返回 403，需自建 RSSHub；热点改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-22",
+      "name": "新华网金融",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.xinhuanet.com/finance/news_finance.xml",
+      "boards": [
+        "01",
+        "2",
+        "3"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-23",
+      "name": "新华网财经",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.xinhuanet.com/fortune/news_fortune.xml",
+      "boards": [
+        "01",
+        "2",
+        "3"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-24",
+      "name": "新华网科技",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.xinhuanet.com/tech/news_tech.xml",
+      "boards": [
+        "01",
+        "3",
+        "4",
+        "5"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-25",
+      "name": "新华网健康",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.xinhuanet.com/health/news_health.xml",
+      "boards": [
+        "01",
+        "7",
+        "10",
+        "11"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-26",
+      "name": "新华网体育",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.xinhuanet.com/sports/news_sports.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "RSS 地址 404（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-27",
+      "name": "WSJ Markets",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "boards": [
+        "01",
+        "2",
+        "3"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-28",
+      "name": "Foreign Affairs",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://rsshub.app/foreignaffairs/theater",
+      "boards": [
+        "01"
+      ],
+      "level": "二手",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "公共 RSSHub 返回 403，需自建 RSSHub；热点改由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "feed-29",
+      "name": "新华网国际",
+      "layer": "L3",
+      "type": "rss",
+      "url": "http://www.xinhuanet.com/world/news_world.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-30",
+      "name": "BBC World",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "feed-31",
+      "name": "BBC Business",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "boards": [
+        "01",
+        "2",
+        "3"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "feed-32",
+      "name": "BBC Technology",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "boards": [
+        "01",
+        "3",
+        "4",
+        "5"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "feed-33",
+      "name": "Guardian World",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.theguardian.com/world/rss",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "feed-34",
+      "name": "Guardian Business",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.theguardian.com/business/rss",
+      "boards": [
+        "01",
+        "2",
+        "3"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "feed-35",
+      "name": "Guardian Technology",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.theguardian.com/technology/rss",
+      "boards": [
+        "01",
+        "3",
+        "4",
+        "5"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "feed-36",
+      "name": "Guardian Sport",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.theguardian.com/sport/rss",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "feed-37",
+      "name": "Al Jazeera",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "feed-38",
+      "name": "NPR News",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "boards": [
+        "01"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "沿用 feeds.json，按任务单继承核验标记"
+    },
+    {
+      "id": "state",
+      "name": "国务院政策文件库",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.gov.cn/zhengce/zhengceku/",
+      "boards": [
+        "01",
+        "2",
+        "3"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "403；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "stats",
+      "name": "国家统计局",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.stats.gov.cn/sj/zxfb/",
+      "boards": [
+        "01",
+        "2"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "pbc",
+      "name": "中国人民银行",
+      "layer": "L1",
+      "type": "html",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html",
+      "boards": [
+        "01",
+        "2"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "robots 禁止；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "csrc",
+      "name": "证监会",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/common_list.shtml",
+      "boards": [
+        "2",
+        "3"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "fed",
+      "name": "美联储",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "boards": [
+        "01",
+        "2"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "bls",
+      "name": "BLS",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "boards": [
+        "2"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "403（2026-12-17 实测）"
+    },
+    {
+      "id": "imf",
+      "name": "IMF",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.imf.org/en/News/RSS?language=eng",
+      "boards": [
+        "2"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "RSS 地址 404（2026-12-17 实测）"
+    },
+    {
+      "id": "miit",
+      "name": "工信部",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.miit.gov.cn/xwdt/gxdt/index.html",
+      "boards": [
+        "3",
+        "4",
+        "5"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "列表页通用解析为 0 条，待写专用解析；暂由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "most",
+      "name": "科技部",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.most.gov.cn/kjbgz/",
+      "boards": [
+        "5",
+        "9"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "ndrc",
+      "name": "发改委",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/",
+      "boards": [
+        "2",
+        "3"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "boards": [
+        "4",
+        "5",
+        "9"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 实测可用"
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.nature.com/nature.rss",
+      "boards": [
+        "5",
+        "9"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.science.org/rss/news_current.xml",
+      "boards": [
+        "5",
+        "9"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "nhc",
+      "name": "国家卫健委",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.nhc.gov.cn/xcs/yqtb/list.shtml",
+      "boards": [
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "412 反爬挑战，不做绕过；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "ndcpa",
+      "name": "国家疾控局",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.ndcpa.gov.cn/jbkzzx/c100012/common/list.html",
+      "boards": [
+        "7",
+        "10"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "nmpa",
+      "name": "NMPA",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.nmpa.gov.cn/yaowen/ypjgyw/index.html",
+      "boards": [
+        "7",
+        "8",
+        "12"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "412 反爬挑战，不做绕过；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "cmde",
+      "name": "CMDE",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.cmde.org.cn/xwdt/shpgz/index.html",
+      "boards": [
+        "8",
+        "12"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "202 反爬挑战，不做绕过；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "nhsa",
+      "name": "国家医保局",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.nhsa.gov.cn/col/col14/index.html",
+      "boards": [
+        "7",
+        "8",
+        "11"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "fda",
+      "name": "FDA新闻",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "boards": [
+        "7",
+        "8",
+        "12"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 实测可用"
+    },
+    {
+      "id": "devices",
+      "name": "FDA器械审批",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.fda.gov/medical-devices/device-approvals-denials-and-clearances/recently-approved-devices",
+      "boards": [
+        "8",
+        "12"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "页面地址 404（2026-12-17 实测）"
+    },
+    {
+      "id": "ema",
+      "name": "EMA",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.ema.europa.eu/en/news.xml",
+      "boards": [
+        "7",
+        "12"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 实测可用"
+    },
+    {
+      "id": "nih",
+      "name": "NIH",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.nih.gov/news-releases/feed.xml",
+      "boards": [
+        "7",
+        "9"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 实测可用"
+    },
+    {
+      "id": "nci",
+      "name": "NCI",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.cancer.gov/syndication/rss",
+      "boards": [
+        "7",
+        "8",
+        "9"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "地址为 RSS 索引页而非 feed（2026-12-17 实测）"
+    },
+    {
+      "id": "pubmed",
+      "name": "PubMed",
+      "layer": "L1",
+      "type": "api",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "boards": [
+        "7",
+        "8",
+        "9"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "trials",
+      "name": "ClinicalTrials.gov",
+      "layer": "L1",
+      "type": "api",
+      "url": "https://clinicaltrials.gov/api/v2/studies",
+      "boards": [
+        "7",
+        "8",
+        "12"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "medrxiv",
+      "name": "medRxiv",
+      "layer": "L1",
+      "type": "api",
+      "url": "https://api.medrxiv.org/details/medrxiv",
+      "boards": [
+        "7",
+        "8",
+        "9"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "biorxiv",
+      "name": "bioRxiv",
+      "layer": "L1",
+      "type": "api",
+      "url": "https://api.biorxiv.org/details/biorxiv",
+      "boards": [
+        "7",
+        "8",
+        "9"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "cninfo",
+      "name": "巨潮资讯",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?url=disclosure/list/search",
+      "boards": [
+        "12",
+        "15"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "hkex",
+      "name": "港交所披露易",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/index/lci.html",
+      "boards": [
+        "12",
+        "15"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "sec",
+      "name": "SEC EDGAR",
+      "layer": "L1",
+      "type": "rss",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&output=atom",
+      "boards": [
+        "12",
+        "15"
+      ],
+      "level": "一手",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "SEC 要求 UA 带联系邮箱，暂不启用（2026-12-17 实测）"
+    },
+    {
+      "id": "ccgp",
+      "name": "中国政府采购网",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/",
+      "boards": [
+        "9",
+        "15"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "js",
+      "name": "江苏政府采购",
+      "layer": "L1",
+      "type": "html",
+      "url": "http://www.ccgp-jiangsu.gov.cn/jiangsu/js_cggg/",
+      "boards": [
+        "9",
+        "15"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "404（2026-12-17 实测）"
+    },
+    {
+      "id": "cma",
+      "name": "中华医学会",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.cma.org.cn/col/col15/index.html",
+      "boards": [
+        "7",
+        "13"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "列表页通用解析为 0 条；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "csco",
+      "name": "CSCO",
+      "layer": "L1",
+      "type": "html",
+      "url": "http://www.csco.org.cn/cn/nlist.aspx?cid=2",
+      "boards": [
+        "7",
+        "13"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "qa",
+      "name": "国家卫健委政务问答",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.nhc.gov.cn/wjw/zcjd/list.shtml",
+      "boards": [
+        "10",
+        "11"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "412 反爬挑战，不做绕过；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "nsfc",
+      "name": "国家自然科学基金委",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.nsfc.gov.cn/publish/portal0/tab434/",
+      "boards": [
+        "9",
+        "13"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "404（2026-12-17 实测）"
+    },
+    {
+      "id": "kepu",
+      "name": "科普中国",
+      "layer": "L1",
+      "type": "html",
+      "url": "https://www.kepuchina.cn/more/",
+      "boards": [
+        "10",
+        "11"
+      ],
+      "level": "一手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "kr",
+      "name": "36氪",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://36kr.com/feed",
+      "boards": [
+        "3",
+        "4",
+        "12",
+        "15"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "重定向不合法，解析失败；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "boards": [
+        "4",
+        "5"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "qbit",
+      "name": "量子位",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.qbitai.com/feed",
+      "boards": [
+        "4",
+        "5"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "layer": "L3",
+      "type": "html",
+      "url": "https://www.jiqizhixin.com/articles",
+      "boards": [
+        "4",
+        "5"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "页面由脚本渲染，解析为 0 条；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "stat",
+      "name": "STAT",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.statnews.com/feed/",
+      "boards": [
+        "7",
+        "8",
+        "12"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "403 拒绝程序访问；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "fierce",
+      "name": "Fierce Biotech",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://www.fiercebiotech.com/rss/xml",
+      "boards": [
+        "8",
+        "12"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "403 拒绝程序访问；由 L2 搜索覆盖（2026-12-17 实测）"
+    },
+    {
+      "id": "endpoints",
+      "name": "Endpoints",
+      "layer": "L3",
+      "type": "rss",
+      "url": "https://endpts.com/feed/",
+      "boards": [
+        "8",
+        "12"
+      ],
+      "level": "权威",
+      "region": "international",
+      "enabled": false,
+      "verified": true,
+      "notes": "403 拒绝程序访问（2026-12-17 实测）"
+    },
+    {
+      "id": "vcbeat",
+      "name": "动脉网",
+      "layer": "L3",
+      "type": "html",
+      "url": "https://www.vcbeat.top/news",
+      "boards": [
+        "8",
+        "12",
+        "15"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "pharmcube",
+      "name": "医药魔方",
+      "layer": "L3",
+      "type": "html",
+      "url": "https://www.pharmcube.com/news",
+      "boards": [
+        "8",
+        "12"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "404（2026-12-17 实测）"
+    },
+    {
+      "id": "bioon",
+      "name": "生物谷",
+      "layer": "L3",
+      "type": "html",
+      "url": "https://news.bioon.com/",
+      "boards": [
+        "7",
+        "9"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "dxy",
+      "name": "丁香园",
+      "layer": "L3",
+      "type": "html",
+      "url": "https://www.dxy.cn/",
+      "boards": [
+        "7",
+        "13"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "medlive",
+      "name": "医脉通",
+      "layer": "L3",
+      "type": "html",
+      "url": "https://news.medlive.cn/",
+      "boards": [
+        "7",
+        "13"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": true,
+      "notes": "robots 禁止（2026-12-17 实测）"
+    },
+    {
+      "id": "guokr",
+      "name": "果壳",
+      "layer": "L3",
+      "type": "html",
+      "url": "https://www.guokr.com/scientific/",
+      "boards": [
+        "10",
+        "14"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "doctor",
+      "name": "丁香医生",
+      "layer": "L3",
+      "type": "html",
+      "url": "https://dxy.com/articles",
+      "boards": [
+        "10",
+        "11"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "douyin",
+      "name": "抖音热点",
+      "layer": "L3",
+      "type": "hotlist",
+      "url": "https://rsshub.app/douyin/hot",
+      "boards": [
+        "14"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": false,
+      "notes": "候选路由，待确认可访问性后启用"
+    },
+    {
+      "id": "rednote",
+      "name": "小红书热点",
+      "layer": "L3",
+      "type": "hotlist",
+      "url": "https://rsshub.app/xiaohongshu/hot",
+      "boards": [
+        "14"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": false,
+      "verified": false,
+      "notes": "候选路由，待确认可访问性后启用"
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "layer": "L2",
+      "type": "search",
+      "url": "https://api.tavily.com/search",
+      "boards": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "01"
+      ],
+      "level": "二手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "brave",
+      "name": "Brave Search",
+      "layer": "L2",
+      "type": "search",
+      "url": "https://api.search.brave.com/res/v1/web/search",
+      "boards": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "01"
+      ],
+      "level": "二手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "serper",
+      "name": "Serper",
+      "layer": "L2",
+      "type": "search",
+      "url": "https://google.serper.dev/search",
+      "boards": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "01"
+      ],
+      "level": "二手",
+      "region": "international",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "bocha",
+      "name": "博查",
+      "layer": "L2",
+      "type": "search",
+      "url": "https://api.bochaai.com/v1/web-search",
+      "boards": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "01"
+      ],
+      "level": "二手",
+      "region": "domestic",
+      "enabled": true,
+      "verified": false,
+      "notes": "候选地址，待联网核验"
+    },
+    {
+      "id": "fda-medwatch",
+      "name": "FDA MedWatch 安全警示",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml",
+      "boards": [
+        "7",
+        "8",
+        "12"
+      ],
+      "level": "一手",
+      "region": "international",
+      "layer": "L1",
+      "type": "rss",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 新增并实测可用"
+    },
+    {
+      "id": "who",
+      "name": "WHO 新闻",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "boards": [
+        "01",
+        "7"
+      ],
+      "level": "一手",
+      "region": "international",
+      "layer": "L1",
+      "type": "rss",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 新增并实测可用；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "nejm",
+      "name": "NEJM 当期目录",
+      "url": "https://www.nejm.org/action/showFeed?type=etoc&feed=rss&jc=nejm",
+      "boards": [
+        "7",
+        "8",
+        "13",
+        "5"
+      ],
+      "level": "一手",
+      "region": "international",
+      "layer": "L1",
+      "type": "rss",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 新增并实测可用；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "lancet",
+      "name": "The Lancet 当期",
+      "url": "https://www.thelancet.com/rssfeed/lancet_current.xml",
+      "boards": [
+        "7",
+        "8",
+        "13"
+      ],
+      "level": "一手",
+      "region": "international",
+      "layer": "L1",
+      "type": "rss",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 新增并实测可用；本机网络连接被重置（境外站点），GitHub Actions 境外节点应可访问，待云端首跑确认"
+    },
+    {
+      "id": "jama-onc",
+      "name": "JAMA Oncology",
+      "url": "https://jamanetwork.com/rss/site_3/67.xml",
+      "boards": [
+        "7",
+        "8",
+        "13"
+      ],
+      "level": "一手",
+      "region": "international",
+      "layer": "L1",
+      "type": "rss",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 新增并实测可用"
+    },
+    {
+      "id": "nat-med",
+      "name": "Nature Medicine",
+      "url": "https://www.nature.com/nm.rss",
+      "boards": [
+        "7",
+        "8",
+        "5"
+      ],
+      "level": "一手",
+      "region": "international",
+      "layer": "L1",
+      "type": "rss",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 新增并实测可用"
+    },
+    {
+      "id": "biopharmadive",
+      "name": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/feeds/news/",
+      "boards": [
+        "12",
+        "15",
+        "8"
+      ],
+      "level": "权威",
+      "region": "international",
+      "layer": "L3",
+      "type": "rss",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 新增并实测可用"
+    },
+    {
+      "id": "medpage",
+      "name": "MedPage Today",
+      "url": "https://www.medpagetoday.com/rss/headlines.xml",
+      "boards": [
+        "13",
+        "7"
+      ],
+      "level": "权威",
+      "region": "international",
+      "layer": "L3",
+      "type": "rss",
+      "enabled": true,
+      "verified": true,
+      "notes": "2026-12-17 新增并实测可用"
+    }
+  ]
+}

@@ -49,7 +49,13 @@ class RobotsChecker:
                 headers={"User-Agent": self.user_agent},
                 timeout=self.timeout,
             )
-            if response.status_code >= 400:
+            if 400 <= response.status_code < 500:
+                # RFC 9309 2.3.1.3: 4xx means no robots policy, crawling allowed.
+                logger.info("robots.txt not found, allow all: %s", robots_url)
+                parser.parse([])
+                info = RobotsInfo(parser=parser, available=True)
+            elif response.status_code >= 500:
+                # RFC 9309 2.3.1.4: server errors mean assume complete disallow.
                 logger.warning("robots.txt unavailable: %s", robots_url)
                 info = RobotsInfo(parser=parser, available=False)
             else:

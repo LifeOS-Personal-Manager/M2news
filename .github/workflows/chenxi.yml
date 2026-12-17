@@ -1,0 +1,57 @@
+name: Chenxi
+on:
+  schedule:
+    - cron: "0 22 * * *"
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [full, evening]
+        default: full
+        required: true
+
+permissions:
+  contents: write
+concurrency:
+  group: chenxi
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
+      MODE: ${{ inputs.mode || (github.event.schedule == '0 11 * * *' && 'evening' || 'full') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Generate digest
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          BOCHA_API_KEY: ${{ secrets.BOCHA_API_KEY }}
+          CHENXI_SEARCH_PROVIDERS: ${{ vars.CHENXI_SEARCH_PROVIDERS }}
+          CHENXI_MAX_LLM_CALLS: ${{ vars.CHENXI_MAX_LLM_CALLS }}
+        run: |
+          echo "DAY=$(date +%F)" >> "$GITHUB_ENV"
+          python -m src.chenxi.run --mode "$MODE"
+      - name: Save digest and run log
+        if: always() && env.DAY != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for dir in 日报 data/chenxi site; do
+            if [ -d "$dir" ]; then git add -- "$dir"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "chenxi: $DAY $MODE"
+            git push
+          fi

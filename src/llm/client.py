@@ -15,6 +15,26 @@ class LLMClient:
     def __init__(self, settings: Settings) -> None:
         self.settings = settings
 
+    def chat_text(self, *, system_prompt: str, user_prompt: str) -> str:
+        """Request a Markdown response without JSON response constraints."""
+        if not self.settings.openai_api_key:
+            raise RuntimeError("OPENAI_API_KEY is not configured")
+        response = requests.post(
+            f"{self.settings.openai_base_url.rstrip('/')}/chat/completions",
+            headers={"Authorization": f"Bearer {self.settings.openai_api_key}"},
+            json={
+                "model": self.settings.openai_model,
+                "messages": [
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt},
+                ],
+                "stream": False,
+            },
+            timeout=self.settings.openai_timeout,
+        )
+        response.raise_for_status()
+        return response.json()["choices"][0]["message"]["content"]
+
     def chat_json(self, *, system_prompt: str, user_prompt: str) -> dict[str, Any]:
         if not self.settings.openai_api_key:
             raise RuntimeError("OPENAI_API_KEY is not configured")
