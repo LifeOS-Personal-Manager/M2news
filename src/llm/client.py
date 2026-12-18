@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from typing import Any
 
 import requests
@@ -9,6 +10,20 @@ import requests
 from src.config import Settings
 
 logger = logging.getLogger(__name__)
+
+
+def _responses_text(data: dict[str, Any]) -> str:
+    """Extract output text from an OpenAI Responses API payload."""
+    if isinstance(data.get("output_text"), str):
+        return data["output_text"]
+    parts = []
+    for item in data.get("output") or []:
+        for block in item.get("content") or []:
+            if block.get("type") in ("output_text", "text"):
+                parts.append(block.get("text", ""))
+    if not parts:
+        raise ValueError("Responses payload has no output text")
+    return "".join(parts)
 
 
 class LLMClient:
@@ -19,9 +34,25 @@ class LLMClient:
         """Request a Markdown response without JSON response constraints."""
         if not self.settings.openai_api_key:
             raise RuntimeError("OPENAI_API_KEY is not configured")
+        base = self.settings.openai_base_url.rstrip("/")
+        headers = {"Authorization": f"Bearer {self.settings.openai_api_key}"}
+        if os.getenv("OPENAI_WIRE_API", "chat").lower() == "responses":
+            response = requests.post(
+                f"{base}/responses",
+                headers=headers,
+                json={
+                    "model": self.settings.openai_model,
+                    "instructions": system_prompt,
+                    "input": user_prompt,
+                    "stream": False,
+                },
+                timeout=self.settings.openai_timeout,
+            )
+            response.raise_for_status()
+            return _responses_text(response.json())
         response = requests.post(
-            f"{self.settings.openai_base_url.rstrip('/')}/chat/completions",
-            headers={"Authorization": f"Bearer {self.settings.openai_api_key}"},
+            f"{base}/chat/completions",
+            headers=headers,
             json={
                 "model": self.settings.openai_model,
                 "messages": [
