@@ -20,7 +20,7 @@ concurrency:
 jobs:
   digest:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     # 大模型密钥和接口配置存放在仓库环境 OPENAI_API_KEY 中（OpenRouter）
     environment: OPENAI_API_KEY
     env:

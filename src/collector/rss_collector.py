@@ -97,7 +97,10 @@ class RssCollector:
             if entry_dt and entry_dt < cutoff:
                 logger.debug(
                     "Skipping old entry from %s: %s (published %s, cutoff %s)",
-                    source.name, title[:40], entry_dt.isoformat(), cutoff.isoformat(),
+                    source.name,
+                    title[:40],
+                    entry_dt.isoformat(),
+                    cutoff.isoformat(),
                 )
                 continue
 
@@ -122,7 +125,10 @@ class RssCollector:
 
         logger.info(
             "Collected %d items from %s (time_window=%dh, cutoff=%s)",
-            len(items), source.name, source.time_window_hours, cutoff.isoformat(),
+            len(items),
+            source.name,
+            source.time_window_hours,
+            cutoff.isoformat(),
         )
         return items
 
