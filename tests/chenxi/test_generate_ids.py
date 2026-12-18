@@ -36,3 +36,32 @@ def test_evening_uses_committed_ids(tmp_path, monkeypatch) -> None:
     g.generate(day, "evening")
     text = (folder / "晚间更新.md").read_text("utf-8")
     assert "a.example/1" not in text
+
+
+def test_model_call_deadline(monkeypatch) -> None:
+    """A stalled model call is abandoned after the wall-clock cap."""
+    import time
+
+    import pytest
+
+    class Slow:
+        def __init__(self, *_: object) -> None:
+            pass
+
+        def chat_text(self, **_: object) -> str:
+            time.sleep(5)
+            return "late"
+
+    monkeypatch.setattr(g, "LLMClient", Slow)
+    monkeypatch.setattr(g, "load_settings", lambda **_: None)
+    monkeypatch.setenv("CHENXI_LLM_CALL_TIMEOUT", "0.2")
+    with pytest.raises(TimeoutError):
+        g._call_with_deadline("s", "p")
+    monkeypatch.setenv("CHENXI_LLM_CALL_TIMEOUT", "10")
+
+    class Fast(Slow):
+        def chat_text(self, **_: object) -> str:
+            return "ok"
+
+    monkeypatch.setattr(g, "LLMClient", Fast)
+    assert g._call_with_deadline("s", "p") == "ok"

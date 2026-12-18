@@ -4,6 +4,7 @@ import argparse
 import json
 import logging
 import os
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, time
 from pathlib import Path
@@ -125,6 +126,33 @@ def log_run(message: str) -> None:
         stream.write(f"- {datetime.now(BEIJING):%F %T} {message}\n")
 
 
+def _call_with_deadline(system: str, prompt: str) -> str:
+    """Call the model with a wall-clock cap.
+
+    Some free models keep the connection alive without answering, so the
+    per-read HTTP timeout never fires. The call runs in a daemon thread and is
+    abandoned after ``CHENXI_LLM_CALL_TIMEOUT`` seconds (default 420).
+    """
+    limit = float(os.getenv("CHENXI_LLM_CALL_TIMEOUT") or "420")
+    box: dict[str, object] = {}
+
+    def work() -> None:
+        try:
+            client = LLMClient(load_settings(env_file=os.devnull))
+            box["raw"] = client.chat_text(system_prompt=system, user_prompt=prompt)
+        except Exception as exc:  # re-raised in the caller's thread
+            box["error"] = exc
+
+    worker = threading.Thread(target=work, daemon=True)
+    worker.start()
+    worker.join(limit)
+    if worker.is_alive():
+        raise TimeoutError(f"model call exceeded {limit:.0f}s")
+    if "error" in box:
+        raise box["error"]  # type: ignore[misc]
+    return str(box.get("raw", ""))
+
+
 def generate(
     day: date,
     mode: str = "full",
@@ -212,8 +240,13 @@ def generate(
             if fake:
                 raw = _fake(title, selected, evening)
             else:
-                client = LLMClient(load_settings(env_file=os.devnull))
-                raw = client.chat_text(system_prompt=system, user_prompt=prompt)
+                try:
+                    raw = _call_with_deadline(system, prompt)
+                except Exception as first:
+                    # One retry: free models are routed per request, so a retry
+                    # often lands on a responsive model.
+                    log.warning("board %s retry after %s", key, type(first).__name__)
+                    raw = _call_with_deadline(system, prompt)
             if not raw.strip():
                 raise ValueError("Empty response")
             content, audit = validate(raw, selected)
