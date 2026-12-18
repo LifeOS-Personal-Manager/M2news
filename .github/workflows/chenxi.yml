@@ -20,6 +20,8 @@ concurrency:
 jobs:
   digest:
     runs-on: ubuntu-latest
+    # 大模型密钥和接口配置存放在仓库环境 OPENAI_API_KEY 中（OpenRouter）
+    environment: OPENAI_API_KEY
     env:
       TZ: Asia/Shanghai
       MODE: ${{ inputs.mode || (github.event.schedule == '0 11 * * *' && 'evening' || 'full') }}
