@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import logging
 import os
 from datetime import date, datetime, time
 from pathlib import Path
@@ -196,6 +197,9 @@ def generate(
                         "三、新增条目 / 四、待跟踪更新 / 五、自检。"
                     )
                 calls += 1
+                logging.getLogger("chenxi.generate").info(
+                    "board %s: %d items, call %d", key, len(selected), calls
+                )
                 if fake:
                     raw = _fake(title, selected, evening)
                 else:
@@ -209,6 +213,9 @@ def generate(
                 reason = ""
             except Exception as exc:
                 reason = type(exc).__name__
+                logging.getLogger("chenxi.generate").warning(
+                    "board %s failed: %s", key, reason
+                )
         if reason:
             failed.append(key)
             content = f"# {title}\n\n本板块今日生成失败：{reason}\n"

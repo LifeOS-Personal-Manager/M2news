@@ -62,7 +62,7 @@ class RobotsChecker:
                 parser.parse(response.text.splitlines())
                 info = RobotsInfo(parser=parser, available=True)
         except requests.RequestException:
-            logger.exception("Failed to read robots.txt: %s", robots_url)
+            logger.warning("Failed to read robots.txt: %s", robots_url)
             info = RobotsInfo(parser=parser, available=False)
 
         self._cache[origin] = info
