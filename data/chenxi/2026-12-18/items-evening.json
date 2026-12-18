@@ -1,0 +1,364 @@
+{
+ "evening": [
+  {
+   "item_id": "e2ab5e76b795",
+   "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+   "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+   "source_name": "FDA新闻",
+   "level": "一手",
+   "published_at": "2026-12-18T09:23:07-05:00",
+   "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections."
+  },
+  {
+   "item_id": "2b5c7f6386a7",
+   "title": "EMA business hours over holiday period",
+   "url": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
+   "source_name": "EMA",
+   "level": "一手",
+   "published_at": "2026-12-18T12:00:00+01:00",
+   "summary": "EMA's office is closed from 18:00 on Monday 21 December 2026 to 08:30 on Monday 4 January&nbsp;2027.Outside of working hours and on public holidays, it is possible to call our…"
+  },
+  {
+   "item_id": "0109712c6525",
+   "title": "Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders",
+   "url": "https://arxiv.org/abs/2612.27272",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.27272v1 Announce Type: cross Abstract: Two-level H-JEPA (Zhang et al., 2026) learns a separate latent space per level and pla ns via top-down gradient-based MPC. However, iterative gradient search at both levels is slow (25 s/task on an H200 GPU for Push-T s42, 68% in level-2 search) and can explo it world-model errors. To our knowledge (literature checked Oct 2026), prior hierarchi ca…"
+  },
+  {
+   "item_id": "0131ef3ebd58",
+   "title": "Decision Making and Ride Comfort Evaluation Based on Lane-Change Prediction for Autonomous Vehicles",
+   "url": "https://arxiv.org/abs/2610.30528",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2610.30528v2 Announce Type: replace-cross Abstract: Predicting surrounding vehicles' lane-changes enables autonomous vehicles to anticipate potential hazards and respond proactively rather than relying solely on reactive maneuvers. This work investigates the benefits of integrating lane-change prediction, based on knowledge graph embeddings and Bayesian inference, into autonomous vehicle de…"
+  },
+  {
+   "item_id": "0167ab566af9",
+   "title": "SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification",
+   "url": "https://arxiv.org/abs/2605.13672",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2605.13672v2 Announce Type: replace-cross Abstract: Few-shot classification (FSC) is widely used for learning from limited labeled data, yet most evaluations implicitly assume that target concepts are independent of contextual cues. In real-world settings, however, examples often appear within rich contexts, allowing models to exploit spurious correlations between foreground content and bac…"
+  },
+  {
+   "item_id": "01b21ec69764",
+   "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+   "url": "https://arxiv.org/abs/2612.29028",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.29028v1 Announce Type: new Abstract: Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such …"
+  },
+  {
+   "item_id": "021aa5444246",
+   "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+   "url": "https://arxiv.org/abs/2612.28517",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28517v1 Announce Type: new Abstract: Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. Open-loop editing also lacks mechanisms for continuous verification and correction. We define reliable scientific writing as preserving valid content while achieving Run Closure, Synchronization Closure, and Deliver…"
+  },
+  {
+   "item_id": "03c100cebf0a",
+   "title": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
+   "url": "https://arxiv.org/abs/2612.28434",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28434v1 Announce Type: cross Abstract: A computational storage study requires more than an executable flow model. Researchers must decide which assumptions to investigate, organize comparisons, check numerical effects, and revise the questions as results emerge. We demonstrate how substantial parts of this work can be delegated to a simulator-connected language-model agent under expert…"
+  },
+  {
+   "item_id": "0495ad3cdc47",
+   "title": "Reflect and Retrieve: Multimodal Agentic Retrieval with Reflection and Query Agents for Document Search",
+   "url": "https://arxiv.org/abs/2612.27276",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.27276v1 Announce Type: cross Abstract: Retrieving relevant pages from visually rich documents, with evidence in charts, tables, and figures rather than body text, remains difficult: a single-pass query against a fixed index misses content in visual elements, and reordering the same candidates cannot recover a page never retrieved. We propose Reflect and Retrieve, an agentic retrieval a…"
+  },
+  {
+   "item_id": "04f3dd430351",
+   "title": "When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2",
+   "url": "https://arxiv.org/abs/2612.29172",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.29172v1 Announce Type: cross Abstract: Real-world mobile robots may not always have access to complete or accurate prior maps. In such cases, vision-language models (VLMs), which combine visual perception with semantic reasoning, offer a promising way to interpret environmental changes and revise navigation decisions. This study develops and evaluates two VLM-guided navigation architec…"
+  },
+  {
+   "item_id": "051f79b25ca0",
+   "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+   "url": "https://arxiv.org/abs/2612.28533",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28533v1 Announce Type: cross Abstract: Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended, patient-facing scenarios. However, existing evaluation approaches for medical QA often rely on narrow benchmark datasets and limited automatic metrics that fail to assess critical…"
+  },
+  {
+   "item_id": "0553ca78c346",
+   "title": "Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question Answering",
+   "url": "https://arxiv.org/abs/2612.28042",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28042v1 Announce Type: cross Abstract: Adapting Medical Large Vision-Language Models (Med-LVLMs) to visual question answering (VQA) is challenging, as each input requires different medical knowledge depending on the imaging modality, organ, and question type. Recent studies show that intervening on only a few attention heads can steer the model's answers in a desired direction, and tha…"
+  },
+  {
+   "item_id": "065061034fef",
+   "title": "Continuation-Guided LLM Evolution of Program Policies and Goal Compilers in Craftax",
+   "url": "https://arxiv.org/abs/2611.19537",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2611.19537v2 Announce Type: replace Abstract: Coding agents can synthesize and optimize code-based policies from simulator feedback, allowing the resulting program to act with zero inference model calls. But for long horizon tasks, two challenges arise: local improvements can hurt final success and switching to a new objective requires another expensive synthesis run. We propose a framework…"
+  },
+  {
+   "item_id": "06c5eafc3d81",
+   "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
+   "url": "https://arxiv.org/abs/2612.28115",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28115v1 Announce Type: new Abstract: Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending the history cannot lower a stored item's score unless its record is rewritten or the scorer reads supersession relations. We call the mismatch the Monotonic Retrieval Paradox (MRP): …"
+  },
+  {
+   "item_id": "07d0ac90593b",
+   "title": "Reliable Activation Steering under Sampling",
+   "url": "https://arxiv.org/abs/2612.27282",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare fai…"
+  },
+  {
+   "item_id": "0821b05e47a5",
+   "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+   "url": "https://arxiv.org/abs/2612.27260",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision af…"
+  },
+  {
+   "item_id": "088156f59fab",
+   "title": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
+   "url": "https://arxiv.org/abs/2611.36930",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2611.36930v2 Announce Type: replace Abstract: Mixture-of-Experts (MoE) has emerged as a promising paradigm for scaling diffusion models, yet activating a fixed number of experts for all tokens leaves computational redundancy. Existing expert skipping methods mainly target LLMs and overlook the iterative denoising nature of diffusion models, leading to degraded generation quality when direct…"
+  },
+  {
+   "item_id": "092b14f8cd8a",
+   "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+   "url": "https://arxiv.org/abs/2612.29127",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.29127v1 Announce Type: cross Abstract: Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: …"
+  },
+  {
+   "item_id": "0957a12050e3",
+   "title": "VAMR: Multi-Question Agentic Reasoning for Efficient Long-Form Video Understanding",
+   "url": "https://arxiv.org/abs/2610.11171",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2610.11171v3 Announce Type: replace-cross Abstract: Long-form video understanding often involves multiple questions about different aspects of the same recording. Yet existing video agents typically process each question through an isolated tool-use trajectory. This repeatedly restarts video exploration and memory construction, missing opportunities to acquire evidence jointly and progressi…"
+  },
+  {
+   "item_id": "0a21d862b2c2",
+   "title": "Semantic-Guided Local-Global Multi-Instance Fusion for Label-Efficient 3D Chest CT Diagnosis",
+   "url": "https://arxiv.org/abs/2612.28089",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28089v1 Announce Type: cross Abstract: Label-efficient diagnosis from 3D volumetric chest CT remains challenging under scarce patient-level annotations, particularly for multi-label abnormality screening. Purely visual multiple instance learning (MIL) methods overfit when labeled scans are limited, while existing vision-language model (VLM) adapters pool whole-slice ［CLS］ embeddings an…"
+  },
+  {
+   "item_id": "0a6bb401f794",
+   "title": "Verification Learning Theory: A Process Model of Checking and Retention in AI-Assisted Judgment",
+   "url": "https://arxiv.org/abs/2610.37875",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2610.37875v2 Announce Type: replace Abstract: Why do people retain what they learned with an AI assistant in some settings and lose the advantage of its help in others? Verification Learning Theory (VLT) addresses this question for people who judge claims against evidence and then receive correct, independent feedback about the rule that applies. In strict VLT, an assistant's perceived reli…"
+  },
+  {
+   "item_id": "0a9318d684a1",
+   "title": "Solving Go under Positional Superko: Sound Proof Transfer and New Board Values",
+   "url": "https://arxiv.org/abs/2610.29414",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2610.29414v2 Announce Type: replace Abstract: Positional superko (PSK) forbids recreating any earlier whole-board position. It is part of the Chinese rules and of computer Go, yet almost all solved Go boards used a simpler basic-ko rule. Under PSK, legality depends on the whole game history, which breaks the three tools that make solving tractable, namely transposition tables, static life-a…"
+  },
+  {
+   "item_id": "0a963f5c0119",
+   "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+   "url": "https://arxiv.org/abs/2612.28413",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28413v1 Announce Type: cross Abstract: Egocentric video provides human demonstrations for learning dexterous manipulation at scale. As hands enter or leave the frame, partial visibility can bias 3D hand position estimates. Across seven splits, an average of 27% of annotated hand-frames have at least one joint outside the image, and within HOT3D tracks, median wrist depth error for two …"
+  },
+  {
+   "item_id": "0aaaaece8018",
+   "title": "AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders",
+   "url": "https://arxiv.org/abs/2607.13123",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2607.13123v2 Announce Type: replace-cross Abstract: Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. Cyberpsychology (CPSY) is defined as the use of psychology to enhance cybersecurity applications. Since the early 2010s, the evolution of Artificial Intelligence (AI) has increasingly integrated with CPSY, leveraging advanced data analysis to deco…"
+  },
+  {
+   "item_id": "0af291326eba",
+   "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+   "url": "https://arxiv.org/abs/2612.29124",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.29124v1 Announce Type: new Abstract: Coding agents spend substantial token budgets exploring repositories through text searches and code reads. These operations return line-based fragments, often prompting additional queries to identify complete definitions and follow relationships between symbols. Existing approaches reduce this overhead through context pruning or structured navigatio…"
+  },
+  {
+   "item_id": "0af92ff4b085",
+   "title": "Channel-Dependent State Space Model for Multivariate Time Series Forecasting",
+   "url": "https://arxiv.org/abs/2609.36453",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2609.36453v4 Announce Type: replace-cross Abstract: Multivariate time series forecasting (MTSF) is critical across many real-world domains. Existing deep learning approaches fall into two paradigms with distinct limitations: channel-independent (CI) methods ignore cross-variable dependencies and model only temporal dynamics, while channel-dependent (CD) methods consider both but typically r…"
+  },
+  {
+   "item_id": "0c385c014848",
+   "title": "How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks",
+   "url": "https://arxiv.org/abs/2612.29078",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.29078v1 Announce Type: new Abstract: Reusing neural modules across depth is common in recurrent networks, iterative refinement, and recurrent-depth language models, as it enables more computation without a proportional increase in parameter storage. Despite promising recent results, how the amount and timing of reuse jointly determine approximation accuracy remains largely open. We stu…"
+  },
+  {
+   "item_id": "0c4eaa76a730",
+   "title": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
+   "url": "https://arxiv.org/abs/2612.28790",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28790v1 Announce Type: new Abstract: ITSM tickets contain heterogeneous information combining textual, categorical, and numerical data. In this study, we investigate the use of real data to predict SLA violations and ticket resolution time of tickets. We adapt the MMoTE multi-task model to our use case and combine it with Dual Embedding Architecture, then we study the impact of time bi…"
+  },
+  {
+   "item_id": "0c67866d2854",
+   "title": "Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies",
+   "url": "https://arxiv.org/abs/2612.28322",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28322v1 Announce Type: cross Abstract: The U.S. Food and Drug Administration Adverse Event Reporting System (FAERS) is one of the most widely used spontaneous reporting systems for post-marketing pharmacovigilance and adverse drug reaction surveillance. Although FAERS has contributed substantially to drug safety monitoring, concerns persist regarding demographic imbalance, reporting be…"
+  },
+  {
+   "item_id": "0c8f25e2cff0",
+   "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+   "url": "https://arxiv.org/abs/2612.27533",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Markov decision processes with known dynamics and complete, pooled outcomes. Matching worst-case bounds…"
+  },
+  {
+   "item_id": "0cdc8d33329c",
+   "title": "DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER",
+   "url": "https://arxiv.org/abs/2612.28286",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28286v1 Announce Type: cross Abstract: Clinical risk interviews depend on who said what and on meaning-critical cues such as negation, modality/uncertainty, and time. We present DIALOG-DeID, a configurable pipeline for long-form clinical dialogue that integrates ASR, diarization, automatic role mapping (clinician vs. interviewee), and transcript de-identification within a unified segme…"
+  },
+  {
+   "item_id": "0de1a4f538e4",
+   "title": "Unsupervised Learning of Self-Consistent Dual Prices for Column Generation",
+   "url": "https://arxiv.org/abs/2612.22972",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.22972v2 Announce Type: replace-cross Abstract: Column generation (CG) underpins algorithms for large-scale integer programming by generating columns without explicitly enumerating the full column pool. A fundamental challenge for CG is primal degeneracy in the restricted master problem (RMP), which can lead to repeated costly pricing subproblems that change dual prices without improvin…"
+  },
+  {
+   "item_id": "0f38281b284c",
+   "title": "You're Not a Doctor! Understanding VLM Refusal Invariance across Demographic and Interface Framings of Unanswerable Clinical Queries",
+   "url": "https://arxiv.org/abs/2612.17386",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.17386v2 Announce Type: replace-cross Abstract: Vision-language models (VLMs) increasingly answer questions about people in images, including questions that no model should answer. We audit abstention on autism spectrum disorder (ASD) and major depressive disorder (MDD) attribution from facial images. Neither condition can be diagnosed from a face, apparent demographics, or a brief self…"
+  },
+  {
+   "item_id": "0f525672fc51",
+   "title": "Reinforcement Learning with Decision Models",
+   "url": "https://arxiv.org/abs/2611.27068",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2611.27068v4 Announce Type: replace Abstract: Reinforcement learning (RL) from verifiable outcomes gives a language agent one reward per episode: every step is credited alike, and nothing about the task is learned when all rollouts fail. The last mile, step-level credit, usually requires step labels, a learned critic, costly LLM judges or hand-written rules. We propose reinforcement learnin…"
+  },
+  {
+   "item_id": "0fb01f01724e",
+   "title": "Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement",
+   "url": "https://arxiv.org/abs/2612.28440",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28440v1 Announce Type: new Abstract: Accurate measurement of the structural parameters of railway catenary cantilever-support devices is essential to ensure safe, reliable railway operations. This article proposes an integrated framework for 3-D point-cloud semantic segmentation and structural parameter measurement of catenary cantilever-support devices. First, a Hypergraph and Cross-S…"
+  },
+  {
+   "item_id": "101b702956cd",
+   "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+   "url": "https://arxiv.org/abs/2612.27545",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.27545v1 Announce Type: cross Abstract: Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals)…"
+  },
+  {
+   "item_id": "10271eeeb3da",
+   "title": "LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding",
+   "url": "https://arxiv.org/abs/2612.28261",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28261v1 Announce Type: new Abstract: Self-speculative decoding accelerates LLM inference by using a lightweight draft model for generation and a target model for verification, where the draft model is constructed by a subset of the target model's layers, and the key challenge lies in layer configuration strategies. To address this challenge, we propose LEAP, a plug-and-play approach th…"
+  },
+  {
+   "item_id": "107e2601e1d4",
+   "title": "SURVEYOR: Training-Free Decomposition for Long-Range Latent World-Model Planning",
+   "url": "https://arxiv.org/abs/2612.28989",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.28989v1 Announce Type: new Abstract: Latent world-model planners succeed at short goal distances but fail at long ones, and hierarchical variants repair this failure by decomposing a distant goal into a sequence of latent subgoals. However, existing hierarchical planners make two decisions by fixed schedule rather than by evidence: they regenerate the subgoal sequence at every replanni…"
+  },
+  {
+   "item_id": "11a3f2d0a4d9",
+   "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+   "url": "https://arxiv.org/abs/2612.27408",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can …"
+  },
+  {
+   "item_id": "11e0da5f1262",
+   "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+   "url": "https://arxiv.org/abs/2612.29305",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.29305v1 Announce Type: new Abstract: In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos ar…"
+  }
+ ]
+}
