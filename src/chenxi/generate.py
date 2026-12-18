@@ -118,6 +118,56 @@ def _fake(title: str, items: list[dict], evening: bool) -> str:
     )
 
 
+def _cell(text: str, limit: int) -> str:
+    """Flatten text for a Markdown table cell."""
+    flat = " ".join(str(text or "").split()).replace("|", "／")
+    return flat if len(flat) <= limit else flat[: limit - 1] + "…"
+
+
+def _listing(title: str, items: list[dict], evening: bool) -> str:
+    """Render a rule-based board list without any model call.
+
+    Items are already ranked by level and recency; every row cites ``[#id]`` so
+    ``validate`` turns it into a source link and computes the level shares.
+    """
+    detail, follow = ("新增条目", "待跟踪更新") if evening else ("详版", "待跟踪")
+    counts = {level: 0 for level in LEVELS}
+    for item in items:
+        counts[item["level"]] = counts.get(item["level"], 0) + 1
+    lead = "\n".join(f'- {_cell(i["title"], 90)} [#{i["item_id"]}]' for i in items[:8])
+    rows = [
+        "| 序 | 标题 | 发布日期 | 摘要 | 来源 |",
+        "|---|---|---|---|---|",
+        *(
+            f'| {n} | {_cell(i["title"], 120)} | '
+            f'{(i.get("published_at") or "日期未知")[:10]} | '
+            f'{_cell(i.get("summary", ""), 160) or "—"} | [#{i["item_id"]}] |'
+            for n, i in enumerate(items, 1)
+        ),
+    ]
+    shares = " / ".join(f"{k} {v}" for k, v in counts.items())
+    return (
+        f"# {title}\n\n"
+        "> 清单模式：本稿由程序按规则抓取、分类、排序，未经模型分析；"
+        "结论与“对我们”的分析由本机晨夕简报补充。\n\n"
+        f"## 一、速览\n{lead or '暂无可核实信息（时间窗内未采集到相关条目）'}\n\n"
+        f"## 二、今日结论\n共 {len(items)} 条（{shares}），按信源等级和时间排序；"
+        "清单模式不生成结论。\n\n"
+        f"## 三、{detail}\n\n"
+        + ("\n".join(rows) if items else "暂无可核实信息")
+        + f"\n\n## 四、{follow}\n—\n\n## 五、自检\n"
+        "| 全面性 | 覆盖清单 | 清单模式，未逐项核对覆盖 | |\n"
+    )
+
+
+def _trim(item: dict) -> dict:
+    """Keep the fields the local analysis step needs."""
+    keys = ("item_id", "title", "url", "source_name", "level", "published_at")
+    row = {k: item.get(k) for k in keys}
+    row["summary"] = _cell(item.get("summary", ""), 400)
+    return row
+
+
 def log_run(message: str) -> None:
     """Append a timestamped single-line event without exception payloads."""
     path = Path("日报/运行记录.md")
@@ -189,6 +239,8 @@ def generate(
     assigned = assign(items, boards)
     limit = int(os.getenv("CHENXI_MAX_LLM_CALLS") or "20")
     fake = os.getenv("CHENXI_LLM_FAKE") == "1"
+    # CHENXI_LLM=off: no model API; boards become rule-based lists.
+    listing = (os.getenv("CHENXI_LLM") or "on").lower() == "off"
     calls = 0
     failed = []
     reports = {}
@@ -210,6 +262,8 @@ def generate(
             title = f"晚间更新｜{day}｜时间窗 06:00 起"
             path = folder / "晚间更新.md"
             selected = sorted(items, key=_rank)[:40]
+        elif listing and key in TRACKS and assigned[key]:
+            selected = assigned[key]
         elif key in TRACKS or key == "16":
             inputs = BASE + (TRACKS if key == "16" else [])
             pool = {}
@@ -237,7 +291,9 @@ def generate(
                     "三、新增条目 / 四、待跟踪更新 / 五、自检。"
                 )
             log.info("board %s: %d items, start", key, len(selected))
-            if fake:
+            if listing:
+                raw = _listing(title, selected, evening)
+            elif fake:
                 raw = _fake(title, selected, evening)
             else:
                 try:
@@ -265,12 +321,14 @@ def generate(
             return "", Audit(), reason
 
     workers = max(1, int(os.getenv("CHENXI_LLM_WORKERS") or "7"))
+    listed: dict[str, list[dict]] = {}
     for wave in waves:
         planned = {key: plan(key) for key in wave}
         allowed = {}
         for key in wave:
-            allowed[key] = calls < limit
-            calls += allowed[key]
+            allowed[key] = listing or calls < limit
+            calls += allowed[key] and not listing
+            listed[key] = [_trim(i) for i in planned[key][3]]
         with ThreadPoolExecutor(min(workers, len(wave))) as pool:
             results = dict(
                 zip(wave, pool.map(lambda k: produce(k, planned[k], allowed[k]), wave))
@@ -309,11 +367,15 @@ def generate(
         for k, a in audits.items()
     }
     data.mkdir(parents=True, exist_ok=True)
+    # Committed, trimmed per-board items: the local analysis step reads this.
+    (data / f"items-{mode}.json").write_text(
+        json.dumps(listed, ensure_ascii=False, indent=1), encoding="utf-8"
+    )
     (data / f"audit-{mode}.json").write_text(
         json.dumps(details, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     log_run(
-        f"{mode} 条目数 {len(items)} 调用次数 {calls} "
+        f"{mode}{'（清单模式）' if listing else ''} 条目数 {len(items)} 调用次数 {calls} "
         f"失败板块 {','.join(failed) or '无'} 一手+权威 {total.quality():.1%}"
     )
     return failed

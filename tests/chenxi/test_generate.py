@@ -133,3 +133,30 @@ def test_offline_run(offline: list[dict]) -> None:
     assert "晨夕简报" in html and "invalid.example" not in html
     assert run.main(["--date", str(DAY), "--offline-fixture", "missing.json"]) == 1
     assert "collect 失败" in Path("日报/运行记录.md").read_text("utf-8")
+
+
+def test_listing_mode(offline: list[dict], monkeypatch: pytest.MonkeyPatch) -> None:
+    """CHENXI_LLM=off builds every board without model calls and keeps citations."""
+    monkeypatch.delenv("CHENXI_LLM_FAKE")
+    monkeypatch.setenv("CHENXI_LLM", "off")
+    monkeypatch.setenv("CHENXI_MAX_LLM_CALLS", "0")
+
+    def boom(*_: object) -> str:
+        raise AssertionError("model must not be called in listing mode")
+
+    monkeypatch.setattr(gen, "_call_with_deadline", boom)
+    assert gen.generate(DAY, source=FIXTURE) == []
+    daily = (FOLDER / gen.MORNING[0]).read_text("utf-8")
+    assert "清单模式" in daily and "占比由程序计算" in daily
+    assert "[#" not in daily and "](http" in daily
+    items = json.loads(
+        (Path("data/chenxi") / str(DAY) / "items-full.json").read_text("utf-8")
+    )
+    assert items["01"] and {"title", "url", "level"} <= items["01"][0].keys()
+    assert "调用次数 0" in Path("日报/运行记录.md").read_text("utf-8")
+
+
+def test_listing_cell_escapes_pipes() -> None:
+    """Table cells never break the Markdown table."""
+    assert gen._cell("a|b\nc", 10) == "a／b c"
+    assert gen._cell("x" * 20, 5) == "xxxx…"
