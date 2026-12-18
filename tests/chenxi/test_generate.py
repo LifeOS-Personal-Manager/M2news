@@ -159,4 +159,5 @@ def test_listing_mode(offline: list[dict], monkeypatch: pytest.MonkeyPatch) -> N
 def test_listing_cell_escapes_pipes() -> None:
     """Table cells never break the Markdown table."""
     assert gen._cell("a|b\nc", 10) == "a／b c"
+    assert gen._cell("[Title]", 10) == "［Title］"
     assert gen._cell("x" * 20, 5) == "xxxx…"

@@ -121,6 +121,8 @@ def _fake(title: str, items: list[dict], evening: bool) -> str:
 def _cell(text: str, limit: int) -> str:
     """Flatten text for a Markdown table cell."""
     flat = " ".join(str(text or "").split()).replace("|", "／")
+    # PubMed wraps translated titles in [...]; bare brackets break Markdown links.
+    flat = flat.replace("[", "［").replace("]", "］")
     return flat if len(flat) <= limit else flat[: limit - 1] + "…"
 
 
