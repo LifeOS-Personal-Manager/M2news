@@ -4,8 +4,10 @@ import argparse
 import json
 import logging
 import os
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, time
 from pathlib import Path
+from time import monotonic
 
 from src.config import load_settings
 from src.llm.client import LLMClient
@@ -164,8 +166,14 @@ def generate(
     reports = {}
     audits = {}
     total = Audit()
-    order = BASE + TRACKS + ["16", "01"] + (DEEP if with_deep else [])
-    for key in (["evening"] if evening else order):
+    log = logging.getLogger("chenxi.generate")
+    if evening:
+        waves = [["evening"]]
+    else:
+        # Independent boards run concurrently; tracks need B1-B3, 16 needs tracks.
+        waves = [BASE + ["01"] + (DEEP if with_deep else []), TRACKS, ["16"]]
+
+    def plan(key: str) -> tuple:
         board = boards["01" if evening else key]
         title = f'{board["id"]} {board["name"]}｜{day}'
         path = folder / board["filename"].format(date=day)
@@ -183,60 +191,81 @@ def generate(
             context = "\n".join(reports[p] for p in inputs if p not in failed)
         else:
             selected = assigned[key]
-        audit = Audit()
-        reason = "超出调用预算"
-        if calls < limit:
-            try:
-                prompt = build_prompt(board, selected, day, context)
-                system = RULE
-                if key in TRACKS or key == "16":
-                    system += "只汇总上游稿件，不补充检索。"
-                if evening:
-                    system += (
-                        "只输出晚间更新，严格使用二级标题：一、速览 / 二、今日结论 / "
-                        "三、新增条目 / 四、待跟踪更新 / 五、自检。"
+        return board, title, path, selected, context
+
+    def produce(key: str, planned: tuple, allowed: bool) -> tuple[str, Audit, str]:
+        board, title, _, selected, context = planned
+        if not allowed:
+            return "", Audit(), "超出调用预算"
+        started = monotonic()
+        try:
+            prompt = build_prompt(board, selected, day, context)
+            system = RULE
+            if key in TRACKS or key == "16":
+                system += "只汇总上游稿件，不补充检索。"
+            if evening:
+                system += (
+                    "只输出晚间更新，严格使用二级标题：一、速览 / 二、今日结论 / "
+                    "三、新增条目 / 四、待跟踪更新 / 五、自检。"
+                )
+            log.info("board %s: %d items, start", key, len(selected))
+            if fake:
+                raw = _fake(title, selected, evening)
+            else:
+                client = LLMClient(load_settings(env_file=os.devnull))
+                raw = client.chat_text(system_prompt=system, user_prompt=prompt)
+            if not raw.strip():
+                raise ValueError("Empty response")
+            content, audit = validate(raw, selected)
+            if not content.startswith("# "):
+                content = f"# {title}\n\n{content}"
+            log.info("board %s done in %.0fs", key, monotonic() - started)
+            return content, audit, ""
+        except Exception as exc:
+            reason = type(exc).__name__
+            log.warning(
+                "board %s failed after %.0fs: %s",
+                key,
+                monotonic() - started,
+                reason,
+            )
+            return "", Audit(), reason
+
+    workers = max(1, int(os.getenv("CHENXI_LLM_WORKERS") or "7"))
+    for wave in waves:
+        planned = {key: plan(key) for key in wave}
+        allowed = {}
+        for key in wave:
+            allowed[key] = calls < limit
+            calls += allowed[key]
+        with ThreadPoolExecutor(min(workers, len(wave))) as pool:
+            results = dict(
+                zip(wave, pool.map(lambda k: produce(k, planned[k], allowed[k]), wave))
+            )
+        for key in wave:
+            board, title, path, _, _ = planned[key]
+            content, audit, reason = results[key]
+            if reason:
+                failed.append(key)
+                content = f"# {title}\n\n本板块今日生成失败：{reason}\n"
+            reports[key] = content
+            audits[key] = audit
+            total.cited.update(audit.cited)
+            if key in TRACKS:
+                if key != TRACKS[-1]:
+                    continue
+                content = f"# B4 细分赛道（8 企丰 / 9 睿研 / 10 众安）｜{day}\n\n"
+                for track in TRACKS:
+                    part = reports[track].strip()
+                    if part.startswith("# "):
+                        part = part.partition("\n")[2].strip()
+                    part = "\n".join(
+                        "#" + line if line.startswith("#") else line
+                        for line in part.splitlines()
                     )
-                calls += 1
-                logging.getLogger("chenxi.generate").info(
-                    "board %s: %d items, call %d", key, len(selected), calls
-                )
-                if fake:
-                    raw = _fake(title, selected, evening)
-                else:
-                    client = LLMClient(load_settings(env_file=os.devnull))
-                    raw = client.chat_text(system_prompt=system, user_prompt=prompt)
-                if not raw.strip():
-                    raise ValueError("Empty response")
-                content, audit = validate(raw, selected)
-                if not content.startswith("# "):
-                    content = f"# {title}\n\n{content}"
-                reason = ""
-            except Exception as exc:
-                reason = type(exc).__name__
-                logging.getLogger("chenxi.generate").warning(
-                    "board %s failed: %s", key, reason
-                )
-        if reason:
-            failed.append(key)
-            content = f"# {title}\n\n本板块今日生成失败：{reason}\n"
-        reports[key] = content
-        audits[key] = audit
-        total.cited.update(audit.cited)
-        if key in TRACKS:
-            if key != TRACKS[-1]:
-                continue
-            content = f"# B4 细分赛道（8 企丰 / 9 睿研 / 10 众安）｜{day}\n\n"
-            for track in TRACKS:
-                part = reports[track].strip()
-                if part.startswith("# "):
-                    part = part.partition("\n")[2].strip()
-                part = "\n".join(
-                    "#" + line if line.startswith("#") else line
-                    for line in part.splitlines()
-                )
-                content += f'## {track} {boards[track]["name"]}\n\n{part}\n\n'
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(content, encoding="utf-8")
+                    content += f'## {track} {boards[track]["name"]}\n\n{part}\n\n'
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content, encoding="utf-8")
     details = {
         k: {
             "count": len(a.cited),

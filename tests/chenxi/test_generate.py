@@ -88,7 +88,8 @@ def test_budget(offline: list[dict], monkeypatch: pytest.MonkeyPatch) -> None:
     """Exhausting the budget must still write later reports and all tracks."""
     monkeypatch.setenv("CHENXI_MAX_LLM_CALLS", "1")
     failed = gen.generate(DAY, with_deep=True, source=FIXTURE)
-    assert len(failed) == 14 and failed[-1] == "4"
+    # 并发分波后 16 最后生成；预算 1 次时其余 14 个板块都应失败
+    assert len(failed) == 14 and failed[-1] == "16" and "4" in failed
     assert "本板块今日生成失败" in (FOLDER / gen.MORNING[0]).read_text("utf-8")
     b4 = FOLDER / "B线" / f"B4_三赛道_{DAY}.md"
     assert b4.read_text("utf-8").count("超出调用预算") == 3
