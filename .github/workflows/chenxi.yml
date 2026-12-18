@@ -49,7 +49,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 公开网页链接：https://lifeos-personal-manager.github.io/M2news/latest.html（Pages 从 main 根目录发布）
-          if [ -f site/index.html ]; then cp site/index.html latest.html; fi
+          # latest.html 平时由本机晨夕简报写入完整分析版；云端只在它不是当天完整版时用清单版兜底
+          if [ -f site/index.html ] && ! { [ -f latest.html ] && grep -q "晨夕简报｜$DAY" latest.html && ! grep -q "清单模式" latest.html; }; then
+            cp site/index.html latest.html
+          fi
           for dir in 日报 data/chenxi site latest.html; do
             if [ -e "$dir" ]; then git add -- "$dir"; fi
           done
