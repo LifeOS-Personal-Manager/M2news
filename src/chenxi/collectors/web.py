@@ -62,8 +62,12 @@ class Client:
                         headers={"User-Agent": self.agent, **(headers or {})},
                         **kwargs,
                     )
-                except (requests.Timeout, requests.ConnectionError):
-                    if headers or attempt == 2:
+                except (requests.ConnectTimeout, requests.ConnectionError):
+                    # Unreachable hosts (e.g. regional blocking) will not recover
+                    # within one run; retrying only burns the time budget.
+                    raise
+                except requests.Timeout:
+                    if headers or attempt >= 1:
                         raise
                     delay *= 2
                     continue

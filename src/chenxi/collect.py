@@ -9,6 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, replace
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
+from time import monotonic
 from urllib.parse import urlsplit
 
 from .collectors.api import APIS
@@ -105,18 +106,37 @@ def run(
             host = urlsplit(source.url).hostname or source.id
             fetchable.setdefault(host, []).append(source)
 
+    deadline = monotonic() + float(os.getenv("CHENXI_COLLECT_DEADLINE") or "900")
+
     def fetch_group(group: list[Source]) -> tuple[list, list]:
         # One client per host group keeps per-domain delays while hosts run in parallel.
         own = Client() if isinstance(client, Client) else client
         got, bad = [], []
         for source in group:
+            if monotonic() > deadline:
+                bad.append({"source_id": source.id, "error": "Deadline"})
+                continue
+            started = monotonic()
             try:
                 if source.type == "api":
-                    got.extend(APIS[source.id](source, own, terms, since, until))
+                    rows_ = APIS[source.id](source, own, terms, since, until)
                 else:
-                    got.extend(collect_web(source, own))
+                    rows_ = collect_web(source, own)
+                got.extend(rows_)
+                log.info(
+                    "source %s: %d rows in %.0fs",
+                    source.id,
+                    len(rows_),
+                    monotonic() - started,
+                )
             except Exception as exc:
                 bad.append({"source_id": source.id, "error": type(exc).__name__})
+                log.warning(
+                    "source %s failed in %.0fs: %s",
+                    source.id,
+                    monotonic() - started,
+                    type(exc).__name__,
+                )
         return got, bad
 
     workers = max(1, int(os.getenv("CHENXI_WORKERS", "8") or 1))
