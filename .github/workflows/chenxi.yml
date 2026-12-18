@@ -48,8 +48,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for dir in 日报 data/chenxi site; do
-            if [ -d "$dir" ]; then git add -- "$dir"; fi
+          # 公开网页链接：https://lifeos-personal-manager.github.io/M2news/latest.html（Pages 从 main 根目录发布）
+          if [ -f site/index.html ]; then cp site/index.html latest.html; fi
+          for dir in 日报 data/chenxi site latest.html; do
+            if [ -e "$dir" ]; then git add -- "$dir"; fi
           done
           if ! git diff --cached --quiet; then
             git commit -m "chenxi: $DAY $MODE"
