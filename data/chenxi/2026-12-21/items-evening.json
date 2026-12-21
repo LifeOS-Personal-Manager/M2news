@@ -1,0 +1,364 @@
+{
+ "evening": [
+  {
+   "item_id": "00a9e9f8f0a8",
+   "title": "Masked Video-Action Prediction",
+   "url": "https://arxiv.org/abs/2612.29977",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29977v1 Announce Type: cross Abstract: Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of samp…"
+  },
+  {
+   "item_id": "00b18fd1a9cc",
+   "title": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+   "url": "https://arxiv.org/abs/2612.29622",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29622v1 Announce Type: cross Abstract: Robotic manipulation requires accurate object localization in workcells whose part catalogues, camera configurations, and visual conditions can change. We present SAM-FoundationX, an open-source perception pipeline for CAD-based 6-DoF object pose estimation that combines pretrained segmentation, stereo, and pose models without target-object neural…"
+  },
+  {
+   "item_id": "012387f2173d",
+   "title": "EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation",
+   "url": "https://arxiv.org/abs/2612.30707",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30707v1 Announce Type: cross Abstract: Corpus evolution in retrieval-augmented generation (RAG) systems causes retrievers to return facts that have since changed or become outdated, leading generation models to produce incorrect answers. Existing methods typically address this issue indirectly through index rebuilding, append-only updates, or heuristic downweighting, without explicitly…"
+  },
+  {
+   "item_id": "01276aff149c",
+   "title": "CareDrive-V2: Single-Trajectory Refinement Across Driving Planners",
+   "url": "https://arxiv.org/abs/2612.30189",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30189v1 Announce Type: cross Abstract: Building on CARE-Drive v1, we introduce CareDrive-V2, a new refinement strategy that lets a single set of experts improve trajectories from different driving planners. The experts start from the planner's chosen trajectory and iteratively refine its waypoints and headings. In each round, they compare candidate corrections with the original plan an…"
+  },
+  {
+   "item_id": "01c958a8c37f",
+   "title": "Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States",
+   "url": "https://arxiv.org/abs/2612.31009",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.31009v1 Announce Type: new Abstract: Reconstructing dense unsteady flow fields from sparse measurements near an object is an underdetermined inverse problem, as most of the field is never directly observed. A common latent-state design for sparse flow reconstruction compresses the available measurements into a single latent state and decodes every requested coordinate from that state. …"
+  },
+  {
+   "item_id": "01f83d5462b2",
+   "title": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
+   "url": "https://arxiv.org/abs/2612.30585",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30585v1 Announce Type: cross Abstract: Large language model multi-agent workflows increasingly use reinforcement learning to optimize specialized agents toward a shared system-level objective. This raises a fundamental question of what should be shared across agents and what should remain agent-specific. Existing parameter-sharing strategies either force multiple agents to update the s…"
+  },
+  {
+   "item_id": "0243b01be9c3",
+   "title": "RoLT: Robot Learning with Text",
+   "url": "https://arxiv.org/abs/2612.30082",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30082v1 Announce Type: cross Abstract: Language models achieve impressive general intelligence leveraging universal text supervisions and large scale training. However, direct robot learning with text is still considered sub-optimal. State-of-the-art (SOTA) relies on vision language action models (VLAs) with extra architectures/losses not compatible with standard vision language model …"
+  },
+  {
+   "item_id": "027cf70cca5f",
+   "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+   "url": "https://arxiv.org/abs/2612.29976",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29976v1 Announce Type: new Abstract: Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continues to change after an agent has acted: application and system states evolve, new information arrives, and users revise their plans. In conventional mobile interaction, the operating system (OS) delivers relevant changes and governs access t…"
+  },
+  {
+   "item_id": "03010275b84b",
+   "title": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
+   "url": "https://arxiv.org/abs/2612.30927",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30927v1 Announce Type: new Abstract: Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological and administrative domains. Intent translation alone, however, does not address how the resulting objectives are grounded, coordinated, and fulfilled. In response, this work presents AION, an agent…"
+  },
+  {
+   "item_id": "03411efe11d0",
+   "title": "Settlement-Safe Serverless Compute: Verifying Exactly-Once Metering in Dyson, and Where It Still Over-Bills",
+   "url": "https://arxiv.org/abs/2612.29598",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29598v1 Announce Type: cross Abstract: Metered serverless compute promises to bill only what a job consumes, yet the mechanisms that make such a bill correct under crashed controllers, lost responses and eventually consistent provider APIs are rarely described, let alone verified. We analyse Dyson, a production service that runs bounded Python workloads as single Cloud Run Jobs on fixe…"
+  },
+  {
+   "item_id": "0357ef18b099",
+   "title": "FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks",
+   "url": "https://arxiv.org/abs/2612.30188",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30188v1 Announce Type: cross Abstract: Quantum-inspired Kolmogorov-Arnold networks (QKANs) use efficiently simulable single-qubit data re-uploading circuits to construct learnable edge functions. Building on this approach, we introduce FockQKAN, a photonic extension that implements these functions through data re-uploading in fixed-photon-number Fock space. The architecture alternates …"
+  },
+  {
+   "item_id": "0387377d987b",
+   "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+   "url": "https://arxiv.org/abs/2612.30583",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30583v1 Announce Type: cross Abstract: Repository-level coding benchmarks and reinforcement learning (RL) datasets draw many tasks from pull requests where fixes touch only one or two functions because surrounding helper logic is already in place. As agents master these localized fixes, benchmarks lose discriminative power and within-group RL reward variance vanishes, while collecting …"
+  },
+  {
+   "item_id": "03cb091e1823",
+   "title": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
+   "url": "https://arxiv.org/abs/2612.31111",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.31111v1 Announce Type: new Abstract: In drafter-free speculative decoding, n-gram frequencies can rank continuations from the prompt, prior output or a datastore correctly yet misallocate the draft budget. We prove that a continuous, strictly increasing map of edge scores preserves best-first allocation on all trees if and only if it is a power map. Even perfect sibling rankings can lo…"
+  },
+  {
+   "item_id": "051479c4d35e",
+   "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+   "url": "https://arxiv.org/abs/2612.29963",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29963v1 Announce Type: new Abstract: Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of…"
+  },
+  {
+   "item_id": "0572c0921715",
+   "title": "Lattice-Cut Decomposition for Multistage Stochastic Integer Programs",
+   "url": "https://arxiv.org/abs/2611.40531",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2611.40531v2 Announce Type: replace-cross Abstract: We study cutting-plane decomposition methods for multistage stochastic integer programs with bounded integer states, in which batching constraints cause stage costs to depend on remainders modulo the batch sizes. Although affine cuts, state binarization, and nonconvex corrections all yield valid lower approximations of the cost-to-go funct…"
+  },
+  {
+   "item_id": "05b1bc949fae",
+   "title": "DAMG: Difficulty-Aware Model Growth for Efficient Large Language Model Pre-Training",
+   "url": "https://arxiv.org/abs/2612.30244",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30244v1 Announce Type: cross Abstract: Pre-training large language models (LLMs) from scratch requires computational resources, making efficient model scaling an important problem. Existing model growth methods provide a practical alternative by expanding a smaller pretrained model into a larger one, but they mainly focus on structural expansion and parameter reuse while leaving the tr…"
+  },
+  {
+   "item_id": "0962bf117b88",
+   "title": "Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds",
+   "url": "https://arxiv.org/abs/2609.39166",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2609.39166v5 Announce Type: replace Abstract: Persistent spatial memory enables embodied agents to navigate familiar environments across repeated visits. However, targets may move while unobserved, including during navigation, making remembered locations unreliable by the time an agent arrives. Despite advances in memory retrieval and state prediction, accounting for continued hidden world …"
+  },
+  {
+   "item_id": "0b073d60fe2b",
+   "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
+   "url": "https://arxiv.org/abs/2612.31107",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.31107v1 Announce Type: new Abstract: Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating few parameters. We introduce SAE-Locked LoRA, which uses a frozen sparse autoencoder as an edit-specific coordinate system for LoRA optimization. Normalized edit-loss gradients select t…"
+  },
+  {
+   "item_id": "0c3833c3ec03",
+   "title": "Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding",
+   "url": "https://arxiv.org/abs/2612.30611",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30611v1 Announce Type: cross Abstract: LLM unlearning aims to remove sensitive or copyrighted knowledge introduced during pretraining without full retraining. However, prior work shows that limited post-unlearning updates may recover supposedly forgotten content. We investigate the mechanism behind this reversibility by tracing target-related signals across layers during generation. Ou…"
+  },
+  {
+   "item_id": "0cf6899c4bd3",
+   "title": "FLUX3D: High-Fidelity 3D Gaussian Generation with Diffusion-Aligned Sparse Representation",
+   "url": "https://arxiv.org/abs/2606.24874",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2606.24874v2 Announce Type: replace-cross Abstract: Sparse voxel representation has emerged as a scalable foundation for image-to-3D Gaussian Splatting (3DGS) generation, yet current methods struggle to preserve high-frequency visual details of input images due to two structural bottlenecks: sparse voxel latents built from discriminative 2D features suppress reconstructive cues, and standar…"
+  },
+  {
+   "item_id": "0d20a4af11b1",
+   "title": "RTSGameBench: Evaluating VLMs for Strategic Reasoning in Game Environments",
+   "url": "https://arxiv.org/abs/2606.18950",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2606.18950v5 Announce Type: replace Abstract: Vision-Language Models (VLMs) often struggle with strategic reasoning in a multi-agent setting, i.e., deciding under uncertainty while coordinating with and adapting to other agents. Real-time strategy (RTS) games can be a natural testbed for this capability, requiring long-horizon planning, coordination with allies, and adaptation to opponents …"
+  },
+  {
+   "item_id": "0f032f4b464d",
+   "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
+   "url": "https://arxiv.org/abs/2612.29854",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29854v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) architectures are central to scaling large language models, and post-training quantization (PTQ) is essential for their deployment. Methods such as GPTQ rely on calibration data to estimate per-expert Hessians, but in MoE this calibration faces two problems specific to its routing mechanism. (1) \\textbf{Expert starvation}: t…"
+  },
+  {
+   "item_id": "0f9ee7f6a909",
+   "title": "SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding",
+   "url": "https://arxiv.org/abs/2612.30950",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30950v1 Announce Type: cross Abstract: 3D affordance grounding aims to localize fine-grained actionable regions in 3D scenes from natural-language instructions. It remains challenging due to spatial ambiguity among similar entities and localization uncertainty caused by sparse, irregular, and partially visible affordance regions. Existing methods primarily exploit scene context for tar…"
+  },
+  {
+   "item_id": "0fdfb963ba40",
+   "title": "Factored Q-Chunking",
+   "url": "https://arxiv.org/abs/2612.30343",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30343v1 Announce Type: cross Abstract: Reinforcement learning (RL) from demonstrations can teach robots long-horizon manipulation skills despite sparse rewards. Q-chunking, a simple and effective recipe for this setting, has the policy output a short sequence (a chunk) of future actions and scores the whole chunk with one critic. However, it commits every joint of the robot to the same…"
+  },
+  {
+   "item_id": "103e4f0bbb79",
+   "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+   "url": "https://arxiv.org/abs/2612.30616",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30616v1 Announce Type: new Abstract: We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports, ident…"
+  },
+  {
+   "item_id": "104a1fb2d514",
+   "title": "Scalable Search Heuristics for Inoculation Prompting",
+   "url": "https://arxiv.org/abs/2612.30148",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30148v1 Announce Type: new Abstract: Inoculation prompting (IP) defends against undesired behavioral generalization by fine-tuning models with prompts that explicitly request the undesired behavior. However, selecting an effective IP requires a per-candidate fine-tuning run, making prompt search computationally expensive. Previous work proposes that the degree of undesired behavior ind…"
+  },
+  {
+   "item_id": "123309ed1f85",
+   "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+   "url": "https://arxiv.org/abs/2612.29610",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29610v1 Announce Type: cross Abstract: Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparatively few items. Modern LLM evaluation often reverses this regime, comparing a small number of models on hundreds or th…"
+  },
+  {
+   "item_id": "12d5eeff3354",
+   "title": "A Black-box Test for Assessing Concept Learning in LLMs",
+   "url": "https://arxiv.org/abs/2612.31278",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.31278v1 Announce Type: cross Abstract: A key to understanding and trusting large language models (LLMs) is whether they have learned reusable concepts. Are concepts expressed consistently across different prompts, or do apparent regularities depend on particular words and formulations? White-box approaches such as probing investigate internal representations. They require internal acce…"
+  },
+  {
+   "item_id": "139cb68d0fcd",
+   "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+   "url": "https://arxiv.org/abs/2612.29840",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29840v1 Announce Type: new Abstract: Physics-constrained generative modeling aims to generate realistic physical fields that are both distributionally accurate and physically consistent, with applications to inverse problems, conditional generation, and scientific simulation. Yet these two requirements can impose competing objectives: existing methods typically balance generative and p…"
+  },
+  {
+   "item_id": "144e71b5ee9d",
+   "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+   "url": "https://arxiv.org/abs/2612.25402",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.25402v2 Announce Type: replace Abstract: Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and pr…"
+  },
+  {
+   "item_id": "14879c6286ec",
+   "title": "Musical Concepts in the Latent Space of Symbolic Music LLMs",
+   "url": "https://arxiv.org/abs/2612.30933",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30933v1 Announce Type: cross Abstract: Pretrained symbolic-music models output embedding spaces whose geometry may reflect musically meaningful dimensions. We test this idea with an anchor-based projection method that builds a one-dimensional axis from a small set of labeled examples and predicts target values from positions along that axis. We compare handcrafted symbolic descriptors …"
+  },
+  {
+   "item_id": "174abae61d1f",
+   "title": "Harnessing Frontier Models for Closed-Loop Driving",
+   "url": "https://arxiv.org/abs/2612.30158",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30158v1 Announce Type: new Abstract: Edge cases that induce driving policy failures in simulation can reveal what a policy needs to learn, but often do not provide the expert demonstrations needed to facilitate learning. Common approaches acquire these demonstrations either through reinforcement learning, which requires expensive per-scenario training, or human annotation, which is cos…"
+  },
+  {
+   "item_id": "17bbd2f93219",
+   "title": "SensitiveLLMs: Privacy and Bias Control using NER applied to AI Recruitment",
+   "url": "https://arxiv.org/abs/2612.30756",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30756v1 Announce Type: cross Abstract: The advancement of Natural Language Processing (NLP), driven by Large Language Models (LLMs), has enabled real-world applications but raises ethical and legal concerns regarding personal data pro- tection, exposure of sensitive information, and transparency in data handling. Addressing these issues is essential for developing trustwor- thy AI syst…"
+  },
+  {
+   "item_id": "1a5bb8457520",
+   "title": "Generative Artificial Intelligence",
+   "url": "https://arxiv.org/abs/2612.26960",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.26960v2 Announce Type: replace-cross Abstract: This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are bu…"
+  },
+  {
+   "item_id": "1ad4e3ad81c6",
+   "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+   "url": "https://arxiv.org/abs/2612.29911",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29911v1 Announce Type: new Abstract: AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic signals derived from agent inputs or outputs, natural-language instructions or direct …"
+  },
+  {
+   "item_id": "1afcd5e803af",
+   "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+   "url": "https://arxiv.org/abs/2612.30258",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.30258v1 Announce Type: cross Abstract: Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and interaction locations. We introduce LOGIC, a geometry-conditioned policy synthesis framework that maps task instructions to a search space structured around geometric hypotheses and task-relev…"
+  },
+  {
+   "item_id": "1c147aede656",
+   "title": "DECO: Extending Cherished Physical Objects into AI Companion Agents through Dual Embodiment",
+   "url": "https://arxiv.org/abs/2605.03882",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2605.03882v3 Announce Type: replace-cross Abstract: Physical objects (e.g., plush toys) can transcend materiality to become emotional anchors and provide companionship. These bonds can develop through touch, personal meaning, and imagined exchanges, even when objects do not respond on their own. AI companions offer responsiveness and personalization, but typically entail building bonds from…"
+  },
+  {
+   "item_id": "1ce52c42c259",
+   "title": "Where Concepts Fire: Spatially Grounded Concept Bottleneck Models",
+   "url": "https://arxiv.org/abs/2612.29859",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29859v1 Announce Type: cross Abstract: Concept Bottleneck Models (CBMs) explain predictions through human-interpretable concepts, but typically do not reveal where these concepts appear in an image, making it difficult to verify the visual evidence behind concept prediction. To address this limitation, we introduce SpG-CBM, a spatially grounded CBM that jointly learns concept predictio…"
+  },
+  {
+   "item_id": "1dadf3760652",
+   "title": "Estimating Implicit Expected Log Density Ratios",
+   "url": "https://arxiv.org/abs/2610.38151",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2610.38151v2 Announce Type: replace-cross Abstract: When exact probabilities cannot be computed, \\emph{density ratio estimation (DRE)} is a key subroutine in the wide range of applications where density ratios appear, from experimental design to generative modelling and reinforcement learning. In this paper, we introduce the concept of an \\emph{expected log density ratio (ELDR)}: log densit…"
+  },
+  {
+   "item_id": "1e3247c50966",
+   "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
+   "url": "https://arxiv.org/abs/2609.01736",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2609.01736v3 Announce Type: replace-cross Abstract: Large language models (LLMs) augmented with external tools have demonstrated remarkable capability in solving complex real-world tasks. However, existing approaches suffer from two key challenges: brittle multi-step and multi-turn reasoning caused by incompatible tool output types and API schemas, and performance degradation under large to…"
+  }
+ ]
+}
