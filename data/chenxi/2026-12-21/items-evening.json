@@ -1,6 +1,15 @@
 {
  "evening": [
   {
+   "item_id": "5439d24f9de9",
+   "title": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
+   "url": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+   "source_name": "EMA",
+   "level": "一手",
+   "published_at": "2026-12-21T14:16:03+01:00",
+   "summary": "It has been another remarkable…, This gives us a glimpse of the more agile regulatory system we are working to build: one that supports innovation and helps promising treatments reach patients sooner,…"
+  },
+  {
    "item_id": "00a9e9f8f0a8",
    "title": "Masked Video-Action Prediction",
    "url": "https://arxiv.org/abs/2612.29977",
@@ -350,15 +359,6 @@
    "level": "一手",
    "published_at": "2026-12-21T00:00:00-05:00",
    "summary": "arXiv:2610.38151v2 Announce Type: replace-cross Abstract: When exact probabilities cannot be computed, \\emph{density ratio estimation (DRE)} is a key subroutine in the wide range of applications where density ratios appear, from experimental design to generative modelling and reinforcement learning. In this paper, we introduce the concept of an \\emph{expected log density ratio (ELDR)}: log densit…"
-  },
-  {
-   "item_id": "1e3247c50966",
-   "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
-   "url": "https://arxiv.org/abs/2609.01736",
-   "source_name": "arXiv",
-   "level": "一手",
-   "published_at": "2026-12-21T00:00:00-05:00",
-   "summary": "arXiv:2609.01736v3 Announce Type: replace-cross Abstract: Large language models (LLMs) augmented with external tools have demonstrated remarkable capability in solving complex real-world tasks. However, existing approaches suffer from two key challenges: brittle multi-step and multi-turn reasoning caused by incompatible tool output types and API schemas, and performance degradation under large to…"
   }
  ]
 }
