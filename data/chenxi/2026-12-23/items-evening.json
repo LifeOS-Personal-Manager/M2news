@@ -1,0 +1,364 @@
+{
+ "evening": [
+  {
+   "item_id": "00188c6decce",
+   "title": "Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents",
+   "url": "https://arxiv.org/abs/2610.02204",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2610.02204v2 Announce Type: replace-cross Abstract: Building reliable robot capabilities across diverse tasks requires substantial human effort to develop and maintain skills, design rewards, and integrate perception with control. We present Reconstruct, Practice, Go Real (RPG), a framework for autonomous improvement of robot execution systems without updating model weights. RPG identifies …"
+  },
+  {
+   "item_id": "00ba5a69f907",
+   "title": "Claim-Aware Data Systems: Managing Capability Claims as Stateful Views for Composite AI Pipelines",
+   "url": "https://arxiv.org/abs/2609.33505",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2609.33505v2 Announce Type: replace Abstract: Modern AI-powered data systems, including natural language query interfaces, learned query optimizers, and semantic query engines, rarely execute a machine learning model in isolation; instead, they pair primary learned operators with fast deterministic repairs and heavyweight fallback solvers. Evaluating or operating such composite pipelines so…"
+  },
+  {
+   "item_id": "01602e242a98",
+   "title": "Is 3-(F)WL Enough to Distinguish All 3D Graphs?",
+   "url": "https://arxiv.org/abs/2402.08429",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2402.08429v2 Announce Type: replace-cross Abstract: The problem of graph isomorphism is an important but challenging problem in the field of graph analysis, for example: analyzing the similarity of two chemical molecules, or studying the expressive ability of graph neural networks. WL test is a method to judge whether two graphs are isomorphic, but it cannot distinguish all non-isomorphic g…"
+  },
+  {
+   "item_id": "019f753dc78b",
+   "title": "Geometric Deep Learning for Molecular Modelling and Design",
+   "url": "https://arxiv.org/abs/2612.35952",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.35952v1 Announce Type: cross Abstract: Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite thi…"
+  },
+  {
+   "item_id": "022f6609e766",
+   "title": "Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible",
+   "url": "https://arxiv.org/abs/2612.37566",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.37566v1 Announce Type: cross Abstract: Whether an action counts as possible depends on which facts and norms the word is evaluated against, and ordinary questions leave this choice open. We ask which reading language models adopt by default. Minimal pairs fix a physically easy action and add a sentence that makes it unusual, forbidden or seriously harmful. Two calibration questions, \"p…"
+  },
+  {
+   "item_id": "026bb354bd2a",
+   "title": "HighFM: Towards a Foundation Model for Learning Representations from High-Frequency Earth Observation Data",
+   "url": "https://arxiv.org/abs/2604.04306",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2604.04306v4 Announce Type: replace-cross Abstract: The increasing frequency and severity of climate related disasters have intensified the need for real time monitoring, early warning, and informed decision-making. Earth Observation (EO), powered by satellite data and Machine Learning (ML), offers powerful tools to meet these challenges. Foundation Models (FMs) have revolutionized EO ML by…"
+  },
+  {
+   "item_id": "055452799fde",
+   "title": "CF-VLA: Efficient Coarse-to-Fine Action Generation for Vision-Language-Action Policies",
+   "url": "https://arxiv.org/abs/2604.24622",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2604.24622v5 Announce Type: replace-cross Abstract: Flow-based vision-language-action (VLA) policies offer strong expressivity for action generation, but suffer from a fundamental inefficiency: multi-step inference is required to recover action structure from uninformative Gaussian noise, leading to a poor efficiency-quality trade-off under real-time constraints. We address this issue by re…"
+  },
+  {
+   "item_id": "0565861e490b",
+   "title": "Anomaly detection in medical images with density enhancement of foundation-model embeddings",
+   "url": "https://arxiv.org/abs/2604.19191",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2604.19191v3 Announce Type: replace-cross Abstract: One-class anomaly detection aims to identify abnormal samples by learning exclusively from normal examples. Mean Shift Density Enhancement (MSDE) is a recently proposed training-free anomaly detection method for tabular data that has demonstrated competitive performance against strong training-free baselines. However, its applicability to …"
+  },
+  {
+   "item_id": "05c18803f596",
+   "title": "LatentSift: Policy-State Filtering for Token-Efficient Verification of Software Engineering Agents",
+   "url": "https://arxiv.org/abs/2609.36371",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2609.36371v2 Announce Type: replace-cross Abstract: Test-time scaling improves software engineering agents by generating multiple candidate trajectories and selecting the best one. Verifying and selecting among these long interactions can consume as many tokens as generation itself. Existing hybrid workflows first apply an LLM-based execution-free (EF) verifier to filter candidates before r…"
+  },
+  {
+   "item_id": "05c69f8dfd38",
+   "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+   "url": "https://arxiv.org/abs/2612.37674",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.37674v1 Announce Type: new Abstract: Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' p…"
+  },
+  {
+   "item_id": "079ee172850b",
+   "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+   "url": "https://arxiv.org/abs/2612.35591",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model …"
+  },
+  {
+   "item_id": "084675566b8a",
+   "title": "On the Geometry of Hierarchy: An Empirical Study in Vision and Language Transformers",
+   "url": "https://arxiv.org/abs/2612.36231",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.36231v1 Announce Type: cross Abstract: Does hierarchy in the data become hierarchy in the representation, and if so, in what geometric form? The taxonomies that label vision and language datasets are often hierarchical, but a network trained on them is never told that a beagle is a dog, an animal, or a living thing; so whether a model's representations carry the taxonomic tree, and in …"
+  },
+  {
+   "item_id": "0866752295c6",
+   "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+   "url": "https://arxiv.org/abs/2612.37647",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.37647v1 Announce Type: cross Abstract: Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy…"
+  },
+  {
+   "item_id": "088a7550cb9a",
+   "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+   "url": "https://arxiv.org/abs/2612.37735",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.37735v1 Announce Type: cross Abstract: Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have e…"
+  },
+  {
+   "item_id": "08af16ea90d3",
+   "title": "Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers",
+   "url": "https://arxiv.org/abs/2612.35918",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.35918v1 Announce Type: cross Abstract: Confidence scores for LLM classifiers usually come from the answering model itself. We ask when an independent second model adds information that self-assessment cannot. Across seven models and six development benchmarks, the answer depends on how close the two models are in accuracy. Peer Check scores an answer by a second model's agreement with …"
+  },
+  {
+   "item_id": "092cecf5f8b4",
+   "title": "Depth as Time in One-Step Generative Models",
+   "url": "https://arxiv.org/abs/2610.03626",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2610.03626v2 Announce Type: replace Abstract: The recent wave of one-step generative models, which compress the multi-step trajectory of diffusion via either distillation or learned flow maps, has reached an inflection point where they can generate high-quality images. Here, we ask a natural question that follows from these advances: what happens to the denoising trajectory of multi-step di…"
+  },
+  {
+   "item_id": "0991b523088d",
+   "title": "Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework",
+   "url": "https://arxiv.org/abs/2612.36569",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.36569v1 Announce Type: cross Abstract: A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. Before accessing the protected records reserved for further training, we bound the largest reduction attainable within a specified family. For bounded scalar regression, we fix a publ…"
+  },
+  {
+   "item_id": "0a38498951ab",
+   "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+   "url": "https://arxiv.org/abs/2612.35823",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.35823v1 Announce Type: new Abstract: Brain graph learning provides a powerful framework for studying psychiatric disorders by modeling interactions among brain regions. However, existing approaches often treat brain regions as homogeneous nodes and overlook their distinct structural identities when selecting relational inductive biases. Although mixture-of-experts (MoE) learning enable…"
+  },
+  {
+   "item_id": "0a44e78f088a",
+   "title": "Goal Recognition in Incomplete Domain Models: Rationality as Model Evidence",
+   "url": "https://arxiv.org/abs/2612.36082",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.36082v1 Announce Type: new Abstract: Goal recognition aims to infer an actor's intended goal from a sequence of observed actions. Existing approaches commonly assume a complete domain model, whereas in many real-world scenarios an observer has only partial knowledge of the environment and action dynamics. We address this setting by using the observations to reason jointly about the act…"
+  },
+  {
+   "item_id": "0a88e700a237",
+   "title": "The Future of Facts: Tracing the Factual Generation-Verification Gap",
+   "url": "https://arxiv.org/abs/2605.27564",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2605.27564v2 Announce Type: replace-cross Abstract: Language models are becoming the default interface to factual knowledge, yet they often verify outputs more reliably than they generate them. This generation-verification gap (GV-gap) underlies many recent advances in self-improvement and reasoning, but its dynamics on factual knowledge specifically remain poorly understood. We focus on th…"
+  },
+  {
+   "item_id": "0b8735b67eb1",
+   "title": "Why Are LLMs Confidently Wrong? Correcting Overconfident Errors via Causal Head Intervention",
+   "url": "https://arxiv.org/abs/2610.34994",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2610.34994v2 Announce Type: replace Abstract: Modern large language models (LLMs) often exhibit overconfident errors, assigning high confidence to incorrect predictions and thereby undermining reliability in real-world use. Existing calibration methods typically rely on post-hoc adjustment or retraining, operating at the output level without addressing the underlying causes of miscalibratio…"
+  },
+  {
+   "item_id": "0c4fd8e5c52e",
+   "title": "Designing Proactive Thought Partners for Writing",
+   "url": "https://arxiv.org/abs/2609.01588",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2609.01588v2 Announce Type: replace-cross Abstract: Writing involves diverse cognitive activities, and writers' needs vary across individuals and moments. Proactive AI promises the right support at the right time, yet existing proactive writing tools like autocomplete focus on local text production. This paper studies proactive thought partners: AI agents that proactively offer customizable…"
+  },
+  {
+   "item_id": "0c7f2765e695",
+   "title": "InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification",
+   "url": "https://arxiv.org/abs/2612.37219",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.37219v1 Announce Type: cross Abstract: Vision-language-action (VLA) models have been widely adopted for robotic manipulation, yet processing large numbers of visual tokens incurs substantial computational overhead. Visual token pruning offers a promising approach to improving inference efficiency. \\rev{Beyond reducing token count, efficient VLA inference requires maximizing information…"
+  },
+  {
+   "item_id": "0c82d64f8a93",
+   "title": "Evolution Strategies in Place of Diffusion Generate Tabular Data in CPU Seconds",
+   "url": "https://arxiv.org/abs/2612.35702",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.35702v1 Announce Type: cross Abstract: Diffusion models now generate tables of impressive quality, but they train a neural network on every noise level for hours and denoise each row over many steps. Since this process is known to be an evolutionary algorithm, we ask the converse question: can an evolution strategy stand in for reverse diffusion as a generator of data? The obstacle is …"
+  },
+  {
+   "item_id": "0e3767ad8d86",
+   "title": "MusicMorpher: Music Morphing via Style Tokens",
+   "url": "https://arxiv.org/abs/2612.35949",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.35949v1 Announce Type: cross Abstract: Continuous-strength instruction editing lets users specify what to change and by how much. Such methods provide this control for images, but remain underdeveloped for music because they require source-target examples or morph paths for supervision, which are hard to obtain. Image-based Kontinuous Kontext derives such trajectories from FreeMorph ou…"
+  },
+  {
+   "item_id": "0e55653e7836",
+   "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
+   "url": "https://arxiv.org/abs/2612.37187",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.37187v1 Announce Type: cross Abstract: Humans can manipulate unfamiliar objects and materials despite incomplete knowledge of their physical properties. For artificial agents, achieving such flexibility remains challenging because the physics governing their behavior is often hidden, changing and different across systems. How can an agent learn enough about the physical world to act ef…"
+  },
+  {
+   "item_id": "1073d912d3fd",
+   "title": "Aligning Rule-Governed Agents and Their Evaluation",
+   "url": "https://arxiv.org/abs/2612.36294",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.36294v1 Announce Type: new Abstract: We study rule-governed agents, whose valid behavior depends on domain rules but whose responses may be judged against the wrong standard. An agent may follow the current rule yet fail because its evaluation case, automated evaluator, or human reviewer uses a different version; conversely, an evaluator may accept an invalid response because its crite…"
+  },
+  {
+   "item_id": "10fa13064ee1",
+   "title": "The Reliability Horizon: A Temporal Stress Test for Forecast Recalibration",
+   "url": "https://arxiv.org/abs/2612.37000",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.37000v1 Announce Type: cross Abstract: Recalibration that helps retrospectively can fail once deployed. We introduce the reliability horizon, a deployment protocol that requires a calibration gain to survive three checks: a balanced audit across lead times, utility guardrails, and independent temporal validation. On 1,481 resolved Polymarket markets, including 633 observed at every hor…"
+  },
+  {
+   "item_id": "111dd110353e",
+   "title": "From Granular Revision Operations to Meaningful Revision Units: Evaluating LLMs for Revision Boundary Detection",
+   "url": "https://arxiv.org/abs/2609.33720",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2609.33720v2 Announce Type: replace-cross Abstract: Revision traces provide valuable evidence about students' writing processes, but their usefulness for learning analytics depends on how individual revisions are represented. Automated draft-comparison methods often produce granular edit operations that can fragment a single purposeful revision into multiple analytic units. This study evalu…"
+  },
+  {
+   "item_id": "11bb3b45ad82",
+   "title": "Denoising Blocks, Not Tokens: Efficient Compressed Continuous Diffusion with Branching Token Realization",
+   "url": "https://arxiv.org/abs/2610.09311",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2610.09311v2 Announce Type: replace-cross Abstract: Diffusion language models (DLMs) generate text through iterative parallel refinement, offering the potential for higher throughput than autoregressive (AR) decoding. However, most DLMs still maintain one generative state per token, so every denoising step processes a state sequence as long as the output sequence, limiting the throughput ga…"
+  },
+  {
+   "item_id": "11c5f03da295",
+   "title": "A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference",
+   "url": "https://arxiv.org/abs/2611.30277",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2611.30277v2 Announce Type: replace-cross Abstract: By accumulating spikes over multiple timesteps, rate coding approximates the real-valued activations of an ANN, a principle that underpins numerous ANN-to-SNN conversion methods. However, the converted SNNs typically incur loss in accuracy compared to the original ANN. Existing methods either increase a number of timesteps or introduce mor…"
+  },
+  {
+   "item_id": "11d65eb7ed23",
+   "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+   "url": "https://arxiv.org/abs/2612.36465",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.36465v1 Announce Type: new Abstract: Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile GUI agents to autonomously perform complex tasks. However, existing agents predominantly follow the ReAct-based paradigm, repeatedly invoking MLLMs for perception, reasoning, and action generation, incurring substantial latency and token consumption. Memory-augmented app…"
+  },
+  {
+   "item_id": "11e0efe31905",
+   "title": "Diff-Instruct with Diffused Reward: Towards Principled One-step Generator RL",
+   "url": "https://arxiv.org/abs/2605.24001",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2605.24001v4 Announce Type: replace-cross Abstract: Recent advances in one-step text-to-image generation have enabled real-time synthesis with remarkable efficiency and quality. Previous reinforcement learning methods for one-step generators combine image-space reward optimization with diffusion noisy-space distribution matching. This paradigm brings challenges due to a mismatch between ter…"
+  },
+  {
+   "item_id": "1303d0e69df7",
+   "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+   "url": "https://arxiv.org/abs/2612.35709",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to …"
+  },
+  {
+   "item_id": "139b1249f0ba",
+   "title": "Making AI Scientists Auditable from Evidence to Claim",
+   "url": "https://arxiv.org/abs/2606.18874",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2606.18874v5 Announce Type: replace Abstract: When AI scientists revise a method during implementation, they may report accurate results yet attribute them to a design they never tested. Here we introduce Xcientist, a research system that uses prior findings in a shared evidence graph to propose design changes and plan how to test them. At each revision, Xcientist checks the implementation …"
+  },
+  {
+   "item_id": "13a49a78f910",
+   "title": "CORA-Diff: Confidence-Oriented Residual Acceptance for Efficient Diffusion Language Model Inference",
+   "url": "https://arxiv.org/abs/2608.11235",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2608.11235v2 Announce Type: replace Abstract: Blockwise diffusion language models can execute dense forward passes after most token predictions have stabilized. CORA-Diff, a training-free decoder, retains scheduled transfers and accepts additional unresolved tokens whose top-1 predictions are both confident and persistent. Committed tokens remain visible as context, and decoding of a block …"
+  },
+  {
+   "item_id": "14b4133aa2ba",
+   "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
+   "url": "https://arxiv.org/abs/2612.36514",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2612.36514v1 Announce Type: cross Abstract: Intermediate representations offer a way to transfer the visual-semantic knowledge of pretrained vision-language models (VLMs) to robot manipulation by connecting task understanding with execution. We introduce HingeTrace, a hierarchical framework for articulated object manipulation that uses 3D part-keypoint trajectories as motion guidance. Focus…"
+  },
+  {
+   "item_id": "1576b56d3f7d",
+   "title": "PharmAgents2: Towards Autonomous End-to-End Drug Discovery",
+   "url": "https://arxiv.org/abs/2611.07653",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2611.07653v2 Announce Type: replace Abstract: Drug discovery requires continuous scientific decision-making across a vast research space. We introduce PharmAgents2, an autonomous system for end-to-end drug discovery that combines knowledge-enhanced decision-making with organized large-scale exploration. Paper2Skill extracts transferable scientific decision knowledge from public sources and,…"
+  },
+  {
+   "item_id": "15e2e3c44932",
+   "title": "TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion",
+   "url": "https://arxiv.org/abs/2609.01277",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2609.01277v3 Announce Type: replace-cross Abstract: Although pretrained joint audio-visual diffusion models offer rich control over \\emph{what} to generate, they provide no explicit control over \\emph{when} an utterance should occur. To address this, we study \\emph{speech scheduling}, a novel task that places each utterance within a user-specified begin--end interval while preserving its co…"
+  },
+  {
+   "item_id": "16087590b724",
+   "title": "Hypothetical Expected Utility",
+   "url": "https://arxiv.org/abs/2106.15979",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-23T00:00:00-05:00",
+   "summary": "arXiv:2106.15979v3 Announce Type: replace-cross Abstract: I provide a concrete definition of a decision maker's (DM's) hypothetical reasoning as her distortion of events in a(n objective) state-space. By leveraging the connection between hypothetical reasoning and the perception of implication, I show errors in reasoning are fully identified by observable behavior. I investigate the implications …"
+  }
+ ]
+}
