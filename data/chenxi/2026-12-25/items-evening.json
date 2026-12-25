@@ -1,0 +1,364 @@
+{
+ "evening": [
+  {
+   "item_id": "0058352346aa",
+   "title": "Design and Analysis of Nano Medical Foundation Models",
+   "url": "https://arxiv.org/abs/2612.39824",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, pa…"
+  },
+  {
+   "item_id": "00aa7e531d47",
+   "title": "PaperRecon: Characterizing Scientific Writing Capabilities of AI Agents through Paper Reconstruction",
+   "url": "https://arxiv.org/abs/2604.01128",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2604.01128v2 Announce Type: replace-cross Abstract: As coding agents become capable of generating entire research papers, assessing their actual writing quality and risks has become critical. Existing evaluations primarily rely on overall review scores, which assess acceptance-worthiness but provide limited insight into how individual agents write. We introduce $\\textbf{Paper Reconstruction…"
+  },
+  {
+   "item_id": "00c11eaebb69",
+   "title": "Digital Watermarking vs. Image Fingerprinting for Game-Asset Identification: Exact-Version and Family Retrieval",
+   "url": "https://arxiv.org/abs/2612.40312",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40312v1 Announce Type: cross Abstract: We compare four watermarks and six fingerprints for identifying versions and source families among 651 game-asset families (5,859 versions), three resolutions, nine exports, up to eight siblings and 10,000 archive images. Paired controls separate embedding from decoding. At 128-pixel WebP 75, PDQ and self-supervised copy detection (SSCD) recover 2…"
+  },
+  {
+   "item_id": "00c200ef9629",
+   "title": "How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning",
+   "url": "https://arxiv.org/abs/2611.05559",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2611.05559v2 Announce Type: replace-cross Abstract: In biodiversity monitoring, a single image raises several questions: which taxon, how many, which trait, and whether the individual has been seen before. Vision-language models (VLMs) could answer all of these from the image, but their ability is largely untested in biology, as existing benchmarks focus mostly on species identification wit…"
+  },
+  {
+   "item_id": "00e35525c755",
+   "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+   "url": "https://arxiv.org/abs/2612.40708",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40708v1 Announce Type: cross Abstract: Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench).…"
+  },
+  {
+   "item_id": "0109712c6525",
+   "title": "Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders",
+   "url": "https://arxiv.org/abs/2612.27272",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.27272v2 Announce Type: replace-cross Abstract: Two-level H-JEPA (Zhang et al., 2026) learns a separate latent space per level and pla ns via top-down gradient-based MPC. However, iterative gradient search at both levels is slow (25 s/task on an H200 GPU for Push-T s42, 68% in level-2 search) and can explo it world-model errors. To our knowledge (literature checked Oct 2026), prior hier…"
+  },
+  {
+   "item_id": "0147b9a17b01",
+   "title": "Language Models Mishear Their Own Accents: Stable, Situational and Contagious Writing Habits in Frontier Models",
+   "url": "https://arxiv.org/abs/2612.40636",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40636v1 Announce Type: cross Abstract: Large language models exhibit distinctive writing styles, yet their ability to accurately describe and deliberately modify these styles remains unclear. We introduce Spectra, a framework combining 13 computed style traits with 10 behaviors labeled by two coder models, and evaluate 6 frontier models on 200 everyday prompts. We identify stylistic di…"
+  },
+  {
+   "item_id": "01eaf52230c4",
+   "title": "ProxyKV: Cross-Model Proxy Pruning for Efficient Long-Context LLM Inference",
+   "url": "https://arxiv.org/abs/2605.16360",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2605.16360v2 Announce Type: replace-cross Abstract: Efficient long-context inference in Large Language Models (LLMs) is severely constrained by the Key-Value (KV) cache memory wall, yet existing pruning methods force a choice between low-latency heuristics that sacrifice precision and high-precision reconstruction methods that incur prohibitive prefilling overhead. To bridge this scoring-co…"
+  },
+  {
+   "item_id": "03026dedb653",
+   "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+   "url": "https://arxiv.org/abs/2612.40894",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40894v1 Announce Type: new Abstract: A table of planetary trajectories hides much of the work of discovery: deciding what to follow and how to measure its motion. Digital Tycho asks AI agents to observe modified solar systems from a rotating planet. Agents choose the context of each exposure (time, site, pointing and magnification) and infer axial tilt, relative masses and the law of a…"
+  },
+  {
+   "item_id": "035c6d27558a",
+   "title": "RECLAIM: Can Agents Reproduce the Claims of Machine Learning Papers?",
+   "url": "https://arxiv.org/abs/2609.28850",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2609.28850v2 Announce Type: replace Abstract: Reproducing a machine learning paper involves most research steps, from installing software and debugging to running experiments, work that AI agents increasingly do. We introduce RECLAIM, a benchmark of 100 NeurIPS 2025 papers that can be rebuilt yearly from new conferences. For each paper we fix in advance the result to reproduce, what counts …"
+  },
+  {
+   "item_id": "04597f10083b",
+   "title": "SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It",
+   "url": "https://arxiv.org/abs/2612.39974",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.39974v1 Announce Type: cross Abstract: Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often degrades the underlying text LLM's capabilities. We instead ask whether speech can be represented solely in plain text so that any frozen text LLM can pro…"
+  },
+  {
+   "item_id": "04d16dc1e954",
+   "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+   "url": "https://arxiv.org/abs/2612.40628",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40628v1 Announce Type: cross Abstract: When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and i…"
+  },
+  {
+   "item_id": "04ec725d2c29",
+   "title": "LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning",
+   "url": "https://arxiv.org/abs/2612.40732",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40732v1 Announce Type: cross Abstract: Joint-Embedding Predictive Architecture (JEPA) offers a promising route to model-based control by predicting future latent dynamics. Current approaches mainly adopt one-step prediction objectives, which fail to capture the long-term latent transitions for action recovery. In this work, we introduce LS-JEPA, an end-to-end latent world model that jo…"
+  },
+  {
+   "item_id": "06722e5d58c3",
+   "title": "SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge",
+   "url": "https://arxiv.org/abs/2612.18198",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.18198v2 Announce Type: replace Abstract: Large language models (LLMs) are widely used by professionals engaged in agriculture tasks. This reliance on LLMs can significantly influence agricultural professionals' decision making in academic research, advisory practice, policy, and technology. However, current agriculture benchmark datasets are designed to enhance the coverage of agricult…"
+  },
+  {
+   "item_id": "068d5fec0cb3",
+   "title": "Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees",
+   "url": "https://arxiv.org/abs/2612.41004",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.41004v1 Announce Type: cross Abstract: Text-to-image (T2I) diffusion and flow models spend substantial computation completing generations that may subsequently be rejected based on their quality. Early quality prediction can reduce this waste, but prediction accuracy alone provides no statistical guarantees on the quality of the retained outputs. In this paper, we propose an approach f…"
+  },
+  {
+   "item_id": "0720b19880db",
+   "title": "A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem",
+   "url": "https://arxiv.org/abs/2612.40714",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40714v1 Announce Type: new Abstract: Hochster's theorem is a classical result connecting commutative algebra, algebraic geometry, and general topology. In this paper, we present two Lean formalisations of this theorem: one produced by an autoformalisation pipeline and the other carried out manually by a human. We compare the resulting developments on various points, including reusabili…"
+  },
+  {
+   "item_id": "07838360f9d9",
+   "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
+   "url": "https://arxiv.org/abs/2612.40402",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40402v1 Announce Type: cross Abstract: Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection throu…"
+  },
+  {
+   "item_id": "0812fb2bd61d",
+   "title": "A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System",
+   "url": "https://arxiv.org/abs/2612.40969",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40969v1 Announce Type: cross Abstract: We ask what the additional model calls of one open-source agent system contribute to an answer, and whether the collaboration of several agents is worth its cost. We describe the system from its source code and measure it on 960 MMLU-Pro questions (multiple choice, without tools) with Claude, GPT and Kimi models, running each group once. An agent …"
+  },
+  {
+   "item_id": "092d90ee49d8",
+   "title": "Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network",
+   "url": "https://arxiv.org/abs/2410.09289",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2410.09289v3 Announce Type: replace-cross Abstract: Audio-based disease prediction is emerging as a promising supplement to traditional medical diagnosis methods, facilitating early, convenient, and non-invasive disease detection and prevention. Multimodal fusion, which integrates features from various domains within or across bio-acoustic modalities, has proven effective in enhancing diagn…"
+  },
+  {
+   "item_id": "09ac432e679f",
+   "title": "When Forced to Choose, Language Models Condemn Spanking and the Death Penalty More Than Major Demographic Groups in the United States",
+   "url": "https://arxiv.org/abs/2612.40638",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40638v1 Announce Type: cross Abstract: People increasingly ask language models whether conduct is wrong, and model-generated moral advice can shift human judgment. We posed the 15 contested behaviors from a 2025 Pew Research Center survey of US adults to 30 large language models in six prompt languages, with counterbalanced, repeated elicitation (81,000 responses; 77,714 with a valid c…"
+  },
+  {
+   "item_id": "0a4014963d4e",
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.41437",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.41437v1 Announce Type: cross Abstract: Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that c…"
+  },
+  {
+   "item_id": "0ad6928c07ad",
+   "title": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems",
+   "url": "https://arxiv.org/abs/2612.41227",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.41227v1 Announce Type: new Abstract: Deep learning models remain vulnerable to input perturbations, particularly when multiple corruptions co-occur. Compositional robustness testing poses two challenges: the combinatorial growth of the perturbation space and identifying configurations that expose model weaknesses without severely distorting the inputs. We present Parrot, a Pareto-guide…"
+  },
+  {
+   "item_id": "0b211aa5df16",
+   "title": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
+   "url": "https://arxiv.org/abs/2612.40784",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40784v1 Announce Type: new Abstract: Breast cancer remains one of the most commonly diagnosed cancers among women worldwide and a leading cause of cancer-related mortality, making early and accurate detection essential for improving survival. We present a robust end-to-end framework comprising three novel components: (i) a tumor-aware adaptive preprocessing pipeline, (ii) the AHR-MBCon…"
+  },
+  {
+   "item_id": "0b95c3739f2c",
+   "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+   "url": "https://arxiv.org/abs/2612.02380",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.02380v2 Announce Type: replace-cross Abstract: When strong language models make the same mistakes, the usual conclusion is that great models think alike. We show that much of what they get wrong together is made by the evaluation they share. An answer key can be wrong, a teacher passes its errors to the models trained on its labels, and a judge favors the models that err as it does. Be…"
+  },
+  {
+   "item_id": "0bc0186e8c4e",
+   "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+   "url": "https://arxiv.org/abs/2612.40152",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key factor in understanding this discrepancy. Across five benchmarks, nine image degradation types, three…"
+  },
+  {
+   "item_id": "0c8f25e2cff0",
+   "title": "The Information Cost of Finite-Alphabet Policy Evaluation",
+   "url": "https://arxiv.org/abs/2612.27533",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.27533v2 Announce Type: replace Abstract: What must an experiment retain when outcomes arrive after the data used to choose actions have expired? We study policy comparisons from pooled counts of a finite label assigned before each binary outcome. A policy minimizing variance with complete records can force a larger alphabet than a policy designed for the available storage. We prove a o…"
+  },
+  {
+   "item_id": "0d3c93a406af",
+   "title": "A Spectral Theory of Explanations: Connecting SHAP Values with Formal Explanations",
+   "url": "https://arxiv.org/abs/2612.40833",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40833v1 Announce Type: new Abstract: Recent work has derived a closed-form expression for SHAP values in terms of the Walsh-Hadamard representation of Boolean functions. Motivated by this connection, we develop a unified spectral framework for comparing explanation notions defined in fundamentally different ways, including SHAP values, abductive explanations, and formal feature irrelev…"
+  },
+  {
+   "item_id": "0d609929521a",
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+   "url": "https://arxiv.org/abs/2609.35806",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2609.35806v2 Announce Type: replace-cross Abstract: Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework for the Information Age (SFIA) captures exactly this dimension, defining 147 professional skills across seven responsibility levels, but no …"
+  },
+  {
+   "item_id": "0dbdf44a22c0",
+   "title": "Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search",
+   "url": "https://arxiv.org/abs/2612.40519",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40519v1 Announce Type: cross Abstract: People increasingly hand fact-finding to LLM agents that search the web and return a cited report. We ask whether the belief a user states when making the request changes the research itself. We give 48 expert-verified health claims to four search-equipped agents under believer, skeptic, and neutral framings, analyzing 1,874 of 2,064 registered ru…"
+  },
+  {
+   "item_id": "0e60deaf6b06",
+   "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2612.41035",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.41035v1 Announce Type: cross Abstract: In Weight Space Programming, a large language model writes a program that computes a weight update. To assess the potential of this approach for efficient and stable robot learning, we test how well edits transfer across tasks and which skills the robot retains. We study a program that edits one visual projection in a vision-language-action policy…"
+  },
+  {
+   "item_id": "0fa689f1c409",
+   "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
+   "url": "https://arxiv.org/abs/2612.40836",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40836v1 Announce Type: cross Abstract: Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in the verbalization of rare enti…"
+  },
+  {
+   "item_id": "102859184ca4",
+   "title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+   "url": "https://arxiv.org/abs/2612.16546",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.16546v2 Announce Type: replace-cross Abstract: Shadow AI is often characterised as an extension of Shadow IT, yet it remains unclear whether the assumptions, risks, and governance controls developed for Shadow IT adequately apply to the unauthorised use of generative and agentic AI systems. This paper presents a Systematisation of Knowledge comparing Shadow IT and Shadow AI across orga…"
+  },
+  {
+   "item_id": "1152adae7026",
+   "title": "Inference-Time Attention Manipulation",
+   "url": "https://arxiv.org/abs/2612.39943",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of…"
+  },
+  {
+   "item_id": "11a9292f67e7",
+   "title": "Bud WaaV Interaction Mode: an Open, Self-Hosted Runtime for Voice Agents That Keep Talking While They Work",
+   "url": "https://arxiv.org/abs/2612.40634",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40634v1 Announce Type: cross Abstract: A voice agent that works with tools is caught between two failures: a turn-based pipeline goes silent while its model and tools run, and a fast end-to-end speech model tends to take the floor when the caller has only paused. Recent systems split the agent into a fast interaction model that stays in the conversation and a slower background model th…"
+  },
+  {
+   "item_id": "1280814d3d62",
+   "title": "Experimental design and scoring shape model rankings across biological AI benchmarks",
+   "url": "https://arxiv.org/abs/2612.40659",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40659v1 Announce Type: new Abstract: Leaderboards guide the choice of AI models in biology, yet the reliability of their rankings has not been examined across the field. We treat biological benchmarks as experimental designs, whose tasks are few, related and different in kind, and analyze 16 configurations of six benchmarks spanning protein fitness and structure, single-cell analysis, …"
+  },
+  {
+   "item_id": "12dd2e09d502",
+   "title": "\"Draw Me the Moon that Looks Like a Boat\": Evaluating Visual Simile Canonicity in Text-to-Image Models",
+   "url": "https://arxiv.org/abs/2612.39991",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.39991v1 Announce Type: cross Abstract: When a text-to-image (T2I) model is asked for \"a curved moon\", it will draw a crescent with ease. However, when it is prompted with a simile such as \"a moon that looks like a boat\", it often draws a plain boat, a moon beside a boat, a full moon, or a moon with apparent masts and sails. This is because what \"looks like\" implicates shifts with every…"
+  },
+  {
+   "item_id": "1355f097f627",
+   "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+   "url": "https://arxiv.org/abs/2612.40773",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40773v1 Announce Type: cross Abstract: Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and agricultural decision assistance. The proposed tec…"
+  },
+  {
+   "item_id": "13632cd1abb8",
+   "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+   "url": "https://arxiv.org/abs/2612.40454",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40454v1 Announce Type: new Abstract: Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectrum, merging binary and semantic detection or coupling detection with question answering, yet…"
+  },
+  {
+   "item_id": "13c023cf778b",
+   "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
+   "url": "https://arxiv.org/abs/2612.41318",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.41318v1 Announce Type: new Abstract: A few index heads can identify which keys deserve full scoring even when those heads cannot reliably select the final attention set. We exploit this difference in the Progressively Compensated Linear Indexer (PCLI). A linear scan uses activation rates from completed query blocks. The variant PCLI$^\\dagger$ restores nonlinear responses on successivel…"
+  },
+  {
+   "item_id": "13c349bfe00e",
+   "title": "Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale",
+   "url": "https://arxiv.org/abs/2612.40372",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.40372v1 Announce Type: new Abstract: Enterprise conversational data is hybrid: unstructured transcripts arrive attached to structured business metadata, and analysts ask questions that need both. We present a framework that answers such questions by extracting structure offline instead of retrieving text at query time. A batch pipeline applies schema constrained large language model (L…"
+  }
+ ]
+}
