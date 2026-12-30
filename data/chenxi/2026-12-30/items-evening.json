@@ -1,0 +1,364 @@
+{
+ "evening": [
+  {
+   "item_id": "00c3dd2a727c",
+   "title": "TitleBridge: Recovering Missing Documents for Two-Hop Retrieval with Title Mentions",
+   "url": "https://arxiv.org/abs/2612.45681",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45681v1 Announce Type: cross Abstract: A retrieved passage often names a second document that never appears in the question. In collections with canonical page titles, exact title mentions can recover that missing evidence without extra training, generative models, named entity recognizers, or graph propagation. TitleBridge scans the top three results of a hybrid retriever for complete…"
+  },
+  {
+   "item_id": "01087e038757",
+   "title": "Leveraging Large Multimodal Models for Road Safety Assessment: Data Mining and Risk Profiling Using Street-Level Imagery",
+   "url": "https://arxiv.org/abs/2612.45726",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45726v1 Announce Type: cross Abstract: Proactive road safety management is constrained by reliance on historical crash data, which lacks the granular environmental detail needed for pre-emptive risk assessment. While street-level imagery (SVI) offers a rich and underused data source, existing supervised feature-extraction methods are resource-intensive and dependent on inflexible, purp…"
+  },
+  {
+   "item_id": "0147f66034f2",
+   "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+   "url": "https://arxiv.org/abs/2612.46433",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46433v1 Announce Type: cross Abstract: Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied. We addre…"
+  },
+  {
+   "item_id": "0285db9e454a",
+   "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+   "url": "https://arxiv.org/abs/2612.23840",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.23840v2 Announce Type: replace-cross Abstract: Coding agents have shown increasingly strong capabilities in software engineering. However, moving from fixing bugs to testing software requires a fundamentally different task setting. Traditional testing benchmarks specify the testing goals and pass/fail criteria, whereas real software testing requires the agent to decide for itself what …"
+  },
+  {
+   "item_id": "0401e43eaf29",
+   "title": "Reconciling Process Supervision with Outcome-Based Credit in Agentic Policy Optimization",
+   "url": "https://arxiv.org/abs/2608.31077",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2608.31077v3 Announce Type: replace Abstract: For language-model agents, outcome-based reinforcement learning provides verified task feedback but assigns the same trajectory-level advantage to every intermediate decision, making it difficult to identify which actions contributed to success or failure. Process supervision can refine this credit, yet treating it as an independent auxiliary ob…"
+  },
+  {
+   "item_id": "05f11518b169",
+   "title": "From Queries to Missions: Learning When and What to Assess in Disaster Agents",
+   "url": "https://arxiv.org/abs/2612.46636",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46636v1 Announce Type: new Abstract: Existing geospatial-agent benchmarks largely evaluate how agents solve expert-specified problems. Yet the query has already determined which disaster impact warrants investigation. This leaves an upstream capability largely untested: whether an agent can identify assessments worth initiating when new observations arrive without a task-specific reque…"
+  },
+  {
+   "item_id": "05ffb290d444",
+   "title": "OrbitTune: Input-Output Task-Orbit Symmetrization for Reliable Fine-Tuning of Tabular Foundation Models",
+   "url": "https://arxiv.org/abs/2612.46040",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46040v1 Announce Type: cross Abstract: Fine-tuning tabular foundation models typically optimizes performance in a single representation of a downstream table, even though feature scales, category codes, class-label IDs, and target units can be arbitrary coordinates of the same prediction task. We propose OrbitTune, an input-output task-orbit objective that fine-tunes models across equi…"
+  },
+  {
+   "item_id": "0706c566f5cb",
+   "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+   "url": "https://arxiv.org/abs/2612.45468",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neur…"
+  },
+  {
+   "item_id": "073a0adcfe9c",
+   "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+   "url": "https://arxiv.org/abs/2612.45398",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45398v1 Announce Type: cross Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\\mathcal{F}_{\\mathcal{L}}=\\mathcal{F}_0$) across ten multifidelity physics tasks, frozen-weight models (qwen4-max, deepseek-v4-pro) beat a strong classical rule (ARD-Var) in 21/…"
+  },
+  {
+   "item_id": "08d6a8a5e7fb",
+   "title": "Perturbation-Resilient Autonomous Navigation with Distributionally Robust Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2512.00030",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2512.00030v2 Announce Type: replace-cross Abstract: The robustness of Unmanned Surface Vehicles (USV) is crucial when facing unknown and complex marine environments, especially when heteroscedastic observational noise poses significant challenges to sensor-based navigation tasks. Recently, Distributional Reinforcement Learning (DistRL) has shown promising results in some challenging autonom…"
+  },
+  {
+   "item_id": "08f28781900b",
+   "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+   "url": "https://arxiv.org/abs/2612.47113",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.47113v1 Announce Type: cross Abstract: This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaborative…"
+  },
+  {
+   "item_id": "097d0086894d",
+   "title": "How Much, Then Where: Credit-Conserving Action-to-Token Allocation for Multi-Turn Agent Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2608.07118",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2608.07118v2 Announce Type: replace Abstract: Multi-turn agents often receive a single terminal reward, yet policy updates act on individual tokens. FACTOR first assigns credit to each action using checkpoint-calibrated temporal-difference (TD) residuals that sum to the trajectory advantage. It then uses feedback from the environment to distribute that credit among the action's tokens. The …"
+  },
+  {
+   "item_id": "09d0d3f96e97",
+   "title": "Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning",
+   "url": "https://arxiv.org/abs/2612.46216",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46216v1 Announce Type: new Abstract: Structured diagrams such as UML sequence diagrams are a key medium for representing process logic in technical and telecom documentation, with diagram retrieval from large corpora a recurring industrial task. Modern multi-vector vision-language retrievers achieve strong performance on document benchmarks but exhibit a specific failure on sequence di…"
+  },
+  {
+   "item_id": "0acbaad9a47d",
+   "title": "Fuzzy Tiling Activations: A Simple Approach to Learning Sparse Representations Online",
+   "url": "https://arxiv.org/abs/1911.08068",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:1911.08068v4 Announce Type: replace-cross Abstract: Recent work has shown that sparse representations -- where only a small percentage of units are active -- can significantly reduce interference. Those works, however, relied on relatively complex regularization or meta-learning approaches, that have only been used offline in a pre-training phase. In this work, we pursue a direction that ac…"
+  },
+  {
+   "item_id": "0ae6cb8f59cc",
+   "title": "Revelations: A Decidable Class of POMDPs with Omega-Regular Objectives",
+   "url": "https://arxiv.org/abs/2412.12063",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2412.12063v2 Announce Type: replace Abstract: Partially observable Markov decision processes (POMDPs) form a prominent model for uncertainty in sequential decision making. We are interested in constructing algorithms with theoretical guarantees to determine whether the agent has a strategy ensuring a given specification with probability 1. This well-studied problem is known to be undecidabl…"
+  },
+  {
+   "item_id": "0ae883c31105",
+   "title": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
+   "url": "https://arxiv.org/abs/2612.45583",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45583v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly used in long-context applications, such as code understanding, document analysis, and agents. In long-context inference, the key-value (KV) cache becomes the bottleneck of both GPU memory and decoding speed. Existing optimizations for long-context inference cannot achieve low GPU memory, high speed, an…"
+  },
+  {
+   "item_id": "0b497e04a5a5",
+   "title": "One View Does Not Fit All: Adaptive Memory Transformation Routing for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.10320",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.10320v2 Announce Type: replace-cross Abstract: Long-term memory enables language agents to retain information beyond a bounded context window. Existing systems typically transform interaction histories through consolidation, augmentation, or relational structuring, applying a fixed transformation across queries. We show that these transformations offer complementary benefits: each impr…"
+  },
+  {
+   "item_id": "0c18f3ae3f4c",
+   "title": "Physics-Grounded Causal Auditing of End-to-End Driving Planners",
+   "url": "https://arxiv.org/abs/2606.14438",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2606.14438v5 Announce Type: replace-cross Abstract: End-to-end (E2E) autonomous-driving planners trained by imitation are prone to statistical shortcuts: they associate scene elements that merely co-occur with expert actions (a roadside object, a building facade) with driving decisions, rather than the variables that causally determine them. Such causal confusion silently compromises reliab…"
+  },
+  {
+   "item_id": "0cbe32f2866a",
+   "title": "MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World",
+   "url": "https://arxiv.org/abs/2612.46738",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46738v1 Announce Type: new Abstract: Multi-agent systems (MAS) increasingly tackle long-horizon tasks in the real world, dividing labor to accomplish complex goals more efficiently. However, existing benchmarks are often short, synthetic, and simple, so they rarely reveal when dividing labor actually helps a team. To address this gap, we propose MAS-World, a long-horizon benchmark for …"
+  },
+  {
+   "item_id": "105ae5229c6b",
+   "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+   "url": "https://arxiv.org/abs/2612.45996",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45996v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly generate complete applications from natural-language requirements, and multi-dimensional benchmarks rank these agents by aggregating scores over success, quality, experience, stability, aesthetics, and backend completeness. However, the actual measurement of each dimension is rarely verified: dimensions…"
+  },
+  {
+   "item_id": "109042e04960",
+   "title": "A Deep Dive into Privileged Critics for Agentic RL",
+   "url": "https://arxiv.org/abs/2612.46772",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46772v1 Announce Type: new Abstract: Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions…"
+  },
+  {
+   "item_id": "11136ae3528f",
+   "title": "Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models",
+   "url": "https://arxiv.org/abs/2612.46404",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46404v1 Announce Type: cross Abstract: Intra-expert channel pruning reduces memory consumption and per-token computation in mixture-of-experts (MoE) language models while preserving the pretrained router and all experts. However, existing methods often adopt uniform expert widths or couple capacity allocation with calibration statistics, leaving underexplored how capacity should be dis…"
+  },
+  {
+   "item_id": "118208f19846",
+   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "url": "https://arxiv.org/abs/2612.45616",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45616v1 Announce Type: cross Abstract: Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent,…"
+  },
+  {
+   "item_id": "12b9e23166da",
+   "title": "Continual Self-Improvement for Personal Agents",
+   "url": "https://arxiv.org/abs/2612.46397",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46397v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence. We present an open-source framework…"
+  },
+  {
+   "item_id": "1309edf07b55",
+   "title": "ZINA: Multimodal Fine-grained Hallucination Detection and Editing",
+   "url": "https://arxiv.org/abs/2506.13130",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2506.13130v3 Announce Type: replace-cross Abstract: Multimodal Large Language Models (MLLMs) often generate hallucinations, where the output deviates from the visual content. Given that these hallucinations can take diverse forms, detecting hallucinations at a fine-grained level is essential for comprehensive evaluation and analysis. To this end, we propose a novel task of multimodal fine-g…"
+  },
+  {
+   "item_id": "13584f0d3b6b",
+   "title": "Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports",
+   "url": "https://arxiv.org/abs/2612.46129",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46129v1 Announce Type: cross Abstract: When a language model reports a feeling, how much does its answer depend on the state it describes, and how much on its learned conversational policy? In preregistered experiments on five open-weight models, we vary conversational context and question wording, classifying free-text responses using a judge validated against human labels. We identif…"
+  },
+  {
+   "item_id": "13eca39fe0e1",
+   "title": "Alto: Orchestrating Distributed Compound AI Systems with Nested Ancestry",
+   "url": "https://arxiv.org/abs/2403.04311",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2403.04311v4 Announce Type: replace Abstract: Compound AI applications chain together subcomponents such as generative language models, document retrievers, and embedding models. Applying traditional systems optimizations such as parallelism and pipelining is challenging because compound AI components require complex aggregation. We present Alto, a framework that automatically optimizes exe…"
+  },
+  {
+   "item_id": "1682d4fb1c0b",
+   "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+   "url": "https://arxiv.org/abs/2612.46224",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46224v1 Announce Type: cross Abstract: High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for di…"
+  },
+  {
+   "item_id": "17702cd118b4",
+   "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+   "url": "https://arxiv.org/abs/2612.46774",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46774v1 Announce Type: cross Abstract: Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled m…"
+  },
+  {
+   "item_id": "1834ab47cd73",
+   "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.46389",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46389v1 Announce Type: cross Abstract: Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a v…"
+  },
+  {
+   "item_id": "1958bc0f565b",
+   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+   "url": "https://arxiv.org/abs/2612.46915",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46915v1 Announce Type: new Abstract: Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, …"
+  },
+  {
+   "item_id": "19a620de5f95",
+   "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+   "url": "https://arxiv.org/abs/2612.46899",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46899v1 Announce Type: new Abstract: As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the St…"
+  },
+  {
+   "item_id": "1bf413a27a6a",
+   "title": "Forging Obstacles into Reasoning via Guided Exploration",
+   "url": "https://arxiv.org/abs/2612.27975",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.27975v2 Announce Type: replace Abstract: Group Relative Policy Optimization (GRPO) loses its learning signal on all-incorrect groups because every attempt receives the same reward. Yet 89.1% of the failed prefixes we audited contain enough mathematical progress to identify a concrete intermediate subproblem. Building on this finding, we propose FORGE (Forging Obstacles into Reasoning v…"
+  },
+  {
+   "item_id": "1c817b6e6866",
+   "title": "Towards Convergence of PPO: An Approximate Ascent Approach",
+   "url": "https://arxiv.org/abs/2602.03386",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2602.03386v2 Announce Type: replace-cross Abstract: Proximal Policy Optimization (PPO) and its variants are the most widely used policy-gradient methods in reinforcement learning, yet the role of its actor update mechanism is still poorly understood theoretically. In particular, standard PPO combines clipped surrogate gradients, multiple epochs of minibatch updates, and reuse of rollout dat…"
+  },
+  {
+   "item_id": "1d2221b1b178",
+   "title": "FlipBack: Self-Cued Back-and-Forth Reading for Long-Context Understanding",
+   "url": "https://arxiv.org/abs/2612.46736",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.46736v1 Announce Type: cross Abstract: Large language models (LLMs) lose accuracy as their input grows, largely because they fail to locate the few passages holding the evidence, which the question rarely points to. Skilled readers instead read back and forth: they work out what they still need and flip back to reread it. We show that LLMs can do the same. When a Qwen3 model states in …"
+  },
+  {
+   "item_id": "1d6cacac7df4",
+   "title": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
+   "url": "https://arxiv.org/abs/2612.45999",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45999v1 Announce Type: new Abstract: Two-bit key-value (KV) cache quantization commonly applies one reconstruction codebook to all models, although the codebook that minimizes language-model loss can differ between keys and values and across model families. This paper studies an offline procedure that assigns each model a single fixed pair of key and value codebooks. The pair is chosen…"
+  },
+  {
+   "item_id": "1dd6798c0d74",
+   "title": "No Attack Required: Semantic Fuzzing for Specification Violations in Agent Skills",
+   "url": "https://arxiv.org/abs/2605.13044",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2605.13044v2 Announce Type: replace-cross Abstract: LLM-powered agents can silently delete documents, leak credentials, or transfer funds on a routine user request, not because the agent was attacked, but because the skill it invoked broke its own declared safety rules. We call these specification violations: benign inputs cause a skill to breach the natural-language guardrails in its own s…"
+  },
+  {
+   "item_id": "1ec7c828179e",
+   "title": "Adding Tasks to Distilled LLM Workflows",
+   "url": "https://arxiv.org/abs/2611.19299",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2611.19299v4 Announce Type: replace Abstract: Natural language gives large language model (LLM) workflows a useful form of flexibility. A message written for one purpose can convey distinctions that later become important for entirely different tasks. Distilling a workflow to reproduce its current decisions may sacrifice this flexibility, even when those decisions are reproduced exactly. Ca…"
+  },
+  {
+   "item_id": "20bfd7c182c3",
+   "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+   "url": "https://arxiv.org/abs/2612.45942",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2612.45942v1 Announce Type: new Abstract: An LLM-based safety guardrail can recognize risk in its intermediate layers yet make the wrong final decision. We call this late-layer decision instability and distinguish two forms. Later layers may overturn a correct judgment and sustain that reversal through the final layer, or they may amplify an existing error. We observe sustained reversal in …"
+  },
+  {
+   "item_id": "21aa5c7b801f",
+   "title": "PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks",
+   "url": "https://arxiv.org/abs/2611.27521",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2026-12-30T00:00:00-05:00",
+   "summary": "arXiv:2611.27521v3 Announce Type: replace-cross Abstract: While vision-language models (VLMs) currently obtain notable results for highly-studied languages, e.g. English, they exhibit significant performance drops in certain low-resource languages, especially due to the lack of annotated datasets. To this end, we propose PaMuk-Bench, a novel parallel multilingual multitask benchmark for vision-la…"
+  }
+ ]
+}
