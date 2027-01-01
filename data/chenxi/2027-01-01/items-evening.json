@@ -1,0 +1,364 @@
+{
+ "evening": [
+  {
+   "item_id": "0021f11ed7ae",
+   "title": "Continual LLM-Driven Algorithm Design With Bounded Forgetting for Adaptive Bitrate Streaming",
+   "url": "https://arxiv.org/abs/2608.15138",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2608.15138v3 Announce Type: replace Abstract: Adaptive bitrate (ABR) algorithms were first designed by hand, then trained with reinforcement learning, and recently designed by large language models (LLMs). An LLM-designed ABR algorithm is still finished at delivery, so it has to generalize in advance to scenarios it has not seen. We argue that an algorithm revised quickly and reliably whene…"
+  },
+  {
+   "item_id": "006ed1531f8d",
+   "title": "Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures",
+   "url": "https://arxiv.org/abs/2610.21270",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2610.21270v4 Announce Type: replace Abstract: Trustworthy biomedical AI requires reliable action selection when evidence is missing, stale, conflicting, or late, not only accurate answers on static inputs. We instantiate an episode-level evaluation protocol as 400 synthetic healthcare workflow episodes: 40 hand-authored semantic seeds across four task classes, two surface parameterizations,…"
+  },
+  {
+   "item_id": "01612228934b",
+   "title": "Randomized HyperSteiner: A Stochastic Delaunay Triangulation Heuristic for the Hyperbolic Steiner Minimal Tree",
+   "url": "https://arxiv.org/abs/2510.09328",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2510.09328v3 Announce Type: replace-cross Abstract: We study the problem of constructing Steiner Minimal Trees (SMTs) in hyperbolic space. Exact SMT computation is NP-hard, and existing hyperbolic heuristics such as HyperSteiner are deterministic and often get trapped in locally suboptimal configurations. We introduce Randomized HyperSteiner (RHS), a stochastic Delaunay triangulation heuris…"
+  },
+  {
+   "item_id": "017f02f20788",
+   "title": "Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models",
+   "url": "https://arxiv.org/abs/2612.50663",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.50663v1 Announce Type: new Abstract: Reasoning models gain accuracy by generating long chains of thought, but incur substantial inference cost and often continue reasoning after reaching a correct answer. Early stopping aims to remove redundant computation while limiting accuracy loss. Existing learned stoppers use supervision based on current-answer correctness, answer agreement, or l…"
+  },
+  {
+   "item_id": "01e02e364e91",
+   "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+   "url": "https://arxiv.org/abs/2612.51004",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.51004v1 Announce Type: cross Abstract: Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics and conduct an exploratory synthesis of 1,431 pairw…"
+  },
+  {
+   "item_id": "0234f9f95e74",
+   "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing",
+   "url": "https://arxiv.org/abs/2612.50109",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.50109v1 Announce Type: cross Abstract: Suppressing an undesirable behavior of a language model by fine-tuning can hide the behavior without removing it. This study asks whether a blind audit, conducted without knowing in advance what to look for, still finds a suppressed behavior. Several tools for such audits were tested. They collect a model's generated text and tokens decoded from i…"
+  },
+  {
+   "item_id": "0265738152c1",
+   "title": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
+   "url": "https://arxiv.org/abs/2405.18642",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2405.18642v2 Announce Type: replace Abstract: To generate summaries that include multiple aspects or topics for text documents, most approaches use clustering or topic modeling to group relevant sentences and then generate a summary for each group. These approaches struggle to optimize the summarization and clustering algorithms jointly. On the other hand, aspect-based summarization require…"
+  },
+  {
+   "item_id": "03026dedb653",
+   "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+   "url": "https://arxiv.org/abs/2612.40894",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.40894v2 Announce Type: replace Abstract: Many AI approaches to force-law discovery begin with prepared trajectory data, leaving the preceding observations outside the task. Digital Tycho tests whether AI can gather evidence for force-law inference through active telescope observations. From a rotating planet, an investigator controls a virtual telescope in a Solar System-like planetary…"
+  },
+  {
+   "item_id": "03b4f51c8bf2",
+   "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+   "url": "https://arxiv.org/abs/2612.49633",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches f…"
+  },
+  {
+   "item_id": "05cca3b62101",
+   "title": "Intuit-WAM: A World Action Model with Intuition as the First Step of Imagination",
+   "url": "https://arxiv.org/abs/2612.39582",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.39582v2 Announce Type: replace Abstract: World action models (WAMs) let a robot imagine the future before it acts, but most of them fix in advance how far they imagine. A model that always completes its imagination reacts late, one that always stops early cannot imagine further when it is stuck, and both often fail where the scene has changed. The human brain avoids this choice on a sp…"
+  },
+  {
+   "item_id": "078ba2b0362a",
+   "title": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+   "url": "https://arxiv.org/abs/2605.07725",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2605.07725v4 Announce Type: replace-cross Abstract: Tool-integrated reasoning (TIR) is difficult to scale to small language models due to instability in long-horizon tool interactions and limited model capacity. While reinforcement learning methods like group relative policy optimization provide only sparse outcome-level rewards. Recently, on-policy distillation (OPD) has gained popularity …"
+  },
+  {
+   "item_id": "090e70760e93",
+   "title": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+   "url": "https://arxiv.org/abs/2612.49913",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49913v1 Announce Type: cross Abstract: Multimodal large language models (MLLMs) show promise for AI-generated image detection, but existing approaches mainly fine-tune them with binary real/fake supervision that, even with explanatory objectives, easily overfits to training fake patterns and fails to generalize. We find that frozen MLLM representations already contain transferable fore…"
+  },
+  {
+   "item_id": "0a9491036455",
+   "title": "DIVER-1: Scaling Intracranial EEG Foundation Models for Transferable Representations",
+   "url": "https://arxiv.org/abs/2512.19097",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2512.19097v4 Announce Type: replace-cross Abstract: Intracranial EEG (iEEG) provides direct, millisecond-scale recordings of human neural activity, but reusable representation learning is difficult because electrode layouts, anatomical coverage, referencing schemes, and recording conditions vary across patients and centers. We introduce DIVER-1, a self-supervised iEEG foundation model for v…"
+  },
+  {
+   "item_id": "0b73b4a464f4",
+   "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+   "url": "https://arxiv.org/abs/2612.50984",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.50984v1 Announce Type: new Abstract: When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a …"
+  },
+  {
+   "item_id": "0ba6e5cfc3ca",
+   "title": "Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2605.29790",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2605.29790v3 Announce Type: replace-cross Abstract: LLM-based multi-agent systems (MAS) have emerged as an effective paradigm for complex and long-horizon tasks. However, in real-world tasks, MAS often exhibit various failures during execution and such failures are difficult to eliminate during design. This motivates experience-driven MAS evolution, where a system improves based on its own …"
+  },
+  {
+   "item_id": "0c7651882c97",
+   "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+   "url": "https://arxiv.org/abs/2612.49496",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the main…"
+  },
+  {
+   "item_id": "0d8b2352def6",
+   "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+   "url": "https://arxiv.org/abs/2612.49969",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49969v1 Announce Type: cross Abstract: Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories. However, natural text provides sparse supervision for long-range dependencies, while recent hybrid models further face additional constraints from finite memory capacity. We propose Long-context training Data sy…"
+  },
+  {
+   "item_id": "0f77d65b8652",
+   "title": "Automated Space Mission Design via Agentic Loops",
+   "url": "https://arxiv.org/abs/2612.25639",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.25639v2 Announce Type: replace-cross Abstract: Space mission design proceeds through repeated cycles in which a nominal trajectory is generated in a tractable planning model and then verified by an independent simulation, such as statistical navigation analysis or evaluation of scientific returns. When verification reveals a failure, engineers must decide where it comes from and what t…"
+  },
+  {
+   "item_id": "10620f81e765",
+   "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+   "url": "https://arxiv.org/abs/2612.49951",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49951v1 Announce Type: new Abstract: Agents and embodied systems increasingly rely on large language models to produce structured generation for information extraction, tool invocation, and action commands. Recurring workloads are widely applied in practical scenarios, where requests from the same task share predefined field names, field order, and serialization, while the model predic…"
+  },
+  {
+   "item_id": "10c4618fd252",
+   "title": "DeepCode: Open Agentic Coding",
+   "url": "https://arxiv.org/abs/2512.07921",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2512.07921v2 Announce Type: replace-cross Abstract: Recent advances in large language models (LLMs) have given rise to powerful coding agents, making it possible for code assistants to evolve into code engineers. However, existing methods still face significant challenges in achieving high-fidelity document-to-codebase synthesis, such as scientific papers to code, primarily due to a fundame…"
+  },
+  {
+   "item_id": "110a9c89ce20",
+   "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+   "url": "https://arxiv.org/abs/2612.49260",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49260v1 Announce Type: cross Abstract: Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool calls as a state machine. The plan language has a finite set of states, with one tool call…"
+  },
+  {
+   "item_id": "127ab77b0576",
+   "title": "Think-Before-Speak: From Internal Evaluation to Public Expression in Multi-Agent Social Simulation",
+   "url": "https://arxiv.org/abs/2606.03137",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2606.03137v3 Announce Type: replace Abstract: LLM-based multi-agent simulation offers a promising way to study social interaction, deliberation, and collective opinion dynamics. However, many existing dialogue simulation frameworks represent interaction mainly as observable turn exchange or aggregated outputs, leaving the internal evaluative processes behind silence, speaking intention, and…"
+  },
+  {
+   "item_id": "141edb5e7d73",
+   "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+   "url": "https://arxiv.org/abs/2612.05666",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.05666v2 Announce Type: replace-cross Abstract: Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads. However, conventional imitation learning relies on kinematic-only demonstrations lacking synchronized forces, whereas heuristic synthetic forces in simulation fail to capture realistic motion-force phase couplin…"
+  },
+  {
+   "item_id": "146ed1e60ea8",
+   "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+   "url": "https://arxiv.org/abs/2612.50728",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.50728v1 Announce Type: cross Abstract: End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon tree…"
+  },
+  {
+   "item_id": "1733cd6570f9",
+   "title": "GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning",
+   "url": "https://arxiv.org/abs/2612.07143",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.07143v2 Announce Type: replace-cross Abstract: Zeroth-order fine-tuning avoids backpropagation through the transformer. HiZOO estimates diagonal curvature using three loss evaluations per update and stores one estimate per parameter. Under strong smoothing, most estimates in the layers we study remain near initialization. We introduce GaNsZO, which adapts the stepsize using a single cu…"
+  },
+  {
+   "item_id": "17ed45783d0d",
+   "title": "Dual-Cache Latent Space Communication between Heterogeneous Language Models",
+   "url": "https://arxiv.org/abs/2608.20617",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2608.20617v2 Announce Type: replace Abstract: Multi-agent LLM systems split work across models, so answering often requires knowledge that sits in another agent's context: a Sharer has encoded information that a Receiver needs to complete its task. They usually communicate by exchanging text, which puts autoregressive decoding on the critical path and reduces the exchange to a discrete mess…"
+  },
+  {
+   "item_id": "198a0083add7",
+   "title": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
+   "url": "https://arxiv.org/abs/2612.49823",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49823v1 Announce Type: cross Abstract: Activation steering toward refusal makes a language model decline more harmful requests, and applied to every prompt it also refuses ordinary ones. On H2O-Danube2-1.8B-chat, always-on steering raises coherent refusal of should-decline prompts from 35.2% to 70.7%, raises over-refusal of answerable OR-Bench prompts from 4.6% to 43.7%, and lowers MML…"
+  },
+  {
+   "item_id": "19f2e5b1b0ac",
+   "title": "Seen, Said, or Forgotten? A Causal Audit of Visual KV Memory Across Dialog Turns",
+   "url": "https://arxiv.org/abs/2607.25467",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2607.25467v2 Announce Type: replace-cross Abstract: Stateful multimodal assistants encode an image once and reuse its visual key-value (KV) cache across turns. Attention-guided eviction discards low-attention visual tokens, assuming they are unneeded later. Small benchmark averages leave unclear whether attention predicts future queries or whether averages hide forgetting. We introduce the …"
+  },
+  {
+   "item_id": "1b151a1f460f",
+   "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+   "url": "https://arxiv.org/abs/2612.49353",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses …"
+  },
+  {
+   "item_id": "1c737e09d9d1",
+   "title": "Benchmarking vision-language models for coding iRAP road attributes from street imagery",
+   "url": "https://arxiv.org/abs/2612.50339",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.50339v1 Announce Type: cross Abstract: Proactive road safety assessments under the International Road Assessment Programme (iRAP) code infrastructure on every 100-m segment, but manual coding from street imagery is slow, costly and hard to scale. Severe class imbalance also lets automated coders score well on average while missing rare, hazardous configurations. We test whether locally…"
+  },
+  {
+   "item_id": "1db30fb95176",
+   "title": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+   "url": "https://arxiv.org/abs/2612.49550",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49550v1 Announce Type: cross Abstract: As AI interfaces shift from text to spoken conversation, they often give both parties the same single channel of alternating voices. We argue that this underuses machines' strengths. We propose asymmetric multimodal grounding: humans speak and point, while the AI combines speech with a persistent, shared discussion map. Noemia renders concepts, ke…"
+  },
+  {
+   "item_id": "1ec7c828179e",
+   "title": "Adding Tasks to Distilled LLM Workflows",
+   "url": "https://arxiv.org/abs/2611.19299",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2611.19299v5 Announce Type: replace Abstract: Natural language gives large language model (LLM) workflows a useful form of flexibility. A message written for one purpose can convey distinctions that later become important for entirely different tasks. Distilling a workflow to reproduce its current decisions may sacrifice this flexibility, even when those decisions are reproduced exactly. Ca…"
+  },
+  {
+   "item_id": "1f61eb84290e",
+   "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+   "url": "https://arxiv.org/abs/2612.49340",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49340v1 Announce Type: cross Abstract: Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is structurally fragile when the learned adjacency is noisy, as it often is on fragmented sensor networks. Under a perturbed-…"
+  },
+  {
+   "item_id": "20e07d000e0b",
+   "title": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+   "url": "https://arxiv.org/abs/2612.49673",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49673v1 Announce Type: cross Abstract: Systematic studies of competing electronic phases often require adapting and validating numerical implementations across a diverse range of many-body Hamiltonians. Large language model agents offer a promising route to automating these tasks, but even a calculation that runs to completion and converges may solve the wrong physical problem. We intr…"
+  },
+  {
+   "item_id": "222994fca2a8",
+   "title": "Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement",
+   "url": "https://arxiv.org/abs/2611.24651",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2611.24651v2 Announce Type: replace-cross Abstract: Building on Piccolo 1.0, we present Piccolo-1.5, a family of 4B, 9B, and 27B multimodal decision models. Across 79 benchmarks spanning text, multimodal, and cybersecurity decisions, each model leads its comparison group by both mean score and average capability rank. Piccolo-1.5 outscores Piccolo 1.0 in 204 of 237 benchmark comparisons (86…"
+  },
+  {
+   "item_id": "258b9d20f731",
+   "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+   "url": "https://arxiv.org/abs/2612.49614",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.49614v1 Announce Type: cross Abstract: Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and efficient communication across it. We propose PanAgretti, a heterogeneous architecture that integrates compute and memory …"
+  },
+  {
+   "item_id": "27194e62c428",
+   "title": "OneEdit: A Neural-Symbolic Collaboratively Knowledge Editing System",
+   "url": "https://arxiv.org/abs/2409.07497",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2409.07497v2 Announce Type: replace Abstract: Knowledge representation has been a central aim of AI since its inception. Symbolic Knowledge Graphs (KGs) and neural Large Language Models (LLMs) can both represent knowledge. KGs provide highly accurate and explicit knowledge representation, but face scalability issue; while LLMs offer expansive coverage of knowledge, but incur significant tra…"
+  },
+  {
+   "item_id": "28b0333dec23",
+   "title": "Accelerated Gradient Temporal Difference Learning",
+   "url": "https://arxiv.org/abs/1611.09328",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:1611.09328v3 Announce Type: replace Abstract: The family of temporal difference (TD) methods span a spectrum from computationally frugal linear methods like TD($\\LL$) to data efficient least squares methods. Least square methods make the best use of available data directly computing the TD solution and thus do not require tuning a typically highly sensitive learning rate parameter, but requ…"
+  },
+  {
+   "item_id": "29268a1d4b87",
+   "title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+   "url": "https://arxiv.org/abs/2612.50691",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2612.50691v1 Announce Type: new Abstract: Scientific agents can design experiments in simulation, but their decisions must also be tested against measurements from physical instruments. We present Agent-Driven Lab (ADL), a platform that gives agents a common interface to simulated and physical instruments. Agents can refine protocols in simulation and execute them in the laboratory without …"
+  },
+  {
+   "item_id": "2993cc83849e",
+   "title": "Sustaining AI safety: Control-theoretic external impossibility, intrinsic necessity, and structural requirements",
+   "url": "https://arxiv.org/abs/2605.12963",
+   "source_name": "arXiv",
+   "level": "一手",
+   "published_at": "2027-01-01T00:00:00-05:00",
+   "summary": "arXiv:2605.12963v2 Announce Type: replace Abstract: As AI systems become increasingly capable, safety strategies must be evaluated not only by how much they reduce present risk, but by whether they can sustain safety over time. This paper uses control theory to examine the limits of externally enforced safety-sustaining strategies and the requirements for viable alternatives. It establishes two m…"
+  }
+ ]
+}
